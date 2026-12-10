@@ -1,0 +1,1270 @@
+[
+ {
+  "id": "doorway",
+  "title": "YOUR BRAIN'S\nDOORWAY GLITCH",
+  "yt_title": "Why You Forget Why You Walked Into A Room (The Doorway Effect)",
+  "palette": 2,
+  "tags": [
+   "brain",
+   "psychology",
+   "memory",
+   "science",
+   "facts"
+  ],
+  "hook": {
+   "en": "You walk into a room and instantly forget why. Your brain isn't broken.",
+   "hi": "आप कमरे में जाते हैं और तुरंत भूल जाते हैं कि क्यों आए थे। आपका दिमाग खराब नहीं है।"
+  },
+  "phrases": [
+   {
+    "en": "It's called the doorway effect.",
+    "hi": "इसे डोरवे इफेक्ट कहते हैं।"
+   },
+   {
+    "en": "Researchers found that walking through a doorway makes people forget more.",
+    "hi": "रिसर्चर्स ने पाया कि दरवाज़े से गुज़रने पर लोग ज़्यादा भूलते हैं।"
+   },
+   {
+    "en": "Your brain files experiences into separate scenes.",
+    "hi": "आपका दिमाग हर अनुभव को अलग-अलग सीन में बाँटकर रखता है।"
+   },
+   {
+    "en": "A doorway marks the end of one scene and the start of another.",
+    "hi": "दरवाज़ा एक सीन का अंत और दूसरे की शुरुआत होता है।"
+   },
+   {
+    "en": "So the old scene gets pushed into the background.",
+    "hi": "इसलिए पुराना सीन पीछे चला जाता है।"
+   },
+   {
+    "en": "Go back to the first room, and it often comes right back.",
+    "hi": "पहले वाले कमरे में वापस जाओ, तो अक्सर याद आ जाता है।"
+   }
+  ],
+  "cards": {}
+ },
+ {
+  "id": "eye-jump",
+  "title": "YOUR EYES\nSKIP FRAMES",
+  "yt_title": "Your Brain Edits Out Parts Of What You See (Saccadic Masking)",
+  "palette": 4,
+  "tags": [
+   "brain",
+   "eyes",
+   "vision",
+   "psychology",
+   "science"
+  ],
+  "hook": {
+   "en": "Your eyes jump around all day, and your brain deletes the footage.",
+   "hi": "आपकी आँखें दिनभर इधर-उधर कूदती हैं, और आपका दिमाग वो फुटेज डिलीट कर देता है।"
+  },
+  "phrases": [
+   {
+    "en": "Your eyes don't glide smoothly. They jump several times every second.",
+    "hi": "आपकी आँखें आराम से नहीं घूमतीं। वो हर सेकंड कई बार छलाँग लगाती हैं।"
+   },
+   {
+    "en": "During each jump, your vision is briefly suppressed.",
+    "hi": "हर छलाँग के दौरान आपकी नज़र कुछ पल के लिए दब जाती है।"
+   },
+   {
+    "en": "Your brain skips that blur, so the world never looks shaky.",
+    "hi": "दिमाग वो धुंधला हिस्सा छोड़ देता है, इसीलिए दुनिया हिलती नहीं दिखती।"
+   },
+   {
+    "en": "It also fills the gap, so you never notice it.",
+    "hi": "वो खाली जगह भी भर देता है, इसलिए आपको पता ही नहीं चलता।"
+   },
+   {
+    "en": "Next time you glance at a clock, the first second may feel strangely long.",
+    "hi": "अगली बार घड़ी पर नज़र डालो, तो पहला सेकंड अजीब तरह से लंबा लग सकता है।"
+   },
+   {
+    "en": "That's your brain patching the missing moment.",
+    "hi": "वो आपका दिमाग गायब पल को जोड़ रहा होता है।"
+   }
+  ],
+  "cards": {}
+ },
+ {
+  "id": "blind-spot",
+  "title": "YOU HAVE A HOLE\nIN YOUR VISION",
+  "yt_title": "You Have A Blind Spot In Each Eye (And Your Brain Hides It)",
+  "palette": 1,
+  "tags": [
+   "brain",
+   "eyes",
+   "vision",
+   "science",
+   "facts"
+  ],
+  "hook": {
+   "en": "There's a hole in your vision right now. You just can't see it.",
+   "hi": "आपकी नज़र में इस वक़्त एक छेद है। बस आपको दिखता नहीं।"
+  },
+  "phrases": [
+   {
+    "en": "Where the optic nerve leaves your eye, there are no light-sensing cells.",
+    "hi": "जहाँ ऑप्टिक नर्व आँख से निकलती है, वहाँ रोशनी पकड़ने वाली कोशिकाएँ नहीं होतीं।"
+   },
+   {
+    "en": "That creates a blind spot in each eye.",
+    "hi": "इससे हर आँख में एक ब्लाइंड स्पॉट बन जाता है।"
+   },
+   {
+    "en": "Your brain fills it in using the surrounding scene.",
+    "hi": "दिमाग आसपास के नज़ारे से उसे भर देता है।"
+   },
+   {
+    "en": "And your two eyes cover for each other.",
+    "hi": "और आपकी दोनों आँखें एक-दूसरे की कमी पूरी करती हैं।"
+   },
+   {
+    "en": "You can find it: close one eye and move a dot across a page.",
+    "hi": "आप इसे ढूँढ सकते हो: एक आँख बंद करो और पन्ने पर एक बिंदु खिसकाओ।"
+   },
+   {
+    "en": "At one point, the dot vanishes.",
+    "hi": "एक जगह वो बिंदु गायब हो जाएगा।"
+   }
+  ],
+  "cards": {}
+ },
+ {
+  "id": "mandela",
+  "title": "THE MANDELA\nEFFECT",
+  "yt_title": "The Mandela Effect: Why Thousands Remember Things That Never Happened",
+  "palette": 2,
+  "tags": [
+   "mandela-effect",
+   "memory",
+   "psychology",
+   "brain",
+   "science"
+  ],
+  "hook": {
+   "en": "Thousands of people remember the same thing. And it never happened.",
+   "hi": "हज़ारों लोग एक ही चीज़ याद करते हैं। और वो कभी हुई ही नहीं।"
+  },
+  "phrases": [
+   {
+    "en": "It's called the Mandela effect.",
+    "hi": "इसे मंडेला इफ़ेक्ट कहते हैं।"
+   },
+   {
+    "en": "Many people remember a famous bear family's name spelled with an e, but it's spelled with an a.",
+    "hi": "बहुत लोगों को एक मशहूर भालू परिवार का नाम 'e' से याद है, जबकि वो 'a' से लिखा जाता है।"
+   },
+   {
+    "en": "Others remember a cornucopia on a famous underwear logo. There isn't one.",
+    "hi": "कुछ लोगों को एक मशहूर अंडरवियर लोगो पर कॉर्नुकोपिया याद है। वहाँ कोई नहीं है।"
+   },
+   {
+    "en": "Memory isn't a recording.",
+    "hi": "याददाश्त कोई रिकॉर्डिंग नहीं है।"
+   },
+   {
+    "en": "Your brain rebuilds memories using guesses about what makes sense.",
+    "hi": "दिमाग यादों को इस अंदाज़े से दोबारा बनाता है कि क्या सही लगता है।"
+   },
+   {
+    "en": "When many people guess the same way, they make the same mistake.",
+    "hi": "जब कई लोग एक जैसा अंदाज़ा लगाते हैं, तो एक जैसी गलती करते हैं।"
+   }
+  ],
+  "cards": {}
+ },
+ {
+  "id": "boltzmann",
+  "title": "THE BOLTZMANN\nBRAIN",
+  "yt_title": "The Boltzmann Brain: Physics' Strangest Thought Experiment",
+  "palette": 5,
+  "tags": [
+   "physics",
+   "boltzmann-brain",
+   "universe",
+   "thought-experiment",
+   "science"
+  ],
+  "hook": {
+   "en": "Physics has a thought experiment where your whole life is a random accident.",
+   "hi": "फिजिक्स में एक ऐसा थॉट एक्सपेरिमेंट है जिसमें आपकी पूरी ज़िंदगी एक इत्तेफ़ाक है।"
+  },
+  "phrases": [
+   {
+    "en": "It's called the Boltzmann brain.",
+    "hi": "इसे बोल्ट्ज़मैन ब्रेन कहते हैं।"
+   },
+   {
+    "en": "In an endless universe, random fluctuations could, in theory, assemble a brain.",
+    "hi": "अनंत ब्रह्मांड में, थ्योरी में, रैंडम उतार-चढ़ाव से एक दिमाग बन सकता है।"
+   },
+   {
+    "en": "That brain would come with fake memories of a whole life.",
+    "hi": "उस दिमाग में पूरी ज़िंदगी की नकली यादें भी होंगी।"
+   },
+   {
+    "en": "It's wildly unlikely, but over enough time, unlikely things happen.",
+    "hi": "ये बेहद नामुमकिन है, पर काफ़ी वक़्त में नामुमकिन चीज़ें भी हो जाती हैं।"
+   },
+   {
+    "en": "Physicists don't think this is real.",
+    "hi": "फिजिसिस्ट्स इसे सच नहीं मानते।"
+   },
+   {
+    "en": "They use it as a test: if a theory predicts too many of these brains, the theory is probably wrong.",
+    "hi": "वो इसे एक टेस्ट की तरह इस्तेमाल करते हैं: अगर कोई थ्योरी ऐसे बहुत ज़्यादा दिमाग बताए, तो थ्योरी शायद गलत है।"
+   }
+  ],
+  "cards": {}
+ },
+ {
+  "id": "simulation",
+  "title": "ARE WE IN A\nSIMULATION?",
+  "yt_title": "Are We Living In A Simulation? What Scientists Actually Argue",
+  "palette": 4,
+  "tags": [
+   "simulation-theory",
+   "philosophy",
+   "physics",
+   "science",
+   "universe"
+  ],
+  "hook": {
+   "en": "Some serious thinkers argue we could be living in a simulation.",
+   "hi": "कुछ गंभीर विचारक कहते हैं कि हम शायद एक सिमुलेशन में जी रहे हैं।"
+  },
+  "phrases": [
+   {
+    "en": "In 2003, philosopher Nick Bostrom published a famous argument.",
+    "hi": "दो हज़ार तीन में फिलॉसफर निक बॉस्ट्रोम ने एक मशहूर तर्क दिया।"
+   },
+   {
+    "en": "He said at least one of three things must be true.",
+    "hi": "उन्होंने कहा कि तीन में से कम से कम एक बात सच होनी चाहिए।"
+   },
+   {
+    "en": "Either civilizations die out before building simulations, or they choose not to run them, or we're probably in one.",
+    "hi": "या तो सभ्यताएँ सिमुलेशन बनाने से पहले खत्म हो जाती हैं, या वो उन्हें चलाना नहीं चुनतीं, या फिर हम शायद एक में हैं।"
+   },
+   {
+    "en": "It's a logic puzzle, not proof.",
+    "hi": "ये एक लॉजिक पहेली है, सबूत नहीं।"
+   },
+   {
+    "en": "Nobody has found evidence either way.",
+    "hi": "किसी को भी किसी तरफ़ का सबूत नहीं मिला है।"
+   },
+   {
+    "en": "But it's a fun way to think about reality.",
+    "hi": "पर हक़ीक़त के बारे में सोचने का ये मज़ेदार तरीका है।"
+   }
+  ],
+  "cards": {}
+ },
+ {
+  "id": "memory-remix",
+  "title": "YOUR MEMORIES\nARE REMIXES",
+  "yt_title": "Your Memories Change Every Time You Remember Them",
+  "palette": 3,
+  "tags": [
+   "memory",
+   "brain",
+   "psychology",
+   "science",
+   "facts"
+  ],
+  "hook": {
+   "en": "Every time you remember something, you might be changing it.",
+   "hi": "जब भी आप कुछ याद करते हो, हो सकता है आप उसे बदल रहे हो।"
+  },
+  "phrases": [
+   {
+    "en": "Memory isn't a video you replay.",
+    "hi": "याददाश्त कोई वीडियो नहीं जिसे आप दोबारा चलाओ।"
+   },
+   {
+    "en": "Each time you recall something, your brain rebuilds it.",
+    "hi": "हर बार याद करने पर दिमाग उसे नए सिरे से बनाता है।"
+   },
+   {
+    "en": "Research suggests memories can become fragile again when recalled.",
+    "hi": "रिसर्च बताती है कि याद करने पर यादें फिर से कमज़ोर हो सकती हैं।"
+   },
+   {
+    "en": "During that window, new details can slip in.",
+    "hi": "उसी दौरान नई बातें उसमें घुस सकती हैं।"
+   },
+   {
+    "en": "That's why two people can remember one event differently.",
+    "hi": "इसीलिए दो लोग एक ही घटना को अलग तरह से याद करते हैं।"
+   },
+   {
+    "en": "Feeling sure doesn't mean being correct.",
+    "hi": "पूरा यकीन होना, सही होना नहीं होता।"
+   }
+  ],
+  "cards": {}
+ },
+ {
+  "id": "phantom-buzz",
+  "title": "PHANTOM\nVIBRATIONS",
+  "yt_title": "Why You Feel Your Phone Vibrate When It Didn't",
+  "palette": 0,
+  "tags": [
+   "phone",
+   "brain",
+   "psychology",
+   "science",
+   "facts"
+  ],
+  "hook": {
+   "en": "Your phone didn't buzz. So why did you feel it?",
+   "hi": "फ़ोन बजा ही नहीं। तो आपको महसूस क्यों हुआ?"
+  },
+  "phrases": [
+   {
+    "en": "It's called phantom vibration syndrome.",
+    "hi": "इसे फैंटम वाइब्रेशन सिंड्रोम कहते हैं।"
+   },
+   {
+    "en": "Studies find it's very common among phone users.",
+    "hi": "स्टडीज़ बताती हैं कि फ़ोन इस्तेमाल करने वालों में ये बहुत आम है।"
+   },
+   {
+    "en": "Your brain is always predicting a notification.",
+    "hi": "आपका दिमाग हमेशा किसी नोटिफिकेशन की उम्मीद में रहता है।"
+   },
+   {
+    "en": "A small itch or a muscle twitch gets misread as a buzz.",
+    "hi": "हल्की खुजली या मांसपेशी का झटका बज़ जैसा समझ लिया जाता है।"
+   },
+   {
+    "en": "It's harmless. Just your brain being too prepared.",
+    "hi": "ये नुकसानदेह नहीं है। बस दिमाग ज़रूरत से ज़्यादा तैयार बैठा है।"
+   }
+  ],
+  "cards": {}
+ },
+ {
+  "id": "cocktail-party",
+  "title": "HEARING YOUR\nNAME IN A CROWD",
+  "yt_title": "How You Hear Your Name In A Noisy Room (The Cocktail Party Effect)",
+  "palette": 1,
+  "tags": [
+   "brain",
+   "hearing",
+   "psychology",
+   "science",
+   "facts"
+  ],
+  "hook": {
+   "en": "In a loud crowd, you can still catch your own name. How?",
+   "hi": "भीड़ के शोर में भी आपको अपना नाम सुनाई दे जाता है। कैसे?"
+  },
+  "phrases": [
+   {
+    "en": "It's called the cocktail party effect.",
+    "hi": "इसे कॉकटेल पार्टी इफ़ेक्ट कहते हैं।"
+   },
+   {
+    "en": "Your brain filters out most of the sounds around you.",
+    "hi": "आपका दिमाग आसपास की ज़्यादातर आवाज़ें छान देता है।"
+   },
+   {
+    "en": "But it keeps quietly scanning the ones it ignores.",
+    "hi": "पर जिन्हें वो अनदेखा करता है, उन्हें चुपचाप स्कैन भी करता रहता है।"
+   },
+   {
+    "en": "Your own name is so important that it breaks through.",
+    "hi": "आपका अपना नाम इतना ख़ास है कि वो फ़िल्टर तोड़कर पहुँच जाता है।"
+   },
+   {
+    "en": "It's a built-in alarm for things that matter to you.",
+    "hi": "ये आपके काम की चीज़ों के लिए एक बिल्ट-इन अलार्म है।"
+   }
+  ],
+  "cards": {}
+ },
+ {
+  "id": "recorded-voice",
+  "title": "WHY YOU HATE\nYOUR VOICE",
+  "yt_title": "Why Your Voice Sounds Different In Recordings",
+  "palette": 2,
+  "tags": [
+   "voice",
+   "sound",
+   "brain",
+   "science",
+   "facts"
+  ],
+  "hook": {
+   "en": "Your voice sounds strange in recordings. Here's why.",
+   "hi": "रिकॉर्डिंग में आपकी आवाज़ अजीब क्यों लगती है? वजह ये है।"
+  },
+  "phrases": [
+   {
+    "en": "When you talk, you hear two things.",
+    "hi": "जब आप बोलते हो, तो आप दो चीज़ें सुनते हो।"
+   },
+   {
+    "en": "Sound through the air, and vibrations through your skull.",
+    "hi": "हवा से आती आवाज़, और खोपड़ी से गुज़रते कंपन।"
+   },
+   {
+    "en": "Bone carries low tones well, so your voice sounds deeper inside your head.",
+    "hi": "हड्डी गहरी आवाज़ें अच्छे से पहुँचाती है, इसलिए अपने सिर के अंदर आपकी आवाज़ भारी लगती है।"
+   },
+   {
+    "en": "A recording only has the air part.",
+    "hi": "रिकॉर्डिंग में सिर्फ़ हवा वाला हिस्सा होता है।"
+   },
+   {
+    "en": "That's the voice everyone else has always heard.",
+    "hi": "यही वो आवाज़ है जो बाकी सब हमेशा से सुनते आए हैं।"
+   }
+  ],
+  "cards": {}
+ },
+ {
+  "id": "time-speeds-up",
+  "title": "WHY TIME SPEEDS\nUP AS YOU AGE",
+  "yt_title": "Why Time Feels Faster As You Get Older",
+  "palette": 3,
+  "tags": [
+   "time",
+   "brain",
+   "psychology",
+   "aging",
+   "science"
+  ],
+  "hook": {
+   "en": "Why do years feel shorter the older you get?",
+   "hi": "उम्र बढ़ने पर साल छोटे क्यों लगने लगते हैं?"
+  },
+  "phrases": [
+   {
+    "en": "Scientists don't fully agree, but there are strong ideas.",
+    "hi": "वैज्ञानिक पूरी तरह एकमत नहीं हैं, पर कुछ मज़बूत विचार हैं।"
+   },
+   {
+    "en": "One idea is that a year is a smaller share of your life.",
+    "hi": "एक विचार ये है कि एक साल आपकी ज़िंदगी का छोटा हिस्सा होता है।"
+   },
+   {
+    "en": "At ten, a year is a tenth of your life. At fifty, it's a fiftieth.",
+    "hi": "दस साल की उम्र में एक साल ज़िंदगी का दसवाँ हिस्सा है। पचास में, पचासवाँ।"
+   },
+   {
+    "en": "Another idea is routine.",
+    "hi": "दूसरा विचार रूटीन का है।"
+   },
+   {
+    "en": "When days look the same, your brain stores less detail.",
+    "hi": "जब दिन एक जैसे होते हैं, तो दिमाग कम बारीकियाँ रखता है।"
+   },
+   {
+    "en": "Try new things, and time can feel longer.",
+    "hi": "नई चीज़ें करो, तो समय लंबा लग सकता है।"
+   }
+  ],
+  "cards": {}
+ },
+ {
+  "id": "endless-scroll",
+  "title": "WHY YOU CAN'T\nSTOP SCROLLING",
+  "yt_title": "Why You Can't Stop Scrolling (The Slot Machine Trick)",
+  "palette": 5,
+  "tags": [
+   "scrolling",
+   "phone",
+   "psychology",
+   "brain",
+   "social-media"
+  ],
+  "hook": {
+   "en": "Your feed uses the same trick as a slot machine.",
+   "hi": "आपकी फ़ीड वही ट्रिक इस्तेमाल करती है जो स्लॉट मशीन करती है।"
+  },
+  "phrases": [
+   {
+    "en": "It's called a variable reward.",
+    "hi": "इसे वेरिएबल रिवॉर्ड कहते हैं।"
+   },
+   {
+    "en": "You never know what the next swipe will show.",
+    "hi": "अगली स्वाइप में क्या आएगा, ये आपको नहीं पता होता।"
+   },
+   {
+    "en": "Sometimes it's boring. Sometimes it's amazing.",
+    "hi": "कभी बोरिंग, कभी कमाल की।"
+   },
+   {
+    "en": "That uncertainty keeps your brain chasing the next one.",
+    "hi": "यही अनिश्चितता दिमाग को अगली चीज़ के पीछे भगाती रहती है।"
+   },
+   {
+    "en": "Slot machines run on the same principle.",
+    "hi": "स्लॉट मशीनें इसी सिद्धांत पर चलती हैं।"
+   },
+   {
+    "en": "Knowing the trick makes it easier to put the phone down.",
+    "hi": "ट्रिक पता हो, तो फ़ोन नीचे रखना आसान हो जाता है।"
+   }
+  ],
+  "cards": {}
+ },
+ {
+  "id": "baby-memories",
+  "title": "WHY YOU CAN'T\nREMEMBER BEING A BABY",
+  "yt_title": "Why Nobody Remembers Being A Baby (Infantile Amnesia)",
+  "palette": 0,
+  "tags": [
+   "memory",
+   "brain",
+   "babies",
+   "psychology",
+   "science"
+  ],
+  "hook": {
+   "en": "You were there for your first years. Why can't you remember them?",
+   "hi": "आप अपने शुरुआती सालों में वहाँ थे। फिर भी याद क्यों नहीं?"
+  },
+  "phrases": [
+   {
+    "en": "It's called infantile amnesia.",
+    "hi": "इसे इन्फैंटाइल एम्नेशिया कहते हैं।"
+   },
+   {
+    "en": "Most people can't recall anything from before about age three.",
+    "hi": "ज़्यादातर लोगों को लगभग तीन साल की उम्र से पहले की कोई बात याद नहीं।"
+   },
+   {
+    "en": "Babies do learn and remember things at the time.",
+    "hi": "बच्चे उस वक़्त चीज़ें सीखते और याद भी रखते हैं।"
+   },
+   {
+    "en": "But the brain areas that store long-term memories are still developing.",
+    "hi": "पर लंबे समय की यादें रखने वाले दिमाग के हिस्से अभी बन रहे होते हैं।"
+   },
+   {
+    "en": "So most of those early memories don't last.",
+    "hi": "इसलिए वो शुरुआती यादें ज़्यादातर टिकती नहीं।"
+   }
+  ],
+  "cards": {}
+ },
+ {
+  "id": "venus-day",
+  "title": "A DAY ON VENUS\nIS LONGER THAN ITS YEAR",
+  "yt_title": "A Day On Venus Is Longer Than Its Year",
+  "palette": 5,
+  "tags": [
+   "venus",
+   "space",
+   "planets",
+   "astronomy",
+   "science"
+  ],
+  "hook": {
+   "en": "On Venus, a day lasts longer than a year.",
+   "hi": "शुक्र ग्रह पर एक दिन, एक साल से भी लंबा होता है।"
+  },
+  "phrases": [
+   {
+    "en": "Venus spins incredibly slowly.",
+    "hi": "शुक्र बहुत ही धीरे घूमता है।"
+   },
+   {
+    "en": "One full spin takes about 243 Earth days.",
+    "hi": "एक चक्कर में लगभग दो सौ तैंतालीस पृथ्वी के दिन लगते हैं।"
+   },
+   {
+    "en": "But it circles the Sun in about 225 Earth days.",
+    "hi": "पर सूरज का चक्कर लगभग दो सौ पच्चीस दिन में पूरा हो जाता है।"
+   },
+   {
+    "en": "So its day is longer than its year.",
+    "hi": "यानी इसका दिन, इसके साल से लंबा है।"
+   },
+   {
+    "en": "And Venus spins backwards compared to most planets.",
+    "hi": "और ज़्यादातर ग्रहों के उलट, ये उल्टी दिशा में घूमता है।"
+   },
+   {
+    "en": "So the Sun would rise in the west.",
+    "hi": "इसलिए वहाँ सूरज पश्चिम से उगेगा।"
+   }
+  ],
+  "cards": {
+   "3": "243 > 225 days"
+  }
+ },
+ {
+  "id": "sunlight-old",
+  "title": "THE SUN'S ENERGY\nIS ANCIENT",
+  "yt_title": "How Old Is Sunlight, Really?",
+  "palette": 0,
+  "tags": [
+   "sun",
+   "space",
+   "physics",
+   "astronomy",
+   "science"
+  ],
+  "hook": {
+   "en": "Sunlight reaches you in 8 minutes. But its energy took far longer.",
+   "hi": "सूरज की रोशनी आप तक आठ मिनट में पहुँचती है। पर उसकी ऊर्जा को बहुत ज़्यादा वक़्त लगा।"
+  },
+  "phrases": [
+   {
+    "en": "Sunlight takes about eight minutes to reach Earth.",
+    "hi": "सूरज की रोशनी को पृथ्वी तक पहुँचने में लगभग आठ मिनट लगते हैं।"
+   },
+   {
+    "en": "But that's only the final trip.",
+    "hi": "पर ये सिर्फ़ आख़िरी सफ़र है।"
+   },
+   {
+    "en": "Inside the Sun, energy is absorbed and re-emitted again and again, in random directions.",
+    "hi": "सूरज के अंदर ऊर्जा बार-बार सोखी और रैंडम दिशाओं में छोड़ी जाती है।"
+   },
+   {
+    "en": "Getting from the core to the surface can take thousands of years.",
+    "hi": "कोर से सतह तक पहुँचने में हज़ारों साल लग सकते हैं।"
+   },
+   {
+    "en": "Some estimates say up to about 170,000 years.",
+    "hi": "कुछ अनुमान एक लाख सत्तर हज़ार साल तक बताते हैं।"
+   },
+   {
+    "en": "So the warmth on your face may have started its journey long before human civilization.",
+    "hi": "यानी आपके चेहरे पर पड़ती गर्मी का सफ़र इंसानी सभ्यता से बहुत पहले शुरू हुआ हो सकता है।"
+   }
+  ],
+  "cards": {
+   "4": "~170,000 years"
+  }
+ },
+ {
+  "id": "voyager-light-day",
+  "title": "VOYAGER 1:\nONE LIGHT-DAY AWAY",
+  "yt_title": "Voyager 1 Is Now One Light-Day From Earth",
+  "palette": 4,
+  "tags": [
+   "voyager",
+   "space",
+   "nasa",
+   "astronomy",
+   "science"
+  ],
+  "hook": {
+   "en": "A spacecraft launched in 1977 just reached a distance light needs a full day to cross.",
+   "hi": "1977 में छोड़ा गया एक यान अब इतनी दूर है कि रोशनी को वहाँ पहुँचने में पूरा एक दिन लगता है।"
+  },
+  "phrases": [
+   {
+    "en": "Voyager 1 reached one light-day from Earth on November 18, 2026.",
+    "hi": "वॉयजर वन ने अट्ठारह नवंबर दो हज़ार छब्बीस को पृथ्वी से एक लाइट-डे की दूरी पार की।"
+   },
+   {
+    "en": "That's about 26 billion kilometres.",
+    "hi": "ये लगभग छब्बीस अरब किलोमीटर है।"
+   },
+   {
+    "en": "A radio signal now takes about a day to reach it.",
+    "hi": "अब एक रेडियो सिग्नल को वहाँ पहुँचने में लगभग एक दिन लगता है।"
+   },
+   {
+    "en": "So asking a question and getting an answer takes two days.",
+    "hi": "यानी सवाल पूछकर जवाब पाने में दो दिन लगेंगे।"
+   },
+   {
+    "en": "It's still running on a tiny nuclear power source.",
+    "hi": "ये आज भी एक छोटे परमाणु पावर सोर्स पर चल रहा है।"
+   },
+   {
+    "en": "Nearly fifty years of travel, and it still talks to us.",
+    "hi": "लगभग पचास साल के सफ़र के बाद भी ये हमसे बात कर रहा है।"
+   }
+  ],
+  "cards": {
+   "1": "~26 billion km"
+  }
+ },
+ {
+  "id": "spaghettification",
+  "title": "FALLING INTO\nA BLACK HOLE",
+  "yt_title": "What Happens If You Fall Into A Black Hole (Spaghettification)",
+  "palette": 2,
+  "tags": [
+   "black-hole",
+   "space",
+   "physics",
+   "astronomy",
+   "science"
+  ],
+  "hook": {
+   "en": "If you fell into a black hole, you could be stretched like spaghetti.",
+   "hi": "अगर आप ब्लैक होल में गिरें, तो आप स्पेगेटी की तरह खिंच सकते हो।"
+  },
+  "phrases": [
+   {
+    "en": "Gravity pulls harder on the nearer part of an object.",
+    "hi": "ग्रैविटी किसी चीज़ के पास वाले हिस्से को ज़्यादा ज़ोर से खींचती है।"
+   },
+   {
+    "en": "Near a black hole, that difference is huge.",
+    "hi": "ब्लैक होल के पास ये फ़र्क बहुत बड़ा होता है।"
+   },
+   {
+    "en": "Your feet would be pulled far harder than your head.",
+    "hi": "आपके पैर, सिर से कहीं ज़्यादा ज़ोर से खिंचेंगे।"
+   },
+   {
+    "en": "You'd be stretched into a long thin strand.",
+    "hi": "आप एक लंबी पतली लड़ी की तरह खिंच जाओगे।"
+   },
+   {
+    "en": "Scientists really call this spaghettification.",
+    "hi": "वैज्ञानिक इसे सच में स्पेगेटीफिकेशन कहते हैं।"
+   },
+   {
+    "en": "For giant black holes, you might cross the edge before it gets that bad.",
+    "hi": "बहुत बड़े ब्लैक होल में, हालात इतने बिगड़ने से पहले आप उसका किनारा पार कर सकते हो।"
+   }
+  ],
+  "cards": {}
+ },
+ {
+  "id": "neutron-star",
+  "title": "A TEASPOON OF\nA DEAD STAR",
+  "yt_title": "A Teaspoon Of Neutron Star Weighs Billions Of Tonnes",
+  "palette": 5,
+  "tags": [
+   "neutron-star",
+   "space",
+   "physics",
+   "astronomy",
+   "science"
+  ],
+  "hook": {
+   "en": "A teaspoon of one dead star would weigh billions of tonnes.",
+   "hi": "एक मरे हुए तारे का एक चम्मच, अरबों टन वज़नी होगा।"
+  },
+  "phrases": [
+   {
+    "en": "When a massive star dies, its core can collapse.",
+    "hi": "जब कोई भारी तारा मरता है, तो उसका कोर सिकुड़ सकता है।"
+   },
+   {
+    "en": "What's left can be a neutron star.",
+    "hi": "जो बचता है, वो न्यूट्रॉन स्टार हो सकता है।"
+   },
+   {
+    "en": "It packs more mass than our Sun into a ball about the size of a city.",
+    "hi": "इसमें हमारे सूरज से ज़्यादा मास, एक शहर जितनी गेंद में ठुँसा होता है।"
+   },
+   {
+    "en": "That makes it unbelievably dense.",
+    "hi": "इसलिए ये अविश्वसनीय रूप से घना होता है।"
+   },
+   {
+    "en": "A single teaspoon would weigh billions of tonnes.",
+    "hi": "सिर्फ़ एक चम्मच का वज़न अरबों टन होगा।"
+   }
+  ],
+  "cards": {}
+ },
+ {
+  "id": "stardust",
+  "title": "YOU'RE MADE\nOF DEAD STARS",
+  "yt_title": "You Are Literally Made Of Stardust",
+  "palette": 4,
+  "tags": [
+   "stars",
+   "space",
+   "universe",
+   "astronomy",
+   "science"
+  ],
+  "hook": {
+   "en": "The carbon, oxygen and iron in your body were made inside stars.",
+   "hi": "आपके शरीर का कार्बन, ऑक्सीजन और लोहा तारों के अंदर बना है।"
+  },
+  "phrases": [
+   {
+    "en": "The early universe made mostly hydrogen and helium.",
+    "hi": "शुरुआती ब्रह्मांड में ज़्यादातर हाइड्रोजन और हीलियम बने।"
+   },
+   {
+    "en": "Heavier elements like carbon, oxygen and iron came later.",
+    "hi": "कार्बन, ऑक्सीजन और लोहे जैसे भारी तत्व बाद में बने।"
+   },
+   {
+    "en": "They were forged inside stars and in violent star explosions.",
+    "hi": "वो तारों के अंदर और उनके भयानक धमाकों में बने।"
+   },
+   {
+    "en": "When those stars died, they scattered these elements into space.",
+    "hi": "जब वो तारे मरे, तो ये तत्व अंतरिक्ष में बिखर गए।"
+   },
+   {
+    "en": "Later, they became planets, and eventually, you.",
+    "hi": "बाद में वही ग्रह बने, और आख़िर में आप।"
+   }
+  ],
+  "cards": {}
+ },
+ {
+  "id": "moon-drift",
+  "title": "THE MOON IS\nLEAVING US",
+  "yt_title": "The Moon Is Slowly Drifting Away From Earth",
+  "palette": 3,
+  "tags": [
+   "moon",
+   "space",
+   "earth",
+   "astronomy",
+   "science"
+  ],
+  "hook": {
+   "en": "The Moon is slowly escaping us. And we can measure it.",
+   "hi": "चाँद धीरे-धीरे हमसे दूर जा रहा है। और हम इसे नाप सकते हैं।"
+  },
+  "phrases": [
+   {
+    "en": "Apollo astronauts left mirrors on the Moon.",
+    "hi": "अपोलो एस्ट्रोनॉट्स ने चाँद पर शीशे छोड़े थे।"
+   },
+   {
+    "en": "Scientists bounce lasers off them and time the return.",
+    "hi": "वैज्ञानिक उन पर लेज़र मारकर लौटने का समय नापते हैं।"
+   },
+   {
+    "en": "The result: the Moon moves away about 3.8 centimetres every year.",
+    "hi": "नतीजा: चाँद हर साल लगभग साढ़े तीन सेंटीमीटर से ज़्यादा दूर जा रहा है।"
+   },
+   {
+    "en": "That's roughly how fast your fingernails grow.",
+    "hi": "लगभग उतनी ही रफ़्तार से, जितनी से आपके नाखून बढ़ते हैं।"
+   },
+   {
+    "en": "It's caused by tides between Earth and the Moon.",
+    "hi": "इसकी वजह पृथ्वी और चाँद के बीच का ज्वार-भाटा है।"
+   },
+   {
+    "en": "Far in the future, total solar eclipses will stop happening.",
+    "hi": "बहुत आगे चलकर, पूर्ण सूर्य ग्रहण होना बंद हो जाएगा।"
+   }
+  ],
+  "cards": {
+   "2": "3.8 cm / year"
+  }
+ },
+ {
+  "id": "looking-up-time-travel",
+  "title": "LOOKING UP IS\nTIME TRAVEL",
+  "yt_title": "When You Look At Space, You're Looking At The Past",
+  "palette": 4,
+  "tags": [
+   "space",
+   "light",
+   "astronomy",
+   "universe",
+   "science"
+  ],
+  "hook": {
+   "en": "When you look at the night sky, you're looking into the past.",
+   "hi": "रात के आसमान को देखते वक़्त आप अतीत में झाँक रहे होते हो।"
+  },
+  "phrases": [
+   {
+    "en": "Light takes time to travel.",
+    "hi": "रोशनी को सफ़र करने में वक़्त लगता है।"
+   },
+   {
+    "en": "The Moon you see is about one second old.",
+    "hi": "आप जो चाँद देखते हो, वो लगभग एक सेकंड पुराना है।"
+   },
+   {
+    "en": "The Sun is about eight minutes old.",
+    "hi": "सूरज लगभग आठ मिनट पुराना है।"
+   },
+   {
+    "en": "The Andromeda galaxy looks the way it did about 2.5 million years ago.",
+    "hi": "एंड्रोमेडा गैलेक्सी वैसी दिखती है जैसी वो लगभग पच्चीस लाख साल पहले थी।"
+   },
+   {
+    "en": "The farther you look, the further back in time you see.",
+    "hi": "जितना दूर देखो, उतना पुराना वक़्त दिखता है।"
+   }
+  ],
+  "cards": {}
+ },
+ {
+  "id": "astronauts-taller",
+  "title": "ASTRONAUTS GET\nTALLER IN SPACE",
+  "yt_title": "Why Astronauts Grow Taller In Space",
+  "palette": 1,
+  "tags": [
+   "astronauts",
+   "space",
+   "body",
+   "science",
+   "facts"
+  ],
+  "hook": {
+   "en": "Astronauts grow taller in space. Here's why.",
+   "hi": "एस्ट्रोनॉट्स अंतरिक्ष में लंबे हो जाते हैं। वजह ये है।"
+  },
+  "phrases": [
+   {
+    "en": "On Earth, gravity squashes your spine all day.",
+    "hi": "पृथ्वी पर ग्रैविटी दिनभर आपकी रीढ़ को दबाती रहती है।"
+   },
+   {
+    "en": "In space, that pressure mostly disappears.",
+    "hi": "अंतरिक्ष में वो दबाव लगभग खत्म हो जाता है।"
+   },
+   {
+    "en": "The spaces between the bones in the spine expand.",
+    "hi": "रीढ़ की हड्डियों के बीच की जगह फैल जाती है।"
+   },
+   {
+    "en": "Astronauts can gain a few centimetres.",
+    "hi": "एस्ट्रोनॉट्स कुछ सेंटीमीटर लंबे हो सकते हैं।"
+   },
+   {
+    "en": "Back on Earth, they shrink back to normal.",
+    "hi": "पृथ्वी पर लौटकर वो वापस पहले जैसे हो जाते हैं।"
+   }
+  ],
+  "cards": {}
+ },
+ {
+  "id": "space-smell",
+  "title": "WHAT DOES\nSPACE SMELL LIKE?",
+  "yt_title": "What Does Space Smell Like? Astronauts Explain",
+  "palette": 0,
+  "tags": [
+   "astronauts",
+   "space",
+   "smell",
+   "science",
+   "facts"
+  ],
+  "hook": {
+   "en": "Astronauts say space has a smell, and it's weirdly specific.",
+   "hi": "एस्ट्रोनॉट्स कहते हैं कि अंतरिक्ष की एक गंध होती है, और वो अजीब तरह से ख़ास है।"
+  },
+  "phrases": [
+   {
+    "en": "Space itself is a vacuum, so there's nothing to smell.",
+    "hi": "अंतरिक्ष खुद वैक्यूम है, तो वहाँ सूँघने को कुछ नहीं होता।"
+   },
+   {
+    "en": "But after a spacewalk, astronauts bring a smell inside on their suits and gear.",
+    "hi": "पर स्पेसवॉक के बाद एस्ट्रोनॉट्स अपने सूट और सामान के साथ एक गंध अंदर लाते हैं।"
+   },
+   {
+    "en": "They describe it as seared steak, hot metal and welding fumes.",
+    "hi": "वो इसे जले हुए स्टेक, गर्म धातु और वेल्डिंग के धुएँ जैसा बताते हैं।"
+   },
+   {
+    "en": "Scientists have ideas about the cause, but it's not fully settled.",
+    "hi": "वैज्ञानिकों के पास इसकी वजह के कुछ अंदाज़े हैं, पर मामला पूरी तरह साफ़ नहीं है।"
+   },
+   {
+    "en": "It's one of the strangest reports from space.",
+    "hi": "ये अंतरिक्ष की सबसे अजीब रिपोर्टों में से एक है।"
+   }
+  ],
+  "cards": {}
+ },
+ {
+  "id": "mars-blue-sunset",
+  "title": "SUNSETS ON MARS\nARE BLUE",
+  "yt_title": "Sunsets On Mars Are Blue",
+  "palette": 2,
+  "tags": [
+   "mars",
+   "space",
+   "nasa",
+   "astronomy",
+   "science"
+  ],
+  "hook": {
+   "en": "On Mars, the sunset is blue.",
+   "hi": "मंगल ग्रह पर सूर्यास्त नीला होता है।"
+  },
+  "phrases": [
+   {
+    "en": "Mars is famous for its red dust and butterscotch sky.",
+    "hi": "मंगल अपनी लाल धूल और पीले-भूरे आसमान के लिए मशहूर है।"
+   },
+   {
+    "en": "But rovers have photographed blue sunsets.",
+    "hi": "पर रोवर्स ने नीले सूर्यास्त की तस्वीरें ली हैं।"
+   },
+   {
+    "en": "Mars' fine dust interacts with sunlight differently than Earth's air does.",
+    "hi": "मंगल की बारीक धूल, रोशनी के साथ पृथ्वी की हवा से अलग बर्ताव करती है।"
+   },
+   {
+    "en": "So the Sun is surrounded by a cool blue glow.",
+    "hi": "इसलिए सूरज के चारों ओर ठंडी नीली चमक दिखती है।"
+   },
+   {
+    "en": "On Earth, sunsets are red. On Mars, the colours flip.",
+    "hi": "पृथ्वी पर सूर्यास्त लाल होता है। मंगल पर रंग उलट जाते हैं।"
+   }
+  ],
+  "cards": {}
+ },
+ {
+  "id": "earth-speed",
+  "title": "YOU'RE MOVING\n107,000 KM/H",
+  "yt_title": "You're Moving Through Space At 107,000 km/h Right Now",
+  "palette": 4,
+  "tags": [
+   "earth",
+   "space",
+   "speed",
+   "astronomy",
+   "science"
+  ],
+  "hook": {
+   "en": "You're sitting still. But you're moving at over 100,000 kilometres an hour.",
+   "hi": "आप बैठे हैं। पर आप एक लाख किलोमीटर प्रति घंटे से भी तेज़ चल रहे हो।"
+  },
+  "phrases": [
+   {
+    "en": "Earth orbits the Sun at about 107,000 kilometres per hour.",
+    "hi": "पृथ्वी सूरज के चारों ओर लगभग एक लाख सात हज़ार किलोमीटर प्रति घंटे की रफ़्तार से घूमती है।"
+   },
+   {
+    "en": "That's about thirty kilometres every second.",
+    "hi": "यानी हर सेकंड लगभग तीस किलोमीटर।"
+   },
+   {
+    "en": "Earth also spins, up to about 1,670 kilometres per hour at the equator.",
+    "hi": "पृथ्वी अपनी धुरी पर भी घूमती है, भूमध्य रेखा पर लगभग सोलह सौ सत्तर किलोमीटर प्रति घंटे तक।"
+   },
+   {
+    "en": "And the whole Solar System is moving around the galaxy too.",
+    "hi": "और पूरा सौरमंडल आकाशगंगा के चारों ओर भी घूम रहा है।"
+   },
+   {
+    "en": "You feel none of it because everything around you moves along with you.",
+    "hi": "आपको कुछ महसूस नहीं होता क्योंकि आपके आसपास की हर चीज़ आपके साथ ही चल रही है।"
+   }
+  ],
+  "cards": {
+   "0": "~107,000 km/h"
+  }
+ },
+ {
+  "id": "moon-same-face",
+  "title": "WHY WE ALWAYS SEE\nTHE SAME MOON",
+  "yt_title": "Why We Only Ever See One Side Of The Moon",
+  "palette": 3,
+  "tags": [
+   "moon",
+   "space",
+   "earth",
+   "astronomy",
+   "science"
+  ],
+  "hook": {
+   "en": "From Earth, we've never seen the other side of the Moon. Not once.",
+   "hi": "पृथ्वी से हमने चाँद का दूसरा हिस्सा कभी नहीं देखा। एक बार भी नहीं।"
+  },
+  "phrases": [
+   {
+    "en": "The Moon does spin.",
+    "hi": "चाँद घूमता तो है।"
+   },
+   {
+    "en": "It spins exactly once for every orbit around Earth.",
+    "hi": "वो पृथ्वी के हर चक्कर में ठीक एक बार घूमता है।"
+   },
+   {
+    "en": "That keeps the same face turned toward us.",
+    "hi": "इसलिए उसका एक ही चेहरा हमारी तरफ़ रहता है।"
+   },
+   {
+    "en": "This is called tidal locking, shaped by Earth's gravity over billions of years.",
+    "hi": "इसे टाइडल लॉकिंग कहते हैं, जो अरबों सालों में पृथ्वी की ग्रैविटी से बनी।"
+   },
+   {
+    "en": "The far side isn't dark. It gets just as much sunlight.",
+    "hi": "दूसरा हिस्सा अँधेरा नहीं है। उसे भी उतनी ही धूप मिलती है।"
+   }
+  ],
+  "cards": {}
+ },
+ {
+  "id": "gps-einstein",
+  "title": "GPS NEEDS\nEINSTEIN",
+  "yt_title": "Your Phone's GPS Works Because Of Einstein",
+  "palette": 0,
+  "tags": [
+   "gps",
+   "einstein",
+   "relativity",
+   "physics",
+   "science"
+  ],
+  "hook": {
+   "en": "Your maps app would fail without Einstein.",
+   "hi": "आइंस्टीन के बिना आपका मैप्स ऐप काम नहीं करता।"
+  },
+  "phrases": [
+   {
+    "en": "GPS satellites carry super-accurate clocks.",
+    "hi": "जीपीएस सैटेलाइट्स में बेहद सटीक घड़ियाँ होती हैं।"
+   },
+   {
+    "en": "Einstein's relativity says time runs differently with speed and gravity.",
+    "hi": "आइंस्टीन की रिलेटिविटी के मुताबिक रफ़्तार और ग्रैविटी से समय अलग चलता है।"
+   },
+   {
+    "en": "Up there, the clocks run faster than ones on the ground by tens of microseconds a day.",
+    "hi": "ऊपर वो घड़ियाँ ज़मीन की घड़ियों से रोज़ कुछ दर्जन माइक्रोसेकंड तेज़ चलती हैं।"
+   },
+   {
+    "en": "That sounds tiny, but uncorrected, your position would drift by kilometres every day.",
+    "hi": "ये बहुत कम लगता है, पर इसे ठीक न करें तो आपकी लोकेशन रोज़ किलोमीटरों भटक जाएगी।"
+   },
+   {
+    "en": "So engineers build relativity right into the system.",
+    "hi": "इसलिए इंजीनियर रिलेटिविटी को सिस्टम में ही जोड़ देते हैं।"
+   }
+  ],
+  "cards": {}
+ },
+ {
+  "id": "brain-energy",
+  "title": "YOUR BRAIN IS\nAN ENERGY HOG",
+  "yt_title": "Your Brain Uses About 20% Of Your Energy",
+  "palette": 1,
+  "tags": [
+   "brain",
+   "energy",
+   "body",
+   "science",
+   "facts"
+  ],
+  "hook": {
+   "en": "Your brain is small, but it's greedy.",
+   "hi": "आपका दिमाग छोटा है, पर बहुत लालची है।"
+  },
+  "phrases": [
+   {
+    "en": "Your brain is only about two percent of your body weight.",
+    "hi": "आपका दिमाग आपके शरीर के वज़न का सिर्फ़ लगभग दो प्रतिशत है।"
+   },
+   {
+    "en": "But it uses roughly twenty percent of your energy.",
+    "hi": "पर वो आपकी लगभग बीस प्रतिशत ऊर्जा इस्तेमाल करता है।"
+   },
+   {
+    "en": "And that's even while you're resting.",
+    "hi": "और ये तब भी होता है जब आप आराम कर रहे हों।"
+   },
+   {
+    "en": "Thinking hard doesn't burn dramatically more.",
+    "hi": "ज़्यादा सोचने से ऊर्जा का खर्च बहुत ज़्यादा नहीं बढ़ता।"
+   },
+   {
+    "en": "Most of the energy goes to keeping neurons ready to fire.",
+    "hi": "ज़्यादातर ऊर्जा न्यूरॉन्स को तैयार रखने में जाती है।"
+   }
+  ],
+  "cards": {
+   "1": "~20% of energy"
+  }
+ },
+ {
+  "id": "see-your-nose",
+  "title": "YOU CAN SEE\nYOUR OWN NOSE",
+  "yt_title": "You Can See Your Own Nose All Day (Your Brain Hides It)",
+  "palette": 2,
+  "tags": [
+   "brain",
+   "vision",
+   "psychology",
+   "science",
+   "facts"
+  ],
+  "hook": {
+   "en": "Your nose is in your vision all day. You just never notice.",
+   "hi": "आपकी नाक पूरे दिन आपकी नज़र में रहती है। बस आप ध्यान नहीं देते।"
+  },
+  "phrases": [
+   {
+    "en": "Close one eye and look at the side of your nose.",
+    "hi": "एक आँख बंद करो और अपनी नाक का किनारा देखो।"
+   },
+   {
+    "en": "It's right there in your field of view.",
+    "hi": "वो आपकी नज़र के दायरे में ही है।"
+   },
+   {
+    "en": "Your brain ignores things that never change.",
+    "hi": "दिमाग उन चीज़ों को अनदेखा कर देता है जो कभी बदलती नहीं।"
+   },
+   {
+    "en": "This is called neural adaptation.",
+    "hi": "इसे न्यूरल एडैप्टेशन कहते हैं।"
+   },
+   {
+    "en": "Same reason you stop feeling your clothes on your skin.",
+    "hi": "इसी वजह से आपको अपने कपड़े त्वचा पर महसूस होना बंद हो जाते हैं।"
+   }
+  ],
+  "cards": {}
+ },
+ {
+  "id": "tickle-yourself",
+  "title": "WHY CAN'T YOU\nTICKLE YOURSELF?",
+  "yt_title": "Why You Can't Tickle Yourself",
+  "palette": 3,
+  "tags": [
+   "brain",
+   "body",
+   "psychology",
+   "science",
+   "facts"
+  ],
+  "hook": {
+   "en": "Your brain is the reason you can't tickle yourself.",
+   "hi": "आप खुद को गुदगुदी क्यों नहीं कर सकते, इसकी वजह आपका दिमाग है।"
+  },
+  "phrases": [
+   {
+    "en": "When you move, your brain predicts the touch.",
+    "hi": "जब आप हिलते हो, तो दिमाग पहले से छुअन का अंदाज़ा लगा लेता है।"
+   },
+   {
+    "en": "A predicted touch feels weaker.",
+    "hi": "जिस छुअन का अंदाज़ा हो, वो कमज़ोर लगती है।"
+   },
+   {
+    "en": "When someone else tickles you, there's no prediction.",
+    "hi": "जब कोई और गुदगुदी करे, तो अंदाज़ा नहीं होता।"
+   },
+   {
+    "en": "The surprise is a big part of why it works.",
+    "hi": "वही चौंकाने वाली बात असर की बड़ी वजह है।"
+   },
+   {
+    "en": "Scientists think this helps your brain tell your own actions from outside events.",
+    "hi": "वैज्ञानिक मानते हैं कि इससे दिमाग अपनी हरकतों और बाहरी घटनाओं में फ़र्क कर पाता है।"
+   }
+  ],
+  "cards": {}
+ }
+]

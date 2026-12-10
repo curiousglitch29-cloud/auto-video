@@ -1,0 +1,76 @@
+# Curious Glitch - setup guide (Hinglish)
+
+Is repo me jo hai:
+
+- `make_video.py` - video banata hai (Hindi awaaz, English captions, cartoon host, zoom/pop-ups/sound effects)
+- `upload_youtube.py` - video YouTube par upload karta hai
+- `topics.json` - 30 daily Shorts ki scripts
+- `long_topics.json` - hafte wali long videos ki scripts (abhi 2)
+- `.github/workflows/daily.yml` - roz subah 9:00 baje (India time) Short
+- `.github/workflows/weekly.yml` - har Sunday 11:00 baje (India time) long video
+- `get_refresh_token.py` - sirf ek baar token nikalne ke liye (already ho chuka)
+
+## Step A: Files GitHub par upload karo (ek baar)
+
+1. Is zip ko extract karo. Ek folder `auto-video` milega.
+2. github.com par apna **auto-video** repo kholo (private wala).
+3. **Add file > Upload files** dabao.
+4. Folder ke **andar ki saari files aur `.github` folder** drag karke page par chhod do.
+   `client_secret.json` ko upload **mat** karna.
+5. Neeche **Commit changes** dabao.
+6. Repo me `.github/workflows/daily.yml` aur `weekly.yml` dikhni chahiye. Nahi dikhein to `.github` folder alag se drag karke dobara upload karo.
+
+## Step B: Pehla test (private video)
+
+1. Repo ke upar **Actions** tab kholo.
+2. Pehli baar ek button aayega, "I understand my workflows, go ahead and enable them". Use dabao.
+3. Left me **Daily Short** chuno.
+4. **Run workflow** dabao. **privacy** me `private` rehne do. **topic** me `venus-day` likho. Phir hara **Run workflow** dabao.
+5. 10 se 15 minute baad uske aage hara tick aana chahiye.
+6. YouTube Studio > Content me ek **Private** video dikhegi. Use kholkar dekho aur **awaaz sunkar** batao ki kaisi lagi.
+
+Red cross aaye to us run par click karke last step ke error ka text Claude ko bata do. Secrets mat bhejna.
+
+## Step C: Long video ka test
+
+1. Actions > **Weekly long video** > **Run workflow** (privacy `private`).
+2. 30 se 60 minute lag sakte hain. Hara tick aaye to Studio me private long video dekho.
+
+## Step D: Public karo
+
+Test videos achhi lagein to:
+
+1. Repo me **Settings > Secrets and variables > Actions > Variables** tab.
+2. **New repository variable**: Name `YT_PRIVACY`, Value `public`.
+3. Ab roz aur har hafte ki videos apne aap public upload hongi.
+
+## Awaaz badalni ho
+
+Variables me `TTS_VOICE` naam se ek variable banao.
+
+- Male: `hi-IN-MadhurNeural` (default)
+- Female: `hi-IN-SwaraNeural`
+
+Speed ya pitch badalni ho to Claude se bolo.
+
+## Roz kya hota hai
+
+1. Aaj ki date ke hisaab se `topics.json` se ek topic chunta hai.
+2. Hindi awaaz banata hai, video render karta hai, English captions lagata hai.
+3. Title, description aur tags apne aap lagte hain. Long video ka thumbnail bhi apne aap banta hai.
+4. YouTube par upload.
+
+30 scripts ke baad topics dobara se shuru ho jate hain. Isliye har mahine naye scripts Claude se mangwao aur `topics.json` replace kar do (repo me file kholo, pencil icon, paste, commit).
+
+## Agar kuch toote
+
+- **Login expire / "invalid_grant":** Google Cloud me app **In production** hona chahiye. Phir `get_refresh_token.py` dobara chalao aur `YT_REFRESH_TOKEN` secret badlo.
+- **Video private reh jati hai:** naye API project ki videos YouTube kabhi-kabhi private kar deta hai jab tak audit na ho. Studio me ek click se public kar sakte ho.
+- **Quota:** YouTube API roz kuch hi uploads allow karta hai. Roz 1 Short aur hafte me 1 long video iske andar hai.
+- **Voice nahi bani:** `REQUIRE_TTS` ki wajah se workflow fail ho jata hai, silent video upload nahi hoti. Dobara Run workflow karo.
+
+## Safety
+
+- `client_secret.json` aur token wali values kisi ko mat dena, chat me bhi nahi.
+- `client_secret.json` ko OneDrive se hata do (Documents folder OneDrive se sync hota hai).
+- Agar token kabhi leak ho jaye: myaccount.google.com/connections par app ka access hata do, phir `get_refresh_token.py` dobara chalao aur secret badlo.
