@@ -12,8 +12,8 @@
    "facts"
   ],
   "hook": {
-   "en": "You walk into a room and instantly forget why. Your brain isn't broken.",
-   "hi": "आप कमरे में जाते हैं और तुरंत भूल जाते हैं कि क्यों आए थे। आपका दिमाग खराब नहीं है।"
+   "en": "Walk through a door and your brain deletes your thoughts. Here's why.",
+   "hi": "दरवाज़े से गुज़रते ही आपका दिमाग आपके ख्याल मिटा देता है। वजह ये है।"
   },
   "phrases": [
    {
@@ -41,7 +41,11 @@
     "hi": "पहले वाले कमरे में वापस जाओ, तो अक्सर याद आ जाता है।"
    }
   ],
-  "cards": {}
+  "cards": {},
+  "closer": {
+   "en": "Which room did you forget why you entered?",
+   "hi": "आप आखिरी बार किस कमरे में आकर भूले थे कि क्यों आए?"
+  }
  },
  {
   "id": "eye-jump",
@@ -56,8 +60,8 @@
    "science"
   ],
   "hook": {
-   "en": "Your eyes jump around all day, and your brain deletes the footage.",
-   "hi": "आपकी आँखें दिनभर इधर-उधर कूदती हैं, और आपका दिमाग वो फुटेज डिलीट कर देता है।"
+   "en": "Right now, your eyes are skipping footage. And you never notice.",
+   "hi": "अभी इसी वक़्त आपकी आँखें फुटेज छोड़ रही हैं। और आपको पता भी नहीं चलता।"
   },
   "phrases": [
    {
@@ -85,7 +89,11 @@
     "hi": "वो आपका दिमाग गायब पल को जोड़ रहा होता है।"
    }
   ],
-  "cards": {}
+  "cards": {},
+  "closer": {
+   "en": "Blink and tell me: did you notice?",
+   "hi": "पलक झपकाओ और बताओ, क्या आपको कुछ पता चला?"
+  }
  },
  {
   "id": "blind-spot",
@@ -129,7 +137,11 @@
     "hi": "एक जगह वो बिंदु गायब हो जाएगा।"
    }
   ],
-  "cards": {}
+  "cards": {},
+  "closer": {
+   "en": "Did you find your blind spot? Comment yes!",
+   "hi": "क्या आपको अपना ब्लाइंड स्पॉट मिला? कमेंट में हाँ लिखो!"
+  }
  },
  {
   "id": "mandela",
@@ -173,7 +185,11 @@
     "hi": "जब कई लोग एक जैसा अंदाज़ा लगाते हैं, तो एक जैसी गलती करते हैं।"
    }
   ],
-  "cards": {}
+  "cards": {},
+  "closer": {
+   "en": "What is your Mandela effect memory?",
+   "hi": "आपकी मैंडेला इफ़ेक्ट वाली याद कौन सी है?"
+  }
  },
  {
   "id": "boltzmann",
@@ -217,7 +233,11 @@
     "hi": "वो इसे एक टेस्ट की तरह इस्तेमाल करते हैं: अगर कोई थ्योरी ऐसे बहुत ज़्यादा दिमाग बताए, तो थ्योरी शायद गलत है।"
    }
   ],
-  "cards": {}
+  "cards": {},
+  "closer": {
+   "en": "Would you believe this one? Yes or no?",
+   "hi": "क्या आप इस पर यकीन करोगे? हाँ या ना?"
+  }
  },
  {
   "id": "simulation",
@@ -261,7 +281,11 @@
     "hi": "पर हक़ीक़त के बारे में सोचने का ये मज़ेदार तरीका है।"
    }
   ],
-  "cards": {}
+  "cards": {},
+  "closer": {
+   "en": "Real world or simulation? Vote in the comments!",
+   "hi": "असली दुनिया या सिमुलेशन? कमेंट में वोट करो!"
+  }
  },
  {
   "id": "memory-remix",
@@ -305,7 +329,11 @@
     "hi": "पूरा यकीन होना, सही होना नहीं होता।"
    }
   ],
-  "cards": {}
+  "cards": {},
+  "closer": {
+   "en": "Which memory of yours might be fake?",
+   "hi": "आपकी कौन सी याद नकली हो सकती है?"
+  }
  },
  {
   "id": "phantom-buzz",
@@ -345,7 +373,11 @@
     "hi": "ये नुकसानदेह नहीं है। बस दिमाग ज़रूरत से ज़्यादा तैयार बैठा है।"
    }
   ],
-  "cards": {}
+  "cards": {},
+  "closer": {
+   "en": "Felt a phantom buzz today? Be honest!",
+   "hi": "आज फ़ोन का झूठा वाइब्रेशन महसूस हुआ? सच बताओ!"
+  }
  },
  {
   "id": "cocktail-party",
@@ -385,7 +417,11 @@
     "hi": "ये आपके काम की चीज़ों के लिए एक बिल्ट-इन अलार्म है।"
    }
   ],
-  "cards": {}
+  "cards": {},
+  "closer": {
+   "en": "Whose voice can you always pick out?",
+   "hi": "भीड़ में आप किसकी आवाज़ तुरंत पहचान लेते हो?"
+  }
  },
  {
   "id": "recorded-voice",
@@ -400,8 +436,8 @@
    "facts"
   ],
   "hook": {
-   "en": "Your voice sounds strange in recordings. Here's why.",
-   "hi": "रिकॉर्डिंग में आपकी आवाज़ अजीब क्यों लगती है? वजह ये है।"
+   "en": "You have never heard your real voice. Not once.",
+   "hi": "आपने अपनी असली आवाज़ कभी नहीं सुनी। एक बार भी नहीं।"
   },
   "phrases": [
    {
@@ -425,7 +461,11 @@
     "hi": "यही वो आवाज़ है जो बाकी सब हमेशा से सुनते आए हैं।"
    }
   ],
-  "cards": {}
+  "cards": {},
+  "closer": {
+   "en": "Do you hate your recorded voice too?",
+   "hi": "क्या आपको भी अपनी रिकॉर्ड की हुई आवाज़ पसंद नहीं?"
+  }
  },
  {
   "id": "time-speeds-up",
@@ -469,7 +509,11 @@
     "hi": "नई चीज़ें करो, तो समय लंबा लग सकता है।"
    }
   ],
-  "cards": {}
+  "cards": {},
+  "closer": {
+   "en": "Does time feel faster to you too?",
+   "hi": "क्या आपको भी समय तेज़ चलता लगता है?"
+  }
  },
  {
   "id": "endless-scroll",
@@ -513,7 +557,11 @@
     "hi": "ट्रिक पता हो, तो फ़ोन नीचे रखना आसान हो जाता है।"
    }
   ],
-  "cards": {}
+  "cards": {},
+  "closer": {
+   "en": "Be honest, how long did you scroll today?",
+   "hi": "सच बताओ, आज आपने कितनी देर स्क्रॉल किया?"
+  }
  },
  {
   "id": "baby-memories",
@@ -553,7 +601,11 @@
     "hi": "इसलिए वो शुरुआती यादें ज़्यादातर टिकती नहीं।"
    }
   ],
-  "cards": {}
+  "cards": {},
+  "closer": {
+   "en": "What is your earliest memory? Tell me!",
+   "hi": "आपकी सबसे पुरानी याद क्या है? बताओ!"
+  }
  },
  {
   "id": "venus-day",
@@ -599,6 +651,10 @@
   ],
   "cards": {
    "3": "243 > 225 days"
+  },
+  "closer": {
+   "en": "Would you live on Venus? Comment below!",
+   "hi": "क्या आप शुक्र ग्रह पर रहना चाहोगे? कमेंट करो!"
   }
  },
  {
@@ -645,6 +701,10 @@
   ],
   "cards": {
    "4": "~170,000 years"
+  },
+  "closer": {
+   "en": "Did you think sunlight was only eight minutes old?",
+   "hi": "क्या आपको लगता था धूप सिर्फ़ आठ मिनट पुरानी है?"
   }
  },
  {
@@ -661,7 +721,7 @@
   ],
   "hook": {
    "en": "A spacecraft launched in 1977 just reached a distance light needs a full day to cross.",
-   "hi": "1977 में छोड़ा गया एक यान अब इतनी दूर है कि रोशनी को वहाँ पहुँचने में पूरा एक दिन लगता है।"
+   "hi": "उन्नीस सौ सतहत्तर में छोड़ा गया एक यान अब इतनी दूर है कि रोशनी को वहाँ पहुँचने में पूरा एक दिन लगता है।"
   },
   "phrases": [
    {
@@ -691,6 +751,10 @@
   ],
   "cards": {
    "1": "~26 billion km"
+  },
+  "closer": {
+   "en": "Where do you think Voyager is going next?",
+   "hi": "आपके हिसाब से वॉयजर आगे कहाँ जाएगा?"
   }
  },
  {
@@ -735,7 +799,11 @@
     "hi": "बहुत बड़े ब्लैक होल में, हालात इतने बिगड़ने से पहले आप उसका किनारा पार कर सकते हो।"
    }
   ],
-  "cards": {}
+  "cards": {},
+  "closer": {
+   "en": "Would you ever fall into a black hole?",
+   "hi": "क्या आप कभी ब्लैक होल में गिरना चाहोगे?"
+  }
  },
  {
   "id": "neutron-star",
@@ -775,7 +843,11 @@
     "hi": "सिर्फ़ एक चम्मच का वज़न अरबों टन होगा।"
    }
   ],
-  "cards": {}
+  "cards": {},
+  "closer": {
+   "en": "Is this the craziest space fact you know?",
+   "hi": "क्या ये आपका सुना हुआ सबसे अजीब स्पेस फ़ैक्ट है?"
+  }
  },
  {
   "id": "stardust",
@@ -790,8 +862,8 @@
    "science"
   ],
   "hook": {
-   "en": "The carbon, oxygen and iron in your body were made inside stars.",
-   "hi": "आपके शरीर का कार्बन, ऑक्सीजन और लोहा तारों के अंदर बना है।"
+   "en": "The iron in your blood was made inside a dying star.",
+   "hi": "आपके खून का लोहा एक मरते हुए तारे के अंदर बना था।"
   },
   "phrases": [
    {
@@ -815,7 +887,11 @@
     "hi": "बाद में वही ग्रह बने, और आख़िर में आप।"
    }
   ],
-  "cards": {}
+  "cards": {},
+  "closer": {
+   "en": "Tell a friend they are made of stars!",
+   "hi": "अपने दोस्त को बताओ कि वो तारों से बना है!"
+  }
  },
  {
   "id": "moon-drift",
@@ -861,6 +937,10 @@
   ],
   "cards": {
    "2": "3.8 cm / year"
+  },
+  "closer": {
+   "en": "Will you miss the Moon when it drifts away?",
+   "hi": "जब चाँद दूर जाएगा तो क्या आप उसे याद करोगे?"
   }
  },
  {
@@ -901,7 +981,11 @@
     "hi": "जितना दूर देखो, उतना पुराना वक़्त दिखता है।"
    }
   ],
-  "cards": {}
+  "cards": {},
+  "closer": {
+   "en": "What would you send to the past? Comment!",
+   "hi": "आप अतीत को क्या संदेश भेजोगे? कमेंट करो!"
+  }
  },
  {
   "id": "astronauts-taller",
@@ -941,7 +1025,11 @@
     "hi": "पृथ्वी पर लौटकर वो वापस पहले जैसे हो जाते हैं।"
    }
   ],
-  "cards": {}
+  "cards": {},
+  "closer": {
+   "en": "Would you want to be taller in space?",
+   "hi": "क्या आप अंतरिक्ष में लंबे होना चाहोगे?"
+  }
  },
  {
   "id": "space-smell",
@@ -981,7 +1069,11 @@
     "hi": "ये अंतरिक्ष की सबसे अजीब रिपोर्टों में से एक है।"
    }
   ],
-  "cards": {}
+  "cards": {},
+  "closer": {
+   "en": "What do you think space smells like?",
+   "hi": "आपके हिसाब से अंतरिक्ष की खुशबू कैसी होगी?"
+  }
  },
  {
   "id": "mars-blue-sunset",
@@ -1021,7 +1113,11 @@
     "hi": "पृथ्वी पर सूर्यास्त लाल होता है। मंगल पर रंग उलट जाते हैं।"
    }
   ],
-  "cards": {}
+  "cards": {},
+  "closer": {
+   "en": "Would you watch a sunset on Mars?",
+   "hi": "क्या आप मंगल पर सूर्यास्त देखना चाहोगे?"
+  }
  },
  {
   "id": "earth-speed",
@@ -1036,8 +1132,8 @@
    "science"
   ],
   "hook": {
-   "en": "You're sitting still. But you're moving at over 100,000 kilometres an hour.",
-   "hi": "आप बैठे हैं। पर आप एक लाख किलोमीटर प्रति घंटे से भी तेज़ चल रहे हो।"
+   "en": "You are sitting still. You are also moving faster than any bullet.",
+   "hi": "आप बैठे हैं। फिर भी आप किसी भी गोली से तेज़ चल रहे हैं।"
   },
   "phrases": [
    {
@@ -1063,6 +1159,10 @@
   ],
   "cards": {
    "0": "~107,000 km/h"
+  },
+  "closer": {
+   "en": "Did you feel that? No? Exactly!",
+   "hi": "कुछ महसूस हुआ? नहीं ना? यही तो बात है!"
   }
  },
  {
@@ -1103,7 +1203,11 @@
     "hi": "दूसरा हिस्सा अँधेरा नहीं है। उसे भी उतनी ही धूप मिलती है।"
    }
   ],
-  "cards": {}
+  "cards": {},
+  "closer": {
+   "en": "Have you ever seen the far side? Comment!",
+   "hi": "क्या आपने चाँद का पिछला हिस्सा देखा है? बताओ!"
+  }
  },
  {
   "id": "gps-einstein",
@@ -1143,7 +1247,11 @@
     "hi": "इसलिए इंजीनियर रिलेटिविटी को सिस्टम में ही जोड़ देते हैं।"
    }
   ],
-  "cards": {}
+  "cards": {},
+  "closer": {
+   "en": "Thank Einstein next time maps work!",
+   "hi": "अगली बार मैप चले तो आइंस्टीन को धन्यवाद बोलना!"
+  }
  },
  {
   "id": "brain-energy",
@@ -1185,6 +1293,10 @@
   ],
   "cards": {
    "1": "~20% of energy"
+  },
+  "closer": {
+   "en": "Is your brain tired right now? Same!",
+   "hi": "क्या आपका दिमाग अभी थका है? मेरा भी!"
   }
  },
  {
@@ -1225,7 +1337,11 @@
     "hi": "इसी वजह से आपको अपने कपड़े त्वचा पर महसूस होना बंद हो जाते हैं।"
    }
   ],
-  "cards": {}
+  "cards": {},
+  "closer": {
+   "en": "Did you just notice your nose? Gotcha!",
+   "hi": "क्या अभी आपको अपनी नाक दिखी? पकड़ लिया!"
+  }
  },
  {
   "id": "tickle-yourself",
@@ -1265,6 +1381,10 @@
     "hi": "वैज्ञानिक मानते हैं कि इससे दिमाग अपनी हरकतों और बाहरी घटनाओं में फ़र्क कर पाता है।"
    }
   ],
-  "cards": {}
+  "cards": {},
+  "closer": {
+   "en": "Try it. Did it work? Tell me!",
+   "hi": "कोशिश करो। क्या हुआ? बताओ!"
+  }
  }
 ]

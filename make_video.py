@@ -8,18 +8,21 @@
 
 Output: out/video.mp4, out/meta.json (+ out/thumbnail.jpg for long videos)
 """
-import argparse, asyncio, datetime, functools, json, math, os, random, shutil, subprocess, sys, tempfile, wave
+import argparse, asyncio, datetime, functools, json, math, os, random, re, shutil, subprocess, sys, tempfile, wave
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont
+import scenes
 
 FPS, SS, SR = 30, 2, 44100
 HERE = os.path.dirname(os.path.abspath(__file__))
 FONT_DIRS = ["/usr/share/fonts/truetype/freefont", "/usr/share/fonts/truetype/dejavu"]
 INK = (40, 28, 24)
 VOICE = os.environ.get("TTS_VOICE", "hi-IN-MadhurNeural")  # Hindi narration; try hi-IN-SwaraNeural for a female voice
-RATE = os.environ.get("TTS_RATE", "+8%")
+RATE = os.environ.get("TTS_RATE", "+12%")
 PITCH = os.environ.get("TTS_PITCH", "+2Hz")
 REQUIRE_TTS = os.environ.get("REQUIRE_TTS") == "1"
+END_PAD = 0.14      # silence kept after each spoken line (small = punchy)
+SHOT_LEN = 2.2      # a new camera shot every ~2 seconds
 
 PALETTES = [  # top, bottom, (unused), ground, accent
     ((255, 238, 196), (200, 238, 224), None, (194, 142, 96), (255, 120, 60)),
@@ -94,17 +97,32 @@ def make_layout(mode):
 
 
 # ------------------------------------------------------------------ narration
-async def _tts_one(text, path):
+def _shift(base, delta, unit):
+    """'+12%' + 4 -> '+16%'"""
+    try:
+        v = int(base.replace(unit, "").replace("+", "")) + delta
+    except ValueError:
+        v = delta
+    return f"{v:+d}{unit}"
+
+
+STYLES = {  # kind -> (rate change in %, pitch change in Hz): hooks and questions are livelier, reveals are slower
+    "hook": (6, 4), "question": (-2, 4), "reveal": (-6, 3), "body": (0, 0), "outro": (2, 2),
+}
+
+
+async def _tts_one(text, path, style="body"):
     import edge_tts
-    await edge_tts.Communicate(text, VOICE, rate=RATE, pitch=PITCH).save(path)
+    dr, dp = STYLES.get(style, STYLES["body"])
+    await edge_tts.Communicate(text, VOICE, rate=_shift(RATE, dr, "%"), pitch=_shift(PITCH, dp, "Hz")).save(path)
 
 
-async def _tts_all(lines, paths):
-    for text, path in zip(lines, paths):
+async def _tts_all(lines, paths, styles):
+    for text, path, style in zip(lines, paths, styles):
         last = None
         for _ in range(3):
             try:
-                await asyncio.wait_for(_tts_one(text, path), 45)
+                await asyncio.wait_for(_tts_one(text, path, style), 45)
                 last = None
                 break
             except Exception as e:  # noqa
@@ -123,12 +141,17 @@ def media_duration(path):
         return 0.0
 
 
-def make_narration(lines, workdir, use_tts=True):
+def shot_count(dur):
+    return max(1, int(round(dur / SHOT_LEN)))
+
+
+def make_narration(lines, workdir, use_tts=True, styles=None):
+    styles = styles or ["body"] * len(lines)
     paths = [os.path.join(workdir, f"n{i}.mp3") for i in range(len(lines))]
     ok = False
     if use_tts:
         try:
-            asyncio.run(_tts_all(lines, paths))
+            asyncio.run(_tts_all(lines, paths, styles))
             ok = all(os.path.exists(p) and media_duration(p) > 0.2 for p in paths)
         except Exception as e:  # noqa
             print(f"TTS unavailable ({type(e).__name__}: {e}).", file=sys.stderr)
@@ -137,9 +160,9 @@ def make_narration(lines, workdir, use_tts=True):
     out = []
     for text, path in zip(lines, paths):
         if ok:
-            out.append((text, max(1.6, media_duration(path) + 0.30), path))
+            out.append((text, max(1.3, media_duration(path) + END_PAD), path))
         else:
-            out.append((text, max(1.8, 0.36 * len(text.split()) + 0.6), None))
+            out.append((text, max(1.5, 0.34 * len(text.split()) + 0.4), None))
     return out
 
 
@@ -235,6 +258,10 @@ def build_audio(segs, starts, workdir, out_path):
     for i, s in enumerate(segs):
         st = starts[i]
         put(sfx, bank["boom"] if i == 0 else bank["whoosh"], st, 0.9 if i == 0 else 0.5)
+        if s["kind"] == "body":
+            n_sh = shot_count(s["dur"])
+            for k in range(1, n_sh):
+                put(sfx, bank["pop"] if k % 2 else bank["whoosh"], st + k * s["dur"] / n_sh, 0.3)
         if s.get("stinger") and s["dur"] >= 2.0:
             put(sfx, bank["pop"], st + 0.4, 0.8)
         if s.get("card"):
@@ -569,7 +596,7 @@ def draw_caption(img, text, ts, dur):
     weights = [len(c) + 2 for c in ch]
     tot = sum(weights)
     w0 = 0.05
-    win = max(0.6, dur - 0.30 - w0)
+    win = max(0.6, dur - END_PAD - w0)
     starts, acc = [], 0
     for w in weights:
         starts.append(w0 + win * acc / tot)
@@ -635,18 +662,43 @@ def zoom_img(img, z, cx, cy, shake):
 
 
 # ------------------------------------------------------------------ one video frame
+LAYOUTS = ["split", "big", "close", "split_flip"]
+SHOT_POSES = ["point", "cheer", "think", "shrug", "idle", "point"]
+
+
+def shot_state(S, ts):
+    n = shot_count(S["dur"])
+    sl = S["dur"] / n
+    k = min(n - 1, int(ts / sl))
+    return k, ts - k * sl, n, sl
+
+
+def draw_main_scene(cv, S, k, cx, cy, r, tg, lt):
+    r = max(14, r * back(lt / 0.3))
+    name = S.get("scene")
+    if name and k != 2:  # third shot of a long line shows a plain icon for variety
+        scenes.draw_scene(cv, name, cx, cy, r, tg, C.pal)
+    else:
+        cv.ell(cx, cy, r, r, (255, 255, 255), ow=8)
+        draw_icon(cv, S["icon"], cx, cy, r * 1.36, tg)
+
+
 def render_segment(S, ts, tg):
     L, pal = C.L, C.pal
     W, H, gy = L["W"], L["H"], L["gy"]
-    cv = Cv(C.bgs[S["bgv"]])
+    portrait = W < H
+    body = S["kind"] == "body"
+    k, lt, n, sl = shot_state(S, ts) if body else (0, ts, 1, S["dur"])
+    cv = Cv(C.bgs[(S["bgv"] + k) % 4 if body else S["bgv"]])
     floaters(cv, tg)
     cv.rrect(0, gy, W, H, 0, pal[3], ow=0)
     cv.line([(0, gy), (W, gy)], 7)
     side, dx = S["side"], L["dx"]
-    talk = 1.0 if ts < S["dur"] - 0.30 else 0.0
+    talk = 1.0 if ts < S["dur"] - END_PAD else 0.0
     look = (-side * 0.8, -0.3)
     hx, ix = W / 2 + side * dx, W / 2 - side * dx
     iy, isz = L["icon_y"], L["icon_s"]
+    cam, z, sh = (W / 2, H * 0.55), 1.0, (0, 0)
 
     if S["kind"] == "hook":
         host(cv, W / 2, gy + 8, L["char"] * 1.12, tg, "wave", "excited", talk, 1, look=(0, -0.4))
@@ -655,25 +707,53 @@ def render_segment(S, ts, tg):
         host(cv, hx, gy + 8, L["char"], tg, "cheer", "excited", talk, -side, look=look)
         sub_button(cv, S["button"], ix, iy, ts)
     else:
-        host(cv, hx, gy + 8, L["char"], tg, S["pose"], S["emo"], talk, -side, look=look)
-        pop = back(ts / 0.35)
-        sz = max(12, isz * pop * (1 + 0.05 * math.sin(tg * 4)))
-        cv.ell(ix, iy, 0.66 * sz, 0.66 * sz, (255, 255, 255), ow=8)
-        draw_icon(cv, S["icon"], ix, iy, sz * 0.9, tg)
-        if S.get("card"):
-            info_card(cv, S["card"], ix, L["card_y"], ts)
-        if S.get("stinger") and S["dur"] >= 2.0:
-            R = W * 0.14 if W < H else 125
-            stinger(cv, S["stinger"], hx, max(R + 20, gy - 1.06 * L["char"] - R * 0.8), R, tg, ts - 0.4)
+        lay = LAYOUTS[(S["idx"] + k) % 4]
+        sd = -side if lay == "split_flip" else side
+        pose = S["pose"] if k == 0 else SHOT_POSES[(S["idx"] + k * 2) % len(SHOT_POSES)]
+        emo = S["emo"] if k == 0 else EMOS[(S["idx"] + k) % len(EMOS)]
+        lk = (-sd * 0.8, -0.3)
+        if lay in ("split", "split_flip"):
+            hxx, hsc, hgy = W / 2 + sd * dx, L["char"], gy + 8
+            host(cv, hxx, hgy, hsc, tg, pose, emo, talk, -sd, look=lk)
+            sc_cx = W / 2 - sd * dx
+            draw_main_scene(cv, S, k, sc_cx, iy, 0.66 * isz, tg, lt)
+        elif lay == "big":
+            sc_cx = W / 2 - sd * (W * 0.12 if portrait else W * 0.17)
+            draw_main_scene(cv, S, k, sc_cx, iy - (60 if portrait else 0), isz * (0.98 if portrait else 0.95), tg, lt)
+            hxx, hsc, hgy = W / 2 + sd * (W * 0.30 if portrait else W * 0.31), L["char"] * (0.62 if portrait else 0.78), gy + 8
+            host(cv, hxx, hgy, hsc, tg, pose, emo, talk, -sd, look=lk)
+        else:
+            hxx, hsc, hgy = W / 2 + sd * W * 0.10, L["char"] * (1.42 if portrait else 1.28), gy + (150 if portrait else 120)
+            host(cv, hxx, hgy, hsc, tg, pose, emo, talk, -sd, look=(-sd * 0.5, -0.2))
+            sc_cx = W / 2 - sd * (W * 0.27 if portrait else W * 0.30)
+            draw_main_scene(cv, S, k, sc_cx, iy - (140 if portrait else 40), isz * (0.46 if portrait else 0.5), tg, lt)
+        if S.get("card") and k % 2 == 0:
+            info_card(cv, S["card"], W / 2 if portrait else sc_cx, L["card_y"], lt)
+        if S.get("stinger") and S["dur"] >= 2.0 and k == 0:
+            R = W * 0.14 if portrait else 125
+            stinger(cv, S["stinger"], hxx, max(R + 20, hgy - 1.06 * hsc - R * 0.8), R, tg, lt - 0.4)
+        # camera: every shot moves differently
+        p, mode = lt / sl, (S["idx"] + k) % 4
+        if mode == 0:
+            z = 1.0 + 0.10 * p
+        elif mode == 1:
+            z = 1.12 - 0.10 * p
+        elif mode == 2:
+            z, cam = 1.08, (W / 2 + (p - 0.5) * 0.10 * W, H * 0.55)
+        else:
+            z, cam = 1.03 + 0.09 * p, (sc_cx, H * 0.5)
+        z += 0.10 * max(0.0, 1 - lt / 0.2) ** 2
+        if k > 0 and lt < 0.16:
+            sh = (14 * math.sin(tg * 95), 10 * math.cos(tg * 80))
 
     img = cv.final()
-    z = 1 + 0.09 * max(0.0, 1 - ts / 0.30) ** 2 + 0.04 * ts / max(1.0, S["dur"]) + (0.05 if S["kind"] == "hook" else 0)
-    sh = (0, 0)
-    if S.get("stinger") and 0.4 <= ts < 0.62:
-        sh = (14 * math.sin(tg * 95), 10 * math.cos(tg * 80))
-    img = zoom_img(img, z, W / 2, H * 0.55, sh)
-    if ts < 0.09 and (S["kind"] == "hook" or S.get("stinger")):
-        img = Image.blend(img, Image.new("RGB", (W, H), (255, 255, 255)), 0.55 * (1 - ts / 0.09))
+    if not body:
+        z = 1 + 0.09 * max(0.0, 1 - ts / 0.30) ** 2 + 0.04 * ts / max(1.0, S["dur"]) + (0.05 if S["kind"] == "hook" else 0)
+        if S.get("stinger") and 0.4 <= ts < 0.62:
+            sh = (14 * math.sin(tg * 95), 10 * math.cos(tg * 80))
+    img = zoom_img(img, z, cam[0], cam[1], sh)
+    if (ts < 0.09 and (S["kind"] == "hook" or S.get("stinger"))) or (body and k > 0 and lt < 0.07):
+        img = Image.blend(img, Image.new("RGB", (W, H), (255, 255, 255)), 0.5 * (1 - (lt if body and k > 0 else ts) / (0.07 if body and k > 0 else 0.09)))
 
     if S["kind"] == "hook":
         draw_title(img, C.topic["title"], ts)
@@ -726,12 +806,42 @@ def pick_topic(topics, topic_id, mode):
     return topics[(n // 7 if mode == "long" else n) % len(topics)]
 
 
+TEASES = [
+    {"en": "But it gets weirder.", "hi": "पर बात इससे भी अजीब है।"},
+    {"en": "Here's the crazy part.", "hi": "असली पागलपन अब आता है।"},
+    {"en": "Wait, it gets better.", "hi": "रुको, आगे और मज़ेदार है।"},
+    {"en": "And that's not even the strange part.", "hi": "और ये सबसे अजीब हिस्सा भी नहीं है।"},
+    {"en": "Stay with me, this is wild.", "hi": "ज़रा रुको, ये कमाल की बात है।"},
+    {"en": "Let me explain.", "hi": "चलो, समझाता हूँ।"},
+]
+CLOSER = {"en": "Did you know this? Tell me in the comments!", "hi": "क्या आपको ये पता था? कमेंट में बताओ!"}
+NUM_RE = re.compile(r"(\d[\d,]*(?:\.\d+)?)\s*(%|percent|billion kilometres|billion|million|thousand|km/h|kilometres per hour|kilometres|"
+                    r"centimetres|tonnes|years|days|minutes|seconds|microseconds|light-day)?", re.I)
+
+
+def auto_number(text):
+    m = NUM_RE.search(text)
+    if not m:
+        return None
+    n, unit = m.group(1), (m.group(2) or "")
+    if not unit and len(n.replace(",", "")) == 4 and n.startswith(("19", "20")):
+        return n  # a year
+    if unit.lower() == "percent":
+        unit = "%"
+    label = f"{n}{unit}" if unit == "%" else f"{n} {unit}".strip()
+    return label if len(label) <= 20 else None
+
+
 def build_segments(topic, mode):
-    segs = []
-    segs.append(dict(kind="hook", text=pair(topic["hook"])[0], narr=pair(topic["hook"])[1], sec=0, heading="Intro"))
+    seed = sum(map(ord, topic["id"]))
+    segs = [dict(kind="hook", text=pair(topic["hook"])[0], narr=pair(topic["hook"])[1], sec=0, heading="Intro", style="hook")]
     if mode == "short":
+        en, hi = pair(topic.get("tease") or TEASES[seed % len(TEASES)])
+        segs.append(dict(kind="body", text=en, narr=hi, sec=0, extra="tease", style="hook"))
         for p in topic["phrases"]:
             segs.append(dict(kind="body", text=pair(p)[0], narr=pair(p)[1], sec=0))
+        en, hi = pair(topic.get("closer") or CLOSER)
+        segs.append(dict(kind="body", text=en, narr=hi, sec=0, extra="closer", style="question"))
     else:
         for si, sec in enumerate(topic["sections"]):
             for j, line in enumerate(sec["lines"]):
@@ -739,30 +849,41 @@ def build_segments(topic, mode):
                                  heading=sec["heading"],
                                  banner=(f"{si + 1} · {sec['heading'].upper()}" if j == 0 and si > 0 else None)))
     segs.append(dict(kind="outro", text=OUTRO[mode]["en"], narr=OUTRO[mode]["hi"], sec=segs[-1]["sec"],
-                     button="FOLLOW" if mode == "short" else "SUBSCRIBE"))
-    seed = sum(map(ord, topic["id"]))
+                     button="FOLLOW" if mode == "short" else "SUBSCRIBE", style="outro"))
     icons = topic.get("icons") or ICONS
-    bi = 0
+    hint = topic.get("title", "") + " " + topic.get("yt_title", "")
+    bi, prev_scene = 0, None
     for i, s in enumerate(segs):
         s["idx"] = i
         s["side"] = -1 if i % 2 == 0 else 1
         s["bgv"] = 1 if s["kind"] == "hook" else (i % 4)
         if s["kind"] != "body":
             continue
+        if s.get("extra"):
+            s["pose"], s["emo"] = ("shrug", "smirk") if s["extra"] == "tease" else ("point", "excited")
+            s["icon"] = "spark" if s["extra"] == "tease" else "question"
+            s["scene"], s["stinger"], s["card"] = None, None, None
+            continue
         s["pose"], s["emo"] = POSES[bi % len(POSES)], EMOS[bi % len(EMOS)]
         s["icon"] = icons[(bi + seed) % len(icons)]
+        sc = (topic.get("scenes", {}).get(str(bi)) or scenes.auto_scene(s["text"], hint if bi == 0 else ""))
+        if sc == prev_scene:
+            sc = None
+        s["scene"] = prev_scene = sc if sc else prev_scene if False else sc
+        if not sc:
+            prev_scene = None
         st = topic.get("stingers", {}).get(str(bi))
         if st is None:
-            if mode == "short" and bi % 2 == 1:
-                st = AUTO_STING[(bi // 2) % len(AUTO_STING)]
+            if mode == "short" and bi % 3 == 1:
+                st = AUTO_STING[(bi // 3) % len(AUTO_STING)]
             elif mode == "long" and bi % 9 == 5:
                 st = AUTO_STING[(bi // 9) % len(AUTO_STING)]
         s["stinger"] = st
-        s["card"] = topic.get("cards", {}).get(str(bi)) if mode == "short" else None
+        s["card"] = (topic.get("cards", {}).get(str(bi)) or auto_number(s["text"])) if mode == "short" else None
         if s["text"].rstrip().endswith("?"):
-            s["pose"], s["emo"] = "think", "think"
+            s["pose"], s["emo"], s["style"] = "think", "think", "question"
         elif st:
-            s["pose"], s["emo"] = "shock", "shock"
+            s["pose"], s["emo"], s["style"] = "shock", "shock", "reveal"
         bi += 1
     return segs
 
@@ -795,7 +916,8 @@ def main():
     work = tempfile.mkdtemp(prefix="av_")
 
     segs = build_segments(C.topic, mode)
-    narr = make_narration([s["narr"] for s in segs], work, use_tts=not (args.no_tts or args.preview))
+    narr = make_narration([s["narr"] for s in segs], work, use_tts=not (args.no_tts or args.preview),
+                          styles=[s.get("style", "body") for s in segs])
     for s, (_, dur, path) in zip(segs, narr):
         s["dur"], s["audio"] = dur, path
     C.total = sum(s["dur"] for s in segs)

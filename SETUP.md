@@ -74,3 +74,14 @@ Speed ya pitch badalni ho to Claude se bolo.
 - `client_secret.json` aur token wali values kisi ko mat dena, chat me bhi nahi.
 - `client_secret.json` ko OneDrive se hata do (Documents folder OneDrive se sync hota hai).
 - Agar token kabhi leak ho jaye: myaccount.google.com/connections par app ka access hata do, phir `get_refresh_token.py` dobara chalao aur secret badlo.
+
+---
+
+## Update v3 (zyada engaging video)
+
+Naye zip me `scenes.py` (nayi file), updated `make_video.py`, `topics.json` aur `upload_youtube.py` hain.
+GitHub repo me inhe **replace** karna hai:
+1. Repo kholo > **Add file > Upload files**.
+2. Zip extract karke **andar ki saari files** drag karo (`scenes.py` bhi). `.github` folder dobara upload karne ki zaroorat nahi, workflows wahi rahenge.
+3. **Commit changes** dabao. Purani files same naam se replace ho jayengi.
+4. Actions > **Daily Short** > Run workflow, privacy `private`, topic `stardust` se test karo aur Hindi awaaz sunkar batao.
