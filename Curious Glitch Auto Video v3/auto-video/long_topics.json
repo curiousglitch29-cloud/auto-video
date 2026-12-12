@@ -1,0 +1,300 @@
+[
+ {
+  "id": "simulation-long",
+  "title": "ARE WE IN A\nSIMULATION?",
+  "thumb": "ARE WE IN A\nSIMULATION?",
+  "yt_title": "Are We Living In A Simulation? The Real Argument Explained",
+  "palette": 4,
+  "tags": [
+   "simulation theory",
+   "philosophy",
+   "physics",
+   "nick bostrom",
+   "science explained",
+   "universe"
+  ],
+  "hook": {
+   "en": "Could everything you see be a computer program? Let's look at what serious thinkers actually argue.",
+   "hi": "क्या आप जो कुछ भी देखते हैं, वो एक कंप्यूटर प्रोग्राम हो सकता है? देखते हैं कि गंभीर विचारक असल में क्या कहते हैं।"
+  },
+  "sections": [
+   {
+    "heading": "Where the idea comes from",
+    "lines": [
+     {
+      "en": "You have probably heard people say that we might be living in a simulation.",
+      "hi": "आपने शायद सुना होगा कि हम किसी सिमुलेशन में जी रहे हो सकते हैं।"
+     },
+     {
+      "en": "It sounds like science fiction, and stories have played with it for decades.",
+      "hi": "ये साइंस फिक्शन जैसा लगता है, और कहानियाँ दशकों से इसके साथ खेलती आई हैं।"
+     },
+     {
+      "en": "But there is also a real argument, written by a real philosopher.",
+      "hi": "पर इसके पीछे एक असली तर्क भी है, जो एक असली फिलॉसफर ने लिखा है।"
+     },
+     {
+      "en": "In 2003, Nick Bostrom, a philosopher at Oxford, published a paper on exactly this.",
+      "hi": "दो हज़ार तीन में, ऑक्सफ़ोर्ड के फिलॉसफर निक बॉस्ट्रोम ने ठीक इसी पर एक पेपर छापा।"
+     },
+     {
+      "en": "He did not say we are in a simulation.",
+      "hi": "उन्होंने ये नहीं कहा कि हम सिमुलेशन में हैं।"
+     },
+     {
+      "en": "He said that one of three statements has to be true.",
+      "hi": "उन्होंने कहा कि तीन बातों में से एक सच होनी ही चाहिए।"
+     }
+    ]
+   },
+   {
+    "heading": "The three possibilities",
+    "lines": [
+     {
+      "en": "Possibility one: almost every civilization dies out before it can build realistic simulations.",
+      "hi": "पहली संभावना: लगभग हर सभ्यता, असली जैसे सिमुलेशन बनाने से पहले ही खत्म हो जाती है।"
+     },
+     {
+      "en": "Possibility two: advanced civilizations could build them, but almost none ever choose to.",
+      "hi": "दूसरी संभावना: उन्नत सभ्यताएँ उन्हें बना सकती हैं, पर लगभग कोई कभी बनाना नहीं चुनती।"
+     },
+     {
+      "en": "Possibility three: we are almost certainly living in one.",
+      "hi": "तीसरी संभावना: हम लगभग पक्का एक में जी रहे हैं।"
+     },
+     {
+      "en": "Why does the third one even show up?",
+      "hi": "तीसरी संभावना आती ही क्यों है?"
+     },
+     {
+      "en": "Think about video games. Each year, the worlds inside them get more detailed.",
+      "hi": "वीडियो गेम्स के बारे में सोचो। हर साल उनकी दुनिया ज़्यादा बारीक होती जाती है।"
+     },
+     {
+      "en": "Now imagine a civilization millions of years ahead of us.",
+      "hi": "अब सोचो कि कोई सभ्यता हमसे लाखों साल आगे है।"
+     },
+     {
+      "en": "If they can run huge numbers of simulated worlds, simulated minds would outnumber real ones.",
+      "hi": "अगर वो बहुत सारी नकली दुनियाएँ चला सकें, तो नकली दिमाग असली दिमागों से कहीं ज़्यादा होंगे।"
+     },
+     {
+      "en": "And if most minds are simulated, a random mind like yours is probably one of them.",
+      "hi": "और अगर ज़्यादातर दिमाग नकली हैं, तो आपका जैसा कोई भी दिमाग शायद उन्हीं में से एक होगा।"
+     }
+    ]
+   },
+   {
+    "heading": "The weak points",
+    "lines": [
+     {
+      "en": "It's a clever argument, but it rests on big assumptions.",
+      "hi": "ये एक चतुर तर्क है, पर ये बड़ी मान्यताओं पर टिका है।"
+     },
+     {
+      "en": "The first assumption is that a computer can create a conscious mind at all.",
+      "hi": "पहली मान्यता ये है कि कंप्यूटर कभी कोई चेतन दिमाग बना सकता है।"
+     },
+     {
+      "en": "Nobody knows whether that is possible.",
+      "hi": "किसी को नहीं पता कि ये मुमकिन है या नहीं।"
+     },
+     {
+      "en": "The second is that such a simulation would be affordable to run.",
+      "hi": "दूसरी मान्यता ये है कि ऐसा सिमुलेशन चलाना सस्ता होगा।"
+     },
+     {
+      "en": "Simulating every particle in a universe might need more computing power than any universe has.",
+      "hi": "किसी ब्रह्मांड के हर कण का सिमुलेशन करने के लिए शायद उससे भी ज़्यादा कंप्यूटिंग पावर चाहिए होगी।"
+     },
+     {
+      "en": "Some scientists also say that the idea can't be tested, so it isn't really science.",
+      "hi": "कुछ वैज्ञानिक ये भी कहते हैं कि इसे टेस्ट नहीं किया जा सकता, इसलिए ये असल में विज्ञान नहीं है।"
+     },
+     {
+      "en": "A few researchers have suggested possible tests, but so far no evidence has been found.",
+      "hi": "कुछ रिसर्चर्स ने संभावित टेस्ट सुझाए हैं, पर अब तक कोई सबूत नहीं मिला।"
+     }
+    ]
+   },
+   {
+    "heading": "So, does it matter?",
+    "lines": [
+     {
+      "en": "Here is the honest answer: nobody knows.",
+      "hi": "ईमानदार जवाब ये है: किसी को नहीं पता।"
+     },
+     {
+      "en": "The argument is a puzzle about probability and logic, not a discovery.",
+      "hi": "ये तर्क प्रायिकता और लॉजिक की एक पहेली है, कोई खोज नहीं।"
+     },
+     {
+      "en": "But it is useful, because it forces us to ask what we mean by real.",
+      "hi": "पर ये काम का है, क्योंकि ये हमें सोचने पर मजबूर करता है कि असली का मतलब क्या है।"
+     },
+     {
+      "en": "Even if it were true, your life would still feel the same.",
+      "hi": "अगर ये सच भी हो, तब भी आपकी ज़िंदगी वैसी ही महसूस होगी।"
+     },
+     {
+      "en": "Your friends, your food and your feelings would all still matter to you.",
+      "hi": "आपके दोस्त, आपका खाना और आपकी भावनाएँ, सब आपके लिए तब भी मायने रखेंगे।"
+     },
+     {
+      "en": "So enjoy the question, and keep an open mind.",
+      "hi": "तो इस सवाल का मज़ा लो, और दिमाग खुला रखो।"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "blackhole-long",
+  "title": "FALLING INTO\nA BLACK HOLE",
+  "thumb": "FALLING INTO\nA BLACK HOLE",
+  "yt_title": "What Would Actually Happen If You Fell Into A Black Hole?",
+  "palette": 2,
+  "tags": [
+   "black hole",
+   "space",
+   "physics",
+   "astronomy",
+   "science explained",
+   "spaghettification"
+  ],
+  "hook": {
+   "en": "What would really happen if you fell into a black hole? The answer depends on who is watching.",
+   "hi": "अगर आप सच में ब्लैक होल में गिरें, तो क्या होगा? इसका जवाब इस पर निर्भर करता है कि देख कौन रहा है।"
+  },
+  "sections": [
+   {
+    "heading": "What a black hole is",
+    "lines": [
+     {
+      "en": "A black hole is a region where gravity is so strong that nothing can escape, not even light.",
+      "hi": "ब्लैक होल वो जगह है जहाँ ग्रैविटी इतनी तेज़ है कि कुछ भी बाहर नहीं निकल सकता, रोशनी भी नहीं।"
+     },
+     {
+      "en": "Many form when a very massive star runs out of fuel and collapses.",
+      "hi": "कई तब बनते हैं जब कोई बहुत भारी तारा अपना ईंधन खत्म करके सिकुड़ जाता है।"
+     },
+     {
+      "en": "The point of no return is called the event horizon.",
+      "hi": "वापसी के नामुमकिन होने वाली सीमा को इवेंट होराइज़न कहते हैं।"
+     },
+     {
+      "en": "It isn't a wall or a surface. It is just a boundary in space.",
+      "hi": "ये कोई दीवार या सतह नहीं है। ये बस अंतरिक्ष में एक सीमा है।"
+     },
+     {
+      "en": "Cross it, and every possible path leads inward.",
+      "hi": "इसे पार करो, तो हर संभव रास्ता अंदर की तरफ़ जाता है।"
+     }
+    ]
+   },
+   {
+    "heading": "Falling in",
+    "lines": [
+     {
+      "en": "Now imagine you are falling feet first toward a black hole.",
+      "hi": "अब सोचो कि आप पैरों के बल एक ब्लैक होल की तरफ़ गिर रहे हो।"
+     },
+     {
+      "en": "Gravity pulls harder on the part of you that is closer.",
+      "hi": "ग्रैविटी आपके उस हिस्से को ज़्यादा ज़ोर से खींचती है जो ज़्यादा पास है।"
+     },
+     {
+      "en": "So your feet get pulled more than your head.",
+      "hi": "इसलिए आपके पैर, सिर से ज़्यादा खिंचते हैं।"
+     },
+     {
+      "en": "This stretching is called a tidal force.",
+      "hi": "इस खिंचाव को टाइडल फ़ोर्स कहते हैं।"
+     },
+     {
+      "en": "Near a small black hole, it would stretch you out long before you reached the horizon.",
+      "hi": "छोटे ब्लैक होल के पास, ये आपको होराइज़न तक पहुँचने से बहुत पहले ही खींचकर लंबा कर देगा।"
+     },
+     {
+      "en": "Scientists call this spaghettification.",
+      "hi": "वैज्ञानिक इसे स्पेगेटीफिकेशन कहते हैं।"
+     },
+     {
+      "en": "With a giant black hole, the stretching at the horizon is gentler.",
+      "hi": "बहुत बड़े ब्लैक होल में, होराइज़न पर खिंचाव हल्का होता है।"
+     },
+     {
+      "en": "You could cross the horizon without feeling anything special at that moment.",
+      "hi": "आप होराइज़न पार कर सकते हो और उस पल कुछ ख़ास महसूस भी नहीं होगा।"
+     }
+    ]
+   },
+   {
+    "heading": "What the outside world sees",
+    "lines": [
+     {
+      "en": "Now imagine a friend watching you from a safe distance.",
+      "hi": "अब सोचो कि आपका एक दोस्त दूर से, सुरक्षित जगह से आपको देख रहा है।"
+     },
+     {
+      "en": "Strong gravity slows time, an effect called time dilation.",
+      "hi": "तेज़ ग्रैविटी समय को धीमा कर देती है, जिसे टाइम डायलेशन कहते हैं।"
+     },
+     {
+      "en": "To your friend, you would seem to move slower and slower as you near the horizon.",
+      "hi": "आपके दोस्त को लगेगा कि होराइज़न के पास आते हुए आप धीमे और धीमे होते जा रहे हो।"
+     },
+     {
+      "en": "Your light would also be stretched, so you would look redder and dimmer.",
+      "hi": "आपकी रोशनी भी खिंचेगी, इसलिए आप ज़्यादा लाल और धुँधले दिखोगे।"
+     },
+     {
+      "en": "Eventually, you would fade from view.",
+      "hi": "आख़िर में आप नज़र से गायब हो जाओगे।"
+     },
+     {
+      "en": "From your own point of view, though, nothing slows down.",
+      "hi": "पर आपकी अपनी नज़र से, कुछ भी धीमा नहीं होता।"
+     },
+     {
+      "en": "Same event, two very different stories. That is relativity at work.",
+      "hi": "घटना एक ही, कहानियाँ दो बिल्कुल अलग। यही रिलेटिविटी है।"
+     }
+    ]
+   },
+   {
+    "heading": "What happens inside",
+    "lines": [
+     {
+      "en": "Inside the horizon, the path forward always leads toward the center.",
+      "hi": "होराइज़न के अंदर, आगे का रास्ता हमेशा केंद्र की तरफ़ जाता है।"
+     },
+     {
+      "en": "Our equations say the center is a singularity, where density becomes extreme.",
+      "hi": "हमारे समीकरण कहते हैं कि केंद्र एक सिंगुलैरिटी है, जहाँ घनत्व बेहद ज़्यादा हो जाता है।"
+     },
+     {
+      "en": "But that is also where our best theories stop working.",
+      "hi": "पर यही वो जगह है जहाँ हमारी सबसे अच्छी थ्योरियाँ काम करना बंद कर देती हैं।"
+     },
+     {
+      "en": "So, honestly, nobody knows what happens there.",
+      "hi": "इसलिए, सच कहें तो, वहाँ क्या होता है ये किसी को नहीं पता।"
+     },
+     {
+      "en": "Physicists also debate what happens to the information of everything that falls in.",
+      "hi": "फिजिसिस्ट्स इस पर भी बहस करते हैं कि अंदर गिरी हर चीज़ की जानकारी का क्या होता है।"
+     },
+     {
+      "en": "Solving that puzzle may help us understand gravity and quantum physics together.",
+      "hi": "ये पहेली सुलझ जाए, तो हम ग्रैविटी और क्वांटम फिजिक्स को साथ में समझ पाएँगे।"
+     },
+     {
+      "en": "So the safest way to explore a black hole is from far away.",
+      "hi": "इसलिए ब्लैक होल को देखने का सबसे सुरक्षित तरीका, दूर से देखना है।"
+     }
+    ]
+   }
+  ]
+ }
+]
