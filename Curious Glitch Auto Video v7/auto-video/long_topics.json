@@ -1,0 +1,646 @@
+[
+ {
+  "id": "bridges-long",
+  "title": "HOW BRIDGES\nREALLY WORK",
+  "thumb": "HOW BRIDGES\nREALLY WORK",
+  "yt_title": "How Bridges Really Work: Building Across Rivers, Gorges And Seas",
+  "palette": 3,
+  "tags": [
+   "bridges",
+   "engineering",
+   "how bridges work",
+   "suspension bridge",
+   "construction",
+   "explained"
+  ],
+  "hook": {
+   "en": "Every day you cross bridges without thinking. Let's find out how they stay up, and how engineers build them over rivers and canyons.",
+   "hi": "हम रोज़ पुलों से गुज़रते हैं, बिना सोचे। चलिए जानते हैं कि वो टिके कैसे रहते हैं, और इंजीनियर उन्हें नदियों और घाटियों के ऊपर कैसे बनाते हैं।"
+  },
+  "sections": [
+   {
+    "heading": "Why bridges stay up",
+    "lines": [
+     {
+      "en": "A bridge has one basic job: carry weight across a gap.",
+      "hi": "पुल का एक ही बुनियादी काम है: एक खाई के ऊपर से बोझ पार कराना।"
+     },
+     {
+      "en": "Engineers think about two main forces: compression, which squeezes, and tension, which stretches.",
+      "hi": "इंजीनियर दो मुख्य बलों के बारे में सोचते हैं: कम्प्रेशन, जो दबाता है, और टेंशन, जो खींचता है।"
+     },
+     {
+      "en": "Stone and concrete are great at being squeezed.",
+      "hi": "पत्थर और कंक्रीट दबाव सहने में बहुत अच्छे हैं।"
+     },
+     {
+      "en": "Steel cables are great at being stretched.",
+      "hi": "स्टील की केबल खिंचाव सहने में बहुत अच्छी हैं।"
+     },
+     {
+      "en": "Every bridge design is a clever way of sending the load into the right material.",
+      "hi": "हर पुल का डिज़ाइन बोझ को सही सामग्री तक पहुँचाने का एक चतुर तरीका है।"
+     },
+     {
+      "en": "A bridge also carries its own weight, traffic, wind, and even temperature changes.",
+      "hi": "पुल को अपना वज़न, ट्रैफ़िक, हवा, और तापमान के बदलाव भी सहने पड़ते हैं।"
+     },
+     {
+      "en": "That's why engineers add large safety margins to their calculations.",
+      "hi": "इसीलिए इंजीनियर अपनी गणनाओं में सुरक्षा का बड़ा मार्जिन जोड़ते हैं।"
+     }
+    ]
+   },
+   {
+    "heading": "The main types of bridge",
+    "lines": [
+     {
+      "en": "The simplest is a beam bridge, a flat deck resting on supports.",
+      "hi": "सबसे सरल बीम ब्रिज है, एक सपाट रास्ता जो खंभों पर टिका होता है।"
+     },
+     {
+      "en": "It works for short distances, but gets weak when stretched too far.",
+      "hi": "ये छोटी दूरी के लिए चलता है, पर बहुत लंबा होने पर कमज़ोर पड़ जाता है।"
+     },
+     {
+      "en": "An arch bridge curves upward, and turns weight into squeezing along the curve.",
+      "hi": "आर्च ब्रिज ऊपर की तरफ़ मुड़ा होता है, और वज़न को मोड़ के साथ दबाव में बदल देता है।"
+     },
+     {
+      "en": "The Romans built arch bridges and aqueducts that still stand today.",
+      "hi": "रोमन लोगों ने आर्च पुल और जलसेतु बनाए जो आज भी खड़े हैं।"
+     },
+     {
+      "en": "A suspension bridge hangs the deck from huge cables draped over tall towers.",
+      "hi": "सस्पेंशन ब्रिज में रास्ता ऊँचे मीनारों पर टँगी विशाल केबलों से लटका होता है।"
+     },
+     {
+      "en": "The Golden Gate Bridge is a famous suspension bridge, with a main span of about 1,280 metres.",
+      "hi": "गोल्डन गेट ब्रिज एक मशहूर सस्पेंशन ब्रिज है, जिसका मुख्य हिस्सा लगभग बारह सौ अस्सी मीटर है।"
+     },
+     {
+      "en": "A cable-stayed bridge connects the deck straight to the tower with angled cables.",
+      "hi": "केबल-स्टेड ब्रिज में रास्ता तिरछी केबलों से सीधे मीनार से जुड़ा होता है।"
+     },
+     {
+      "en": "The Millau Viaduct in France is a cable-stayed bridge taller than the Eiffel Tower.",
+      "hi": "फ्रांस का मिलौ वायाडक्ट एक केबल-स्टेड ब्रिज है जो एफ़िल टावर से भी ऊँचा है।"
+     }
+    ]
+   },
+   {
+    "heading": "Building in a flowing river",
+    "lines": [
+     {
+      "en": "Now the hard part: building the supports in the middle of a river.",
+      "hi": "अब मुश्किल हिस्सा: नदी के बीच में खंभे बनाना।"
+     },
+     {
+      "en": "You can't pour concrete into moving water.",
+      "hi": "बहते पानी में कंक्रीट नहीं डाला जा सकता।"
+     },
+     {
+      "en": "One trick is a cofferdam, a temporary wall that's pumped dry so workers can build the foundation.",
+      "hi": "एक तरकीब कॉफ़रडैम है, एक अस्थायी दीवार जिसका पानी निकाल दिया जाता है ताकि मज़दूर नींव बना सकें।"
+     },
+     {
+      "en": "For deeper water, engineers use a caisson, a giant hollow box sunk to the riverbed.",
+      "hi": "ज़्यादा गहरे पानी के लिए इंजीनियर कैसन इस्तेमाल करते हैं, यानी नदी के तल तक उतारा गया विशाल खोखला डिब्बा।"
+     },
+     {
+      "en": "The Brooklyn Bridge used caissons in the 1870s, and workers suffered from the bends.",
+      "hi": "ब्रुकलिन ब्रिज में अठारह सौ सत्तर के दशक में कैसन इस्तेमाल हुए, और मज़दूरों को बेंड्स की बीमारी हुई।"
+     },
+     {
+      "en": "Today, some bridges avoid the water altogether, by building outward from the shore.",
+      "hi": "आज कुछ पुल पानी को छुए बिना ही किनारे से आगे की तरफ़ बनाए जाते हैं।"
+     },
+     {
+      "en": "The deck can be assembled on land, then pushed out over the piers in small steps.",
+      "hi": "रास्ते को ज़मीन पर जोड़कर, छोटे-छोटे कदमों में खंभों के ऊपर से आगे खिसकाया जा सकता है।"
+     }
+    ]
+   },
+   {
+    "heading": "When bridges fail, and what we learned",
+    "lines": [
+     {
+      "en": "Bridges fail rarely, but each failure teaches something.",
+      "hi": "पुल बहुत कम टूटते हैं, पर हर हादसा कुछ सिखाता है।"
+     },
+     {
+      "en": "In 1940, the Tacoma Narrows Bridge twisted apart in a wind of about 64 kilometres per hour.",
+      "hi": "उन्नीस सौ चालीस में टकोमा नैरोज़ ब्रिज लगभग चौंसठ किलोमीटर प्रति घंटे की हवा में मुड़कर टूट गया।"
+     },
+     {
+      "en": "It was aeroelastic flutter, where wind and the bridge's motion feed each other.",
+      "hi": "ये एयरोइलास्टिक फ्लटर था, जहाँ हवा और पुल की हलचल एक-दूसरे को बढ़ाती हैं।"
+     },
+     {
+      "en": "Since then, engineers test bridge models in wind tunnels.",
+      "hi": "तब से इंजीनियर पुलों के मॉडल विंड टनल में टेस्ट करते हैं।"
+     },
+     {
+      "en": "Metal also expands in heat, so long bridges have expansion joints.",
+      "hi": "धातु गर्मी में फैलती भी है, इसलिए लंबे पुलों में एक्सपेंशन जॉइंट होते हैं।"
+     },
+     {
+      "en": "Rust and fatigue are slow enemies, so bridges need regular inspection and repair.",
+      "hi": "जंग और थकान धीमे दुश्मन हैं, इसलिए पुलों की नियमित जाँच और मरम्मत ज़रूरी है।"
+     },
+     {
+      "en": "Next time you cross a bridge, look for the joints, cables, and piers. Now you know what they do.",
+      "hi": "अगली बार पुल पार करो, तो जॉइंट, केबल और खंभे देखना। अब तुम्हें पता है कि वो क्या करते हैं।"
+     }
+    ]
+   }
+  ],
+  "fallback": [
+   "bridge",
+   "water",
+   "crane",
+   "gear"
+  ],
+  "mood": "epic"
+ },
+ {
+  "id": "dams-long",
+  "title": "HOW DAMS HOLD\nBACK THE WATER",
+  "thumb": "HOW DAMS HOLD\nBACK THE WATER",
+  "yt_title": "How Dams Work: The Engineering Behind Hoover Dam And Beyond",
+  "palette": 2,
+  "tags": [
+   "dams",
+   "hoover dam",
+   "engineering",
+   "concrete",
+   "how it works",
+   "water"
+  ],
+  "hook": {
+   "en": "A dam can hold back millions of tonnes of water. How? Let's look at the engineering behind it.",
+   "hi": "एक बाँध करोड़ों टन पानी रोक सकता है। कैसे? चलिए इसके पीछे की इंजीनियरिंग समझते हैं।"
+  },
+  "sections": [
+   {
+    "heading": "The problem with water",
+    "lines": [
+     {
+      "en": "Water is heavy, and it pushes harder the deeper it gets.",
+      "hi": "पानी भारी होता है, और जितना गहरा हो उतना ज़्यादा ज़ोर लगाता है।"
+     },
+     {
+      "en": "The pressure at the bottom of a dam is much higher than at the top.",
+      "hi": "बाँध के तल पर दबाव ऊपर से कहीं ज़्यादा होता है।"
+     },
+     {
+      "en": "Every 10 metres of depth adds about one bar of pressure.",
+      "hi": "हर दस मीटर गहराई पर लगभग एक बार दबाव बढ़ जाता है।"
+     },
+     {
+      "en": "That's why dam walls are much thicker at the bottom than at the top.",
+      "hi": "इसीलिए बाँध की दीवार नीचे से मोटी और ऊपर से पतली होती है।"
+     },
+     {
+      "en": "A dam must also stop water from sneaking underneath it.",
+      "hi": "बाँध को पानी को नीचे से रिसने से भी रोकना पड़ता है।"
+     },
+     {
+      "en": "Engineers drill into the rock and fill it with grout, creating a hidden wall below the dam.",
+      "hi": "इंजीनियर चट्टान में छेद करके ग्राउट भरते हैं, जिससे बाँध के नीचे एक छुपी दीवार बन जाती है।"
+     },
+     {
+      "en": "And they must plan for floods, so water can spill safely when the reservoir fills.",
+      "hi": "और बाढ़ के लिए भी योजना बनानी पड़ती है, ताकि जलाशय भरने पर पानी सुरक्षित तरीके से निकल सके।"
+     }
+    ]
+   },
+   {
+    "heading": "Gravity dams and arch dams",
+    "lines": [
+     {
+      "en": "A gravity dam stays put simply because it's so heavy.",
+      "hi": "ग्रैविटी डैम सिर्फ़ अपने भारी वज़न की वजह से अपनी जगह टिका रहता है।"
+     },
+     {
+      "en": "Its weight is far greater than the push of the water.",
+      "hi": "उसका वज़न पानी के धक्के से कहीं ज़्यादा होता है।"
+     },
+     {
+      "en": "An arch dam is curved, and sends the force sideways into the canyon walls.",
+      "hi": "आर्च डैम मुड़ा होता है, और ज़ोर को किनारों की तरफ़ घाटी की दीवारों में पहुँचा देता है।"
+     },
+     {
+      "en": "That's the same trick as a stone arch in an old gateway.",
+      "hi": "ये वही तरकीब है जो पुराने दरवाज़ों के पत्थर के मेहराब में होती है।"
+     },
+     {
+      "en": "An arch dam needs much less concrete, but only works in narrow canyons with strong rock.",
+      "hi": "आर्च डैम में कंक्रीट काफ़ी कम लगता है, पर ये सिर्फ़ संकरी घाटियों में, मज़बूत चट्टान के साथ चलता है।"
+     },
+     {
+      "en": "Hoover Dam is an arch-gravity dam, combining both ideas.",
+      "hi": "हूवर डैम आर्च-ग्रैविटी डैम है, जो दोनों विचारों को जोड़ता है।"
+     },
+     {
+      "en": "Some dams are made of packed earth and rock, called embankment dams, and are common around the world.",
+      "hi": "कुछ बाँध मिट्टी और पत्थर को दबाकर बनते हैं, जिन्हें एम्बैंकमेंट डैम कहते हैं, और ये दुनिया भर में आम हैं।"
+     }
+    ]
+   },
+   {
+    "heading": "Hoover Dam and the cooling problem",
+    "lines": [
+     {
+      "en": "Hoover Dam used about 3.3 million cubic metres of concrete.",
+      "hi": "हूवर डैम में लगभग तैंतीस लाख घन मीटर कंक्रीट लगा।"
+     },
+     {
+      "en": "But concrete gets hot as it hardens, because of a chemical reaction.",
+      "hi": "पर कंक्रीट सख़्त होते समय रासायनिक क्रिया की वजह से गरम होता है।"
+     },
+     {
+      "en": "Poured all at once, it would have taken around 125 years to cool, and it would have cracked.",
+      "hi": "एक साथ डालने पर ठंडा होने में करीब एक सौ पच्चीस साल लगते, और वो फट जाता।"
+     },
+     {
+      "en": "So the dam was built in separate blocks, like giant columns.",
+      "hi": "इसलिए बाँध को अलग-अलग ब्लॉक में बनाया गया, विशाल खंभों की तरह।"
+     },
+     {
+      "en": "Cold water ran through pipes inside each block, chilled by a refrigeration plant.",
+      "hi": "हर ब्लॉक के अंदर पाइपों में ठंडा पानी चलाया गया, जिसे रेफ्रिजरेशन प्लांट ठंडा करता था।"
+     },
+     {
+      "en": "When everything had cooled, the gaps were filled with grout, locking the blocks together.",
+      "hi": "सब ठंडा होने पर, बीच की खाली जगहें ग्राउट से भर दी गईं, जिससे ब्लॉक आपस में जुड़ गए।"
+     },
+     {
+      "en": "The dam was completed in 1935.",
+      "hi": "बाँध उन्नीस सौ पैंतीस में पूरा हुआ।"
+     }
+    ]
+   },
+   {
+    "heading": "Gravity, power and the future",
+    "lines": [
+     {
+      "en": "Dams do more than hold water.",
+      "hi": "बाँध सिर्फ़ पानी रोकने से ज़्यादा काम करते हैं।"
+     },
+     {
+      "en": "Water falling through pipes spins turbines, which generate electricity.",
+      "hi": "पाइपों से गिरता पानी टरबाइन घुमाता है, जिससे बिजली बनती है।"
+     },
+     {
+      "en": "Reservoirs store water for farming, cities, and for dry seasons.",
+      "hi": "जलाशय खेती, शहरों और सूखे मौसम के लिए पानी जमा रखते हैं।"
+     },
+     {
+      "en": "Dams can also reduce floods, by releasing water slowly.",
+      "hi": "बाँध पानी धीरे-धीरे छोड़कर बाढ़ भी कम कर सकते हैं।"
+     },
+     {
+      "en": "But dams change rivers, and affect fish, sediment, and the people who live nearby.",
+      "hi": "पर बाँध नदियों को बदल देते हैं, और मछलियों, गाद और आसपास रहने वालों पर असर डालते हैं।"
+     },
+     {
+      "en": "Engineers now work to build dams that balance power, safety, and nature.",
+      "hi": "इंजीनियर अब ऐसे बाँध बनाने पर काम करते हैं जो बिजली, सुरक्षा और प्रकृति के बीच संतुलन रखें।"
+     },
+     {
+      "en": "Next time you see a dam, you'll know that every curve and block was designed to beat the weight of water.",
+      "hi": "अगली बार कोई बाँध देखो, तो याद रखना कि हर मोड़ और ब्लॉक पानी के वज़न को हराने के लिए डिज़ाइन किया गया है।"
+     }
+    ]
+   }
+  ],
+  "fallback": [
+   "dam",
+   "water",
+   "gear",
+   "thermo"
+  ],
+  "mood": "epic"
+ },
+ {
+  "id": "tunnels-long",
+  "title": "HOW TUNNELS\nARE BUILT",
+  "thumb": "HOW TUNNELS\nARE BUILT",
+  "yt_title": "How Tunnels Are Built: From Mountains To The Sea Floor",
+  "palette": 7,
+  "tags": [
+   "tunnels",
+   "tunnel boring machine",
+   "channel tunnel",
+   "engineering",
+   "construction",
+   "explained"
+  ],
+  "hook": {
+   "en": "How do you dig a hole through a mountain, or under the sea? Let's find out how tunnels are really built.",
+   "hi": "पहाड़ के आर-पार, या समंदर के नीचे सुरंग कैसे खोदी जाती है? चलिए जानते हैं कि सुरंगें असल में कैसे बनती हैं।"
+  },
+  "sections": [
+   {
+    "heading": "Digging through rock",
+    "lines": [
+     {
+      "en": "The oldest method is drill and blast.",
+      "hi": "सबसे पुराना तरीका ड्रिल और ब्लास्ट है।"
+     },
+     {
+      "en": "Workers drill holes in the rock face, fill them with explosives, blast, then clear the rubble.",
+      "hi": "मज़दूर चट्टान में छेद करते हैं, उनमें विस्फोटक भरते हैं, धमाका करते हैं, और मलबा साफ़ करते हैं।"
+     },
+     {
+      "en": "Then they support the new roof with steel and concrete, and repeat.",
+      "hi": "फिर नई छत को स्टील और कंक्रीट से सहारा देते हैं, और यही दोहराते हैं।"
+     },
+     {
+      "en": "This method is flexible, but slow compared to modern machines.",
+      "hi": "ये तरीका लचीला है, पर आज की मशीनों के मुकाबले धीमा।"
+     },
+     {
+      "en": "Engineers first study the rock very carefully, using drill samples and surveys.",
+      "hi": "इंजीनियर पहले चट्टान की ड्रिल के नमूनों और सर्वे से बहुत ध्यान से जाँच करते हैं।"
+     },
+     {
+      "en": "Soft or wet ground is far more dangerous than solid rock.",
+      "hi": "नरम या गीली ज़मीन ठोस चट्टान से कहीं ज़्यादा ख़तरनाक होती है।"
+     },
+     {
+      "en": "Tunnels also need ventilation, drainage, lights, and emergency exits.",
+      "hi": "सुरंगों में हवा, पानी की निकासी, रोशनी और आपातकालीन निकास भी चाहिए।"
+     }
+    ]
+   },
+   {
+    "heading": "The tunnel boring machine",
+    "lines": [
+     {
+      "en": "The tunnel boring machine, or TBM, is a rolling factory.",
+      "hi": "टनल बोरिंग मशीन, यानी TBM, एक चलती-फिरती फ़ैक्टरी है।"
+     },
+     {
+      "en": "A giant spinning cutter head grinds through the ground.",
+      "hi": "एक विशाल घूमता कटर हेड ज़मीन को पीसता है।"
+     },
+     {
+      "en": "Conveyor belts carry the debris out through the back.",
+      "hi": "कन्वेयर बेल्ट मलबे को पीछे से बाहर ले जाती हैं।"
+     },
+     {
+      "en": "Behind the cutter, robotic arms place curved concrete segments to form rings.",
+      "hi": "कटर के पीछे रोबोटिक आर्म घुमावदार कंक्रीट के टुकड़े रखकर छल्ले बनाते हैं।"
+     },
+     {
+      "en": "Hydraulic jacks push off those rings to drive the machine forward.",
+      "hi": "हाइड्रोलिक जैक उन छल्लों पर टिककर मशीन को आगे धकेलते हैं।"
+     },
+     {
+      "en": "The Gotthard Base Tunnel in Switzerland is about 57 kilometres long, the longest railway tunnel in the world.",
+      "hi": "स्विट्ज़रलैंड की गोटहार्ड बेस टनल लगभग सत्तावन किलोमीटर लंबी है, और दुनिया की सबसे लंबी रेल सुरंग है।"
+     },
+     {
+      "en": "It opened in 2016, and trains pass through at up to 250 kilometres per hour.",
+      "hi": "ये दो हज़ार सोलह में खुली, और ट्रेनें इसमें ढाई सौ किलोमीटर प्रति घंटे तक की रफ़्तार से गुज़रती हैं।"
+     }
+    ]
+   },
+   {
+    "heading": "Tunnels under water",
+    "lines": [
+     {
+      "en": "Going under water brings new problems, mainly leaks and pressure.",
+      "hi": "पानी के नीचे जाने पर नई समस्याएँ आती हैं, खासकर रिसाव और दबाव।"
+     },
+     {
+      "en": "One approach is to bore a tunnel through the rock under the seabed.",
+      "hi": "एक तरीका है समंदर के तल के नीचे की चट्टान में सुरंग खोदना।"
+     },
+     {
+      "en": "The Channel Tunnel between England and France was built this way.",
+      "hi": "इंग्लैंड और फ्रांस को जोड़ने वाली चैनल टनल इसी तरह बनी।"
+     },
+     {
+      "en": "It's about 50 kilometres long, with about 38 kilometres of it under the sea.",
+      "hi": "ये लगभग पचास किलोमीटर लंबी है, जिसमें लगभग अड़तीस किलोमीटर समंदर के नीचे है।"
+     },
+     {
+      "en": "Another approach is the immersed tube: giant sections built on land, floated out, and sunk into a trench.",
+      "hi": "दूसरा तरीका इमर्स्ड ट्यूब है: विशाल हिस्से ज़मीन पर बनाकर तैराए जाते हैं, और खाई में डुबोए जाते हैं।"
+     },
+     {
+      "en": "Rubber seals press tight where the sections meet, then the water inside is pumped out.",
+      "hi": "जहाँ हिस्से मिलते हैं, वहाँ रबर की सील कसकर दब जाती है, और फिर अंदर का पानी निकाल दिया जाता है।"
+     },
+     {
+      "en": "Many city road and rail tunnels under rivers and harbours are made this way.",
+      "hi": "नदियों और बंदरगाहों के नीचे शहरों की बहुत सी सड़क और रेल सुरंगें इसी तरह बनती हैं।"
+     }
+    ]
+   },
+   {
+    "heading": "Staying safe underground",
+    "lines": [
+     {
+      "en": "The biggest challenge in a long tunnel is fresh air.",
+      "hi": "लंबी सुरंग की सबसे बड़ी चुनौती ताज़ी हवा है।"
+     },
+     {
+      "en": "Big fans push air along the tunnel, and sensors watch for dangerous gases.",
+      "hi": "बड़े पंखे सुरंग में हवा चलाते हैं, और सेंसर ख़तरनाक गैसों पर नज़र रखते हैं।"
+     },
+     {
+      "en": "Fire is another risk, so tunnels have sprinklers, safe rooms and cross-passages between tubes.",
+      "hi": "आग दूसरा ख़तरा है, इसलिए सुरंगों में स्प्रिंकलर, सुरक्षित कमरे और दोनों ट्यूब के बीच रास्ते होते हैं।"
+     },
+     {
+      "en": "Water seeping in has to be drained away constantly.",
+      "hi": "रिसने वाले पानी को लगातार निकालना पड़ता है।"
+     },
+     {
+      "en": "Engineers also monitor the tunnel for movement, cracks, and wear over the years.",
+      "hi": "इंजीनियर सालों तक सुरंग की हलचल, दरारों और घिसावट पर नज़र रखते हैं।"
+     },
+     {
+      "en": "Every tunnel is a long-term promise to keep people safe.",
+      "hi": "हर सुरंग लोगों को सुरक्षित रखने का एक लंबा वादा है।"
+     },
+     {
+      "en": "So next time you drive through one, look up and appreciate the rings, lights and fans doing their job.",
+      "hi": "तो अगली बार सुरंग से गुज़रो, तो ऊपर देखना और छल्लों, लाइटों और पंखों के काम की सराहना करना।"
+     }
+    ]
+   }
+  ],
+  "fallback": [
+   "tunnel",
+   "gear",
+   "water",
+   "crane"
+  ],
+  "mood": "mystery"
+ },
+ {
+  "id": "skyscrapers-long",
+  "title": "HOW SKYSCRAPERS\nSTAND UP",
+  "thumb": "HOW SKYSCRAPERS\nSTAND UP",
+  "yt_title": "How Skyscrapers Stand Up: Foundations, Wind, Elevators And Water",
+  "palette": 5,
+  "tags": [
+   "skyscrapers",
+   "engineering",
+   "burj khalifa",
+   "taipei 101",
+   "construction",
+   "explained"
+  ],
+  "hook": {
+   "en": "A skyscraper can be taller than half a kilometre. What keeps it from falling over? Let's look inside.",
+   "hi": "एक गगनचुंबी इमारत आधे किलोमीटर से भी ऊँची हो सकती है। उसे गिरने से कौन रोकता है? चलिए अंदर झाँकते हैं।"
+  },
+  "sections": [
+   {
+    "heading": "Foundations and the frame",
+    "lines": [
+     {
+      "en": "Every tall building starts underground.",
+      "hi": "हर ऊँची इमारत ज़मीन के नीचे से शुरू होती है।"
+     },
+     {
+      "en": "Engineers drill deep piles into the ground until they hit strong rock or dense soil.",
+      "hi": "इंजीनियर ज़मीन में गहरे खंभे तब तक उतारते हैं जब तक मज़बूत चट्टान या घनी मिट्टी न मिल जाए।"
+     },
+     {
+      "en": "On top of that sits a thick concrete raft, spreading the load.",
+      "hi": "उसके ऊपर मोटी कंक्रीट की परत होती है, जो बोझ को फैला देती है।"
+     },
+     {
+      "en": "The frame above is made of steel, reinforced concrete, or both.",
+      "hi": "ऊपर का ढाँचा स्टील, कंक्रीट, या दोनों से बनता है।"
+     },
+     {
+      "en": "Concrete is strong when squeezed, and steel bars inside it take the stretching.",
+      "hi": "कंक्रीट दबाव में मज़बूत होता है, और उसके अंदर की स्टील की छड़ें खिंचाव सहती हैं।"
+     },
+     {
+      "en": "Luckily, steel and concrete expand almost equally with heat.",
+      "hi": "किस्मत से स्टील और कंक्रीट गर्मी में लगभग बराबर फैलते हैं।"
+     },
+     {
+      "en": "Many tall towers have a strong central core holding stairs, elevators and pipes.",
+      "hi": "बहुत सी ऊँची इमारतों में एक मज़बूत कोर होता है, जिसमें सीढ़ियाँ, लिफ़्ट और पाइप रहते हैं।"
+     }
+    ]
+   },
+   {
+    "heading": "Fighting the wind",
+    "lines": [
+     {
+      "en": "For tall buildings, the biggest enemy isn't weight. It's wind.",
+      "hi": "ऊँची इमारतों का सबसे बड़ा दुश्मन वज़न नहीं, हवा है।"
+     },
+     {
+      "en": "Wind can swirl around a tower and push it side to side.",
+      "hi": "हवा टावर के चारों तरफ़ भँवर बनाकर उसे अगल-बगल धकेल सकती है।"
+     },
+     {
+      "en": "Engineers test scale models in wind tunnels before construction.",
+      "hi": "इंजीनियर निर्माण से पहले स्केल मॉडल विंड टनल में टेस्ट करते हैं।"
+     },
+     {
+      "en": "That's why many towers have rounded corners, tapering tops, or twisted shapes.",
+      "hi": "इसीलिए बहुत सी इमारतों के कोने गोल, ऊपरी सिरे पतले, या आकार मुड़े हुए होते हैं।"
+     },
+     {
+      "en": "The Burj Khalifa is about 828 metres tall, and its stepped shape helps confuse the wind.",
+      "hi": "बुर्ज खलीफ़ा लगभग आठ सौ अट्ठाईस मीटर ऊँचा है, और उसका सीढ़ीनुमा आकार हवा को उलझाने में मदद करता है।"
+     },
+     {
+      "en": "Taipei 101 hangs a tuned mass damper, a steel ball weighing about 660 tonnes.",
+      "hi": "ताइपे एक सौ एक में एक ट्यूंड मास डैम्पर लटकता है, जो लगभग छह सौ साठ टन की स्टील की गेंद है।"
+     },
+     {
+      "en": "When the building sways one way, the ball swings the other way and cancels the motion.",
+      "hi": "जब इमारत एक तरफ़ हिलती है, गेंद दूसरी तरफ़ झूलकर हलचल को रोकती है।"
+     }
+    ]
+   },
+   {
+    "heading": "Elevators and water",
+    "lines": [
+     {
+      "en": "A tall building is useless without elevators.",
+      "hi": "ऊँची इमारत बिना लिफ़्ट के बेकार है।"
+     },
+     {
+      "en": "In 1854, Elisha Otis proved his safety brake by cutting the rope of a lifted platform.",
+      "hi": "अठारह सौ चौवन में एलिशा ओटिस ने उठाए गए प्लेटफ़ॉर्म की रस्सी कटवाकर अपना सेफ्टी ब्रेक साबित किया।"
+     },
+     {
+      "en": "Today, elevators hang on several steel ropes, and have a speed governor that triggers the brake.",
+      "hi": "आज लिफ़्ट कई स्टील की रस्सियों से लटकती हैं, और एक स्पीड गवर्नर ब्रेक लगा देता है।"
+     },
+     {
+      "en": "In very tall towers, elevators are split into zones, with sky lobbies where you change.",
+      "hi": "बहुत ऊँची इमारतों में लिफ़्ट ज़ोन में बँटी होती हैं, और बीच में स्काई लॉबी पर बदलनी पड़ती है।"
+     },
+     {
+      "en": "Water has the same problem: every 10 metres of height adds about one bar of pressure.",
+      "hi": "पानी की भी यही दिक्कत है: हर दस मीटर ऊँचाई पर लगभग एक बार दबाव बढ़ता है।"
+     },
+     {
+      "en": "So water is pumped up in stages, with tanks and pressure-reducing valves along the way.",
+      "hi": "इसलिए पानी चरणों में ऊपर चढ़ाया जाता है, रास्ते में टैंक और प्रेशर कम करने वाले वाल्व के साथ।"
+     },
+     {
+      "en": "Everything from pipes to elevators is planned in zones.",
+      "hi": "पाइप से लेकर लिफ़्ट तक सब कुछ ज़ोन में योजना बनाकर लगाया जाता है।"
+     }
+    ]
+   },
+   {
+    "heading": "Earthquakes and fire",
+    "lines": [
+     {
+      "en": "In earthquake zones, buildings must bend without breaking.",
+      "hi": "भूकंप वाले इलाकों में इमारतों को टूटे बिना झुकना सीखना पड़ता है।"
+     },
+     {
+      "en": "Some use base isolation: flexible rubber and steel bearings under the building.",
+      "hi": "कुछ बेस आइसोलेशन इस्तेमाल करती हैं: इमारत के नीचे रबर और स्टील के लचीले बेयरिंग।"
+     },
+     {
+      "en": "The ground moves, but the building above moves much less.",
+      "hi": "ज़मीन हिलती है, पर ऊपर की इमारत बहुत कम हिलती है।"
+     },
+     {
+      "en": "Fire safety is just as important: fireproof coatings, sprinklers, and protected stairwells.",
+      "hi": "आग से सुरक्षा भी उतनी ही ज़रूरी है: आग रोकने वाली परतें, स्प्रिंकलर और सुरक्षित सीढ़ियाँ।"
+     },
+     {
+      "en": "Windows are designed so they don't pop out when heated or hit by wind.",
+      "hi": "खिड़कियाँ ऐसे बनती हैं कि गर्मी या हवा से बाहर न गिरें।"
+     },
+     {
+      "en": "Every tall building is thousands of small decisions made by thousands of people.",
+      "hi": "हर ऊँची इमारत हज़ारों लोगों के हज़ारों छोटे फ़ैसलों से बनती है।"
+     },
+     {
+      "en": "Next time you look up at a skyscraper, you'll know how much quiet engineering holds it up.",
+      "hi": "अगली बार जब आप किसी गगनचुंबी इमारत को देखो, तो याद रखना कि कितनी चुपचाप इंजीनियरिंग उसे थामे हुए है।"
+     }
+    ]
+   }
+  ],
+  "fallback": [
+   "building",
+   "gear",
+   "lift",
+   "crane"
+  ],
+  "mood": "hype"
+ }
+]

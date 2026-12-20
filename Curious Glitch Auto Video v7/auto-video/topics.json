@@ -1,0 +1,1948 @@
+[
+ {
+  "id": "river-bridge",
+  "title": "HOW BRIDGES ARE\nBUILT IN RIVERS",
+  "yt_title": "How Engineers Build A Bridge In A Flowing River",
+  "palette": 3,
+  "tags": [
+   "bridge",
+   "engineering",
+   "construction",
+   "how it works",
+   "cofferdam"
+  ],
+  "hook": {
+   "en": "How do engineers build a bridge in the middle of a flowing river?",
+   "hi": "बहती नदी के बीच में पुल कैसे बनाया जाता है?"
+  },
+  "phrases": [
+   {
+    "en": "You can't pour concrete into moving water.",
+    "hi": "बहते पानी में कंक्रीट नहीं डाला जा सकता।"
+   },
+   {
+    "en": "So the first trick is a cofferdam.",
+    "hi": "इसलिए पहली तरकीब है कॉफ़रडैम।"
+   },
+   {
+    "en": "It's a temporary wall built around the spot where a pier will stand.",
+    "hi": "ये एक अस्थायी दीवार होती है, जो उस जगह के चारों तरफ बनती है जहाँ खंभा खड़ा होना है।"
+   },
+   {
+    "en": "Then pumps remove the water inside.",
+    "hi": "फिर पंप अंदर का पानी निकाल देते हैं।"
+   },
+   {
+    "en": "Now workers can build the foundation on dry ground, at the bottom of a river.",
+    "hi": "अब मज़दूर नदी के तल पर सूखी ज़मीन पर नींव बना सकते हैं।"
+   },
+   {
+    "en": "For deeper water, they use a caisson, a giant hollow box sunk to the riverbed.",
+    "hi": "ज़्यादा गहरे पानी में कैसन इस्तेमाल होता है, एक विशाल खोखला डिब्बा जो नदी के तल तक उतारा जाता है।"
+   },
+   {
+    "en": "Air pressure inside keeps the water out while workers dig.",
+    "hi": "अंदर की हवा का दबाव पानी को बाहर रोके रखता है, और मज़दूर खुदाई करते हैं।"
+   },
+   {
+    "en": "Once the foundation is solid, the pier rises above the surface.",
+    "hi": "नींव पक्की होते ही खंभा पानी के ऊपर उठने लगता है।"
+   },
+   {
+    "en": "Then the bridge deck is built outward from the piers, piece by piece.",
+    "hi": "फिर खंभों से आगे की तरफ, टुकड़ा-टुकड़ा करके पुल का रास्ता जोड़ा जाता है।"
+   }
+  ],
+  "closer": {
+   "en": "Would you work on a bridge over a river? Comment!",
+   "hi": "क्या आप नदी पर पुल बनाने का काम करोगे? कमेंट करो!"
+  },
+  "fallback": [
+   "water",
+   "bridge",
+   "crane"
+  ],
+  "mood": "epic"
+ },
+ {
+  "id": "underwater-tunnel",
+  "title": "HOW TUNNELS ARE\nBUILT UNDER THE SEA",
+  "yt_title": "How Do You Build A Tunnel Under The Sea",
+  "palette": 7,
+  "tags": [
+   "tunnel",
+   "engineering",
+   "channel tunnel",
+   "construction",
+   "how it works"
+  ],
+  "hook": {
+   "en": "How do you build a tunnel under the sea?",
+   "hi": "समंदर के नीचे सुरंग कैसे बनती है?"
+  },
+  "phrases": [
+   {
+    "en": "There are two main ways.",
+    "hi": "इसके दो मुख्य तरीके हैं।"
+   },
+   {
+    "en": "First, a tunnel boring machine, a giant drill that digs through rock under the seabed.",
+    "hi": "पहला, टनल बोरिंग मशीन, एक विशाल ड्रिल जो समंदर के तल के नीचे चट्टान काटती है।"
+   },
+   {
+    "en": "Behind it, the machine builds the tunnel wall from concrete rings as it moves forward.",
+    "hi": "पीछे-पीछे ये मशीन कंक्रीट के छल्लों से सुरंग की दीवार बनाती चलती है।"
+   },
+   {
+    "en": "The Channel Tunnel between England and France has about 38 kilometres under the sea.",
+    "hi": "इंग्लैंड और फ्रांस को जोड़ने वाली चैनल टनल में लगभग अड़तीस किलोमीटर हिस्सा समंदर के नीचे है।"
+   },
+   {
+    "en": "The second way is called an immersed tube.",
+    "hi": "दूसरा तरीका इमर्स्ड ट्यूब कहलाता है।"
+   },
+   {
+    "en": "Giant tunnel sections are built on land.",
+    "hi": "सुरंग के विशाल हिस्से ज़मीन पर बनाए जाते हैं।"
+   },
+   {
+    "en": "They're sealed, floated out like boats, and sunk into a trench on the seabed.",
+    "hi": "उन्हें सील करके नावों की तरह तैराया जाता है, और समंदर के तल की खाई में डुबो दिया जाता है।"
+   },
+   {
+    "en": "Rubber seals squeeze tight where the sections meet.",
+    "hi": "जहाँ हिस्से मिलते हैं, वहाँ रबर की सील कसकर दब जाती है।"
+   },
+   {
+    "en": "Finally, the water inside is pumped out, and cars can drive through.",
+    "hi": "आखिर में अंदर का पानी निकाल दिया जाता है, और गाड़ियाँ गुज़र सकती हैं।"
+   }
+  ],
+  "closer": {
+   "en": "Would you drive through a tunnel under the sea?",
+   "hi": "क्या आप समंदर के नीचे की सुरंग से गाड़ी चलाओगे?"
+  },
+  "fallback": [
+   "tunnel",
+   "water",
+   "crane"
+  ],
+  "mood": "mystery"
+ },
+ {
+  "id": "taipei-damper",
+  "title": "THE GIANT BALL\nINSIDE A SKYSCRAPER",
+  "yt_title": "The Giant Steel Ball Inside Taipei 101",
+  "palette": 5,
+  "tags": [
+   "taipei 101",
+   "skyscraper",
+   "tuned mass damper",
+   "engineering",
+   "earthquake"
+  ],
+  "hook": {
+   "en": "There is a giant steel ball hanging inside Taipei 101.",
+   "hi": "ताइपे एक सौ एक के अंदर एक विशाल स्टील की गेंद लटकी हुई है।"
+  },
+  "phrases": [
+   {
+    "en": "It weighs about 660 tonnes, roughly as much as 400 cars.",
+    "hi": "इसका वज़न लगभग छह सौ साठ टन है, यानी करीब चार सौ गाड़ियों के बराबर।"
+   },
+   {
+    "en": "It's called a tuned mass damper.",
+    "hi": "इसे ट्यूंड मास डैम्पर कहते हैं।"
+   },
+   {
+    "en": "When wind or an earthquake pushes the building one way, the ball swings the other way.",
+    "hi": "जब हवा या भूकंप इमारत को एक तरफ धकेलता है, तो गेंद दूसरी तरफ झूलती है।"
+   },
+   {
+    "en": "That opposite motion cancels out much of the sway.",
+    "hi": "उल्टी हलचल इमारत के हिलने को काफ़ी हद तक कम कर देती है।"
+   },
+   {
+    "en": "Without it, people on the top floors could feel dizzy in strong wind.",
+    "hi": "इसके बिना, तेज़ हवा में ऊपरी मंज़िलों पर लोगों को चक्कर आ सकते थे।"
+   },
+   {
+    "en": "Taipei 101 is about 508 metres tall and stands in a region with typhoons and earthquakes.",
+    "hi": "ताइपे एक सौ एक लगभग पाँच सौ आठ मीटर ऊँचा है, और ऐसे इलाके में है जहाँ तूफ़ान और भूकंप आते हैं।"
+   },
+   {
+    "en": "The ball is on public display, so visitors can go and see it.",
+    "hi": "ये गेंद सबके देखने के लिए रखी गई है, और आने वाले लोग इसे देख सकते हैं।"
+   },
+   {
+    "en": "Many other tall towers use the same idea with water tanks or heavy blocks.",
+    "hi": "बहुत सी दूसरी ऊँची इमारतें यही तरकीब पानी के टैंक या भारी ब्लॉक से इस्तेमाल करती हैं।"
+   }
+  ],
+  "closer": {
+   "en": "Would you want to see this ball in person?",
+   "hi": "क्या आप इस गेंद को सामने से देखना चाहोगे?"
+  },
+  "fallback": [
+   "building",
+   "quake",
+   "gear"
+  ],
+  "mood": "hype"
+ },
+ {
+  "id": "tacoma-narrows",
+  "title": "THE BRIDGE THAT\nTORE ITSELF APART",
+  "yt_title": "The Bridge That Tore Itself Apart In 1940",
+  "palette": 1,
+  "tags": [
+   "tacoma narrows",
+   "bridge collapse",
+   "engineering",
+   "history",
+   "wind"
+  ],
+  "hook": {
+   "en": "In 1940, a brand new bridge twisted itself apart in the wind.",
+   "hi": "उन्नीस सौ चालीस में एक बिल्कुल नया पुल हवा में खुद ही मुड़कर टूट गया।"
+  },
+  "phrases": [
+   {
+    "en": "It was the Tacoma Narrows Bridge in Washington, USA.",
+    "hi": "ये अमेरिका के वाशिंगटन का टकोमा नैरोज़ ब्रिज था।"
+   },
+   {
+    "en": "It opened in July 1940 and moved so much that people called it Galloping Gertie.",
+    "hi": "ये जुलाई उन्नीस सौ चालीस में खुला, और इतना हिलता था कि लोग इसे गैलोपिंग गर्टी कहने लगे।"
+   },
+   {
+    "en": "Just four months later, a wind of about 64 kilometres per hour hit it.",
+    "hi": "सिर्फ़ चार महीने बाद लगभग चौंसठ किलोमीटर प्रति घंटे की हवा चली।"
+   },
+   {
+    "en": "The deck began to twist in huge waves.",
+    "hi": "पुल का रास्ता बड़ी-बड़ी लहरों की तरह मुड़ने लगा।"
+   },
+   {
+    "en": "Then it ripped apart and fell into the water.",
+    "hi": "फिर वो टूटकर पानी में गिर गया।"
+   },
+   {
+    "en": "Many people say it was resonance, but engineers now call it aeroelastic flutter.",
+    "hi": "बहुत लोग इसे रेज़ोनेंस कहते हैं, पर इंजीनियर अब इसे एयरोइलास्टिक फ्लटर कहते हैं।"
+   },
+   {
+    "en": "In flutter, the wind and the bridge's motion feed each other and grow bigger.",
+    "hi": "फ्लटर में हवा और पुल की हलचल एक-दूसरे को बढ़ाती जाती हैं।"
+   },
+   {
+    "en": "No people died. Sadly, a dog left in a car did.",
+    "hi": "कोई इंसान नहीं मरा। दुख की बात है कि एक गाड़ी में छूटा कुत्ता मर गया।"
+   },
+   {
+    "en": "After this, engineers started testing bridge models in wind tunnels.",
+    "hi": "इसके बाद इंजीनियर पुलों के मॉडल विंड टनल में टेस्ट करने लगे।"
+   }
+  ],
+  "closer": {
+   "en": "Would you have crossed that bridge? Comment!",
+   "hi": "क्या आप उस पुल से गुज़रते? कमेंट करो!"
+  },
+  "fallback": [
+   "bridge",
+   "building",
+   "gear"
+  ],
+  "mood": "tense"
+ },
+ {
+  "id": "millau-viaduct",
+  "title": "A BRIDGE TALLER\nTHAN THE EIFFEL TOWER",
+  "yt_title": "The Bridge Taller Than The Eiffel Tower",
+  "palette": 6,
+  "tags": [
+   "millau viaduct",
+   "bridge",
+   "france",
+   "engineering",
+   "tallest bridge"
+  ],
+  "hook": {
+   "en": "A bridge in France is taller than the Eiffel Tower.",
+   "hi": "फ्रांस का एक पुल एफ़िल टावर से भी ऊँचा है।"
+  },
+  "phrases": [
+   {
+    "en": "It's the Millau Viaduct, over the Tarn river valley in southern France.",
+    "hi": "ये मिलौ वायाडक्ट है, जो दक्षिणी फ्रांस में तार्न नदी की घाटी के ऊपर है।"
+   },
+   {
+    "en": "Its tallest pylon reaches about 343 metres.",
+    "hi": "इसका सबसे ऊँचा खंभा लगभग तीन सौ तैंतालीस मीटर ऊँचा है।"
+   },
+   {
+    "en": "The Eiffel Tower is about 330 metres.",
+    "hi": "एफ़िल टावर लगभग तीन सौ तीस मीटर का है।"
+   },
+   {
+    "en": "The bridge opened in 2004 and is about 2,460 metres long.",
+    "hi": "ये दो हज़ार चार में खुला, और लगभग दो हज़ार चार सौ साठ मीटर लंबा है।"
+   },
+   {
+    "en": "Instead of building the deck in the air, workers assembled it on land.",
+    "hi": "रास्ते को हवा में बनाने की जगह मज़दूरों ने उसे ज़मीन पर जोड़ा।"
+   },
+   {
+    "en": "Then they slid the steel deck out from both ends, step by step.",
+    "hi": "फिर उन्होंने स्टील के रास्ते को दोनों तरफ से, कदम-कदम करके आगे खिसकाया।"
+   },
+   {
+    "en": "Special machines pushed it forward in small steps over the piers.",
+    "hi": "खास मशीनों ने उसे खंभों के ऊपर से छोटे-छोटे कदमों में आगे धकेला।"
+   },
+   {
+    "en": "It was designed by engineer Michel Virlogeux and architect Norman Foster.",
+    "hi": "इसे इंजीनियर मिशेल विरलोज़ू और आर्किटेक्ट नॉर्मन फ़ोस्टर ने डिज़ाइन किया।"
+   },
+   {
+    "en": "On foggy days, the bridge seems to float above the clouds.",
+    "hi": "कोहरे वाले दिनों में पुल बादलों के ऊपर तैरता दिखता है।"
+   }
+  ],
+  "closer": {
+   "en": "Would you cross this bridge? Comment!",
+   "hi": "क्या आप इस पुल से गुज़रोगे? कमेंट करो!"
+  },
+  "fallback": [
+   "bridge",
+   "crane",
+   "building"
+  ],
+  "mood": "epic"
+ },
+ {
+  "id": "arch-dam",
+  "title": "WHY SOME DAMS\nARE CURVED",
+  "yt_title": "Why Are Some Dams Curved",
+  "palette": 3,
+  "tags": [
+   "dam",
+   "arch dam",
+   "engineering",
+   "hoover dam",
+   "how it works"
+  ],
+  "hook": {
+   "en": "Why are some dams curved?",
+   "hi": "कुछ बाँध मुड़े हुए क्यों होते हैं?"
+  },
+  "phrases": [
+   {
+    "en": "A dam has to hold back millions of tonnes of water.",
+    "hi": "बाँध को करोड़ों टन पानी रोकना पड़ता है।"
+   },
+   {
+    "en": "That water pushes on the wall with huge force.",
+    "hi": "वो पानी दीवार पर ज़बरदस्त ज़ोर लगाता है।"
+   },
+   {
+    "en": "A straight wall must be very thick and heavy to resist it.",
+    "hi": "सीधी दीवार को टिकने के लिए बहुत मोटी और भारी होना पड़ता है।"
+   },
+   {
+    "en": "A curved arch dam sends that force sideways, into the rock walls of the canyon.",
+    "hi": "मुड़ा हुआ आर्च डैम उस ज़ोर को किनारों की तरफ, घाटी की चट्टानी दीवारों में पहुँचा देता है।"
+   },
+   {
+    "en": "It's the same idea as the stone arch in an old gateway.",
+    "hi": "ये वही सिद्धांत है जो पुराने दरवाज़ों के पत्थर के मेहराब में होता है।"
+   },
+   {
+    "en": "The arch turns pushing into squeezing, and concrete is very good at being squeezed.",
+    "hi": "आर्च धक्के को दबाव में बदल देता है, और कंक्रीट दबाव सहने में बहुत अच्छा है।"
+   },
+   {
+    "en": "So an arch dam can use much less concrete.",
+    "hi": "इसलिए आर्च डैम में कंक्रीट काफ़ी कम लगता है।"
+   },
+   {
+    "en": "But it only works where the canyon is narrow, with strong rock on both sides.",
+    "hi": "पर ये तभी चलता है जहाँ घाटी संकरी हो और दोनों तरफ मज़बूत चट्टान हो।"
+   },
+   {
+    "en": "Hoover Dam is an arch-gravity dam, using both tricks together.",
+    "hi": "हूवर डैम आर्च-ग्रैविटी डैम है, यानी दोनों तरकीबें साथ में।"
+   }
+  ],
+  "closer": {
+   "en": "Which dam would you love to visit?",
+   "hi": "आप कौन सा बाँध देखना चाहोगे?"
+  },
+  "fallback": [
+   "dam",
+   "water",
+   "gear"
+  ],
+  "mood": "chill"
+ },
+ {
+  "id": "hoover-cooling",
+  "title": "PIPES OF COLD WATER\nINSIDE HOOVER DAM",
+  "yt_title": "Why Hoover Dam Has Cold Water Pipes Inside",
+  "palette": 2,
+  "tags": [
+   "hoover dam",
+   "concrete",
+   "dam",
+   "engineering",
+   "construction"
+  ],
+  "hook": {
+   "en": "Engineers put pipes of cold water inside the Hoover Dam.",
+   "hi": "इंजीनियरों ने हूवर डैम के अंदर ठंडे पानी के पाइप डाले थे।"
+  },
+  "phrases": [
+   {
+    "en": "Concrete gets hot as it hardens.",
+    "hi": "कंक्रीट सख़्त होते समय गरम होता है।"
+   },
+   {
+    "en": "Hoover Dam used about 3.3 million cubic metres of concrete.",
+    "hi": "हूवर डैम में लगभग तैंतीस लाख घन मीटर कंक्रीट लगा।"
+   },
+   {
+    "en": "If poured all at once, it would have taken around 125 years to cool.",
+    "hi": "अगर एक साथ डालते, तो ठंडा होने में करीब एक सौ पच्चीस साल लगते।"
+   },
+   {
+    "en": "And as it cooled, it would have cracked.",
+    "hi": "और ठंडा होते-होते वो फट जाता।"
+   },
+   {
+    "en": "So they poured it in blocks, like giant columns.",
+    "hi": "इसलिए इसे बड़े खंभों जैसे ब्लॉक में डाला गया।"
+   },
+   {
+    "en": "They ran pipes of cold water through each block.",
+    "hi": "हर ब्लॉक में ठंडे पानी के पाइप चलाए गए।"
+   },
+   {
+    "en": "A refrigeration plant chilled the water.",
+    "hi": "एक रेफ्रिजरेशन प्लांट पानी को ठंडा करता था।"
+   },
+   {
+    "en": "When the blocks had cooled, the gaps were filled with grout, joining them into one solid mass.",
+    "hi": "ब्लॉक ठंडे होने पर बीच की जगह ग्राउट से भर दी गई, और वो एक ठोस टुकड़ा बन गए।"
+   },
+   {
+    "en": "The dam was completed in 1935.",
+    "hi": "बाँध उन्नीस सौ पैंतीस में पूरा हुआ।"
+   }
+  ],
+  "closer": {
+   "en": "Did you know this about Hoover Dam? Comment!",
+   "hi": "क्या आपको हूवर डैम की ये बात पता थी? कमेंट करो!"
+  },
+  "fallback": [
+   "dam",
+   "thermo",
+   "water"
+  ],
+  "mood": "epic"
+ },
+ {
+  "id": "panama-locks",
+  "title": "SHIPS CLIMB A HILL\nWITH NO PUMPS",
+  "yt_title": "How The Panama Canal Lifts Ships Using Only Gravity",
+  "palette": 7,
+  "tags": [
+   "panama canal",
+   "locks",
+   "gravity",
+   "engineering",
+   "ships"
+  ],
+  "hook": {
+   "en": "The Panama Canal lifts giant ships up a hill using only gravity.",
+   "hi": "पनामा नहर विशाल जहाज़ों को सिर्फ़ गुरुत्वाकर्षण से पहाड़ी पर चढ़ाती है।"
+  },
+  "phrases": [
+   {
+    "en": "Gatun Lake sits about 26 metres above sea level.",
+    "hi": "गतुन झील समुद्र तल से लगभग छब्बीस मीटर ऊपर है।"
+   },
+   {
+    "en": "Ships have to climb up to it, and then come back down.",
+    "hi": "जहाज़ों को उस तक चढ़ना पड़ता है, और फिर वापस उतरना पड़ता है।"
+   },
+   {
+    "en": "They enter a chamber called a lock, and gates close behind them.",
+    "hi": "वो लॉक नाम के एक कक्ष में घुसते हैं, और पीछे गेट बंद हो जाते हैं।"
+   },
+   {
+    "en": "Water flows in from the lake above through huge tunnels in the floor.",
+    "hi": "ऊपर की झील से पानी फर्श के बड़े सुरंगनुमा रास्तों से अंदर आता है।"
+   },
+   {
+    "en": "There are no pumps. Gravity does all the work.",
+    "hi": "कोई पंप नहीं है। सारा काम गुरुत्वाकर्षण करता है।"
+   },
+   {
+    "en": "As the water level rises, the ship rises with it.",
+    "hi": "पानी का स्तर बढ़ता है, और जहाज़ भी ऊपर उठता है।"
+   },
+   {
+    "en": "The original locks use roughly 200 million litres of fresh water for each ship.",
+    "hi": "शुरुआती लॉक हर जहाज़ के लिए लगभग बीस करोड़ लीटर मीठा पानी इस्तेमाल करते हैं।"
+   },
+   {
+    "en": "The canal opened in 1914.",
+    "hi": "ये नहर उन्नीस सौ चौदह में खुली।"
+   },
+   {
+    "en": "It saved ships a long trip around the tip of South America.",
+    "hi": "इससे जहाज़ों का दक्षिण अमेरिका के पूरे सिरे का लंबा चक्कर बच गया।"
+   }
+  ],
+  "closer": {
+   "en": "Would you ride a ship through the canal?",
+   "hi": "क्या आप इस नहर से जहाज़ में जाना चाहोगे?"
+  },
+  "fallback": [
+   "water",
+   "gear",
+   "crane"
+  ],
+  "mood": "chill"
+ },
+ {
+  "id": "base-isolation",
+  "title": "BUILDINGS THAT FLOAT\nDURING EARTHQUAKES",
+  "yt_title": "How Earthquake Proof Buildings Float On Rubber",
+  "palette": 4,
+  "tags": [
+   "earthquake",
+   "base isolation",
+   "engineering",
+   "japan",
+   "buildings"
+  ],
+  "hook": {
+   "en": "Some buildings are built to float over the ground during an earthquake.",
+   "hi": "कुछ इमारतें इस तरह बनती हैं कि भूकंप में ज़मीन के ऊपर तैरती रहें।"
+  },
+  "phrases": [
+   {
+    "en": "When an earthquake hits, the ground shakes hard.",
+    "hi": "भूकंप में ज़मीन ज़ोर से हिलती है।"
+   },
+   {
+    "en": "Normally, the whole building shakes along with it.",
+    "hi": "आम तौर पर पूरी इमारत उसके साथ हिलती है।"
+   },
+   {
+    "en": "With base isolation, the building rests on flexible bearings.",
+    "hi": "बेस आइसोलेशन में इमारत लचीले बेयरिंग्स पर टिकी होती है।"
+   },
+   {
+    "en": "Many of them are made of layers of rubber and steel.",
+    "hi": "इनमें से बहुत सी रबर और स्टील की परतों से बनती हैं।"
+   },
+   {
+    "en": "The ground moves, but the building above moves much less.",
+    "hi": "ज़मीन हिलती है, पर ऊपर की इमारत बहुत कम हिलती है।"
+   },
+   {
+    "en": "It's like shock absorbers on a car, but for a whole building.",
+    "hi": "ये गाड़ी के शॉक एब्ज़ॉर्बर जैसा है, बस पूरी इमारत के लिए।"
+   },
+   {
+    "en": "Japan uses this a lot, because earthquakes are common there.",
+    "hi": "जापान में इसका बहुत इस्तेमाल होता है, क्योंकि वहाँ भूकंप आम हैं।"
+   },
+   {
+    "en": "Some hospitals use it so they can keep working during a quake.",
+    "hi": "कई अस्पताल इसका इस्तेमाल करते हैं ताकि भूकंप के दौरान भी काम चलता रहे।"
+   },
+   {
+    "en": "Inside, furniture and equipment stay far calmer than outside.",
+    "hi": "अंदर, सामान और मशीनें बाहर से कहीं ज़्यादा शांत रहती हैं।"
+   }
+  ],
+  "closer": {
+   "en": "Would you live in a building that floats? Comment!",
+   "hi": "क्या आप ऐसी इमारत में रहोगे जो तैरती हो? कमेंट करो!"
+  },
+  "fallback": [
+   "quake",
+   "building",
+   "gear"
+  ],
+  "mood": "tense"
+ },
+ {
+  "id": "rebar-coincidence",
+  "title": "THE LUCKY SECRET\nOF CONCRETE",
+  "yt_title": "The Lucky Coincidence That Makes Concrete Buildings Work",
+  "palette": 5,
+  "tags": [
+   "concrete",
+   "rebar",
+   "steel",
+   "engineering",
+   "how it works"
+  ],
+  "hook": {
+   "en": "Concrete buildings only work because of a lucky coincidence in physics.",
+   "hi": "कंक्रीट की इमारतें सिर्फ़ फ़िज़िक्स के एक भाग्यशाली संयोग की वजह से टिकती हैं।"
+  },
+  "phrases": [
+   {
+    "en": "Concrete is very strong when squeezed, but weak when stretched.",
+    "hi": "कंक्रीट दबाने पर बहुत मज़बूत होता है, पर खींचने पर कमज़ोर।"
+   },
+   {
+    "en": "Steel is strong in both.",
+    "hi": "स्टील दोनों में मज़बूत है।"
+   },
+   {
+    "en": "So engineers put steel bars, called rebar, inside concrete.",
+    "hi": "इसलिए इंजीनियर कंक्रीट के अंदर स्टील की छड़ें लगाते हैं, जिन्हें रिबार कहते हैं।"
+   },
+   {
+    "en": "The steel takes the stretching, and the concrete takes the squeezing.",
+    "hi": "स्टील खिंचाव सहता है, और कंक्रीट दबाव।"
+   },
+   {
+    "en": "Here's the lucky part: steel and concrete expand almost equally when they heat up.",
+    "hi": "किस्मत की बात ये है कि गरम होने पर स्टील और कंक्रीट लगभग बराबर फैलते हैं।"
+   },
+   {
+    "en": "If they didn't, summer heat would tear them apart from the inside.",
+    "hi": "अगर ऐसा न होता, तो गर्मी उन्हें अंदर से फाड़ देती।"
+   },
+   {
+    "en": "Concrete is also alkaline, which protects the steel from rust.",
+    "hi": "कंक्रीट क्षारीय भी होता है, जो स्टील को जंग से बचाता है।"
+   },
+   {
+    "en": "But when cracks let water in, the steel rusts, swells, and cracks the concrete more.",
+    "hi": "पर जब दरारों से पानी घुसता है, तो स्टील में जंग लगती है, वो फूलता है, और कंक्रीट को और तोड़ता है।"
+   },
+   {
+    "en": "That's why old concrete buildings often crumble from the inside out.",
+    "hi": "इसीलिए पुरानी कंक्रीट की इमारतें अक्सर अंदर से बाहर की तरफ़ बिखरने लगती हैं।"
+   }
+  ],
+  "closer": {
+   "en": "Did you know this about concrete? Comment!",
+   "hi": "क्या आपको कंक्रीट की ये बात पता थी? कमेंट करो!"
+  },
+  "fallback": [
+   "gear",
+   "building",
+   "thermo"
+  ],
+  "mood": "playful"
+ },
+ {
+  "id": "plane-window-hole",
+  "title": "THE TINY HOLE IN\nAIRPLANE WINDOWS",
+  "yt_title": "Why Every Airplane Window Has A Tiny Hole",
+  "palette": 3,
+  "tags": [
+   "airplane",
+   "window",
+   "aviation",
+   "engineering",
+   "how it works"
+  ],
+  "hook": {
+   "en": "Why is there a tiny hole in every airplane window?",
+   "hi": "हर हवाई जहाज़ की खिड़की में एक छोटा सा छेद क्यों होता है?"
+  },
+  "phrases": [
+   {
+    "en": "Airplane windows have layers of plastic, not just one pane.",
+    "hi": "हवाई जहाज़ की खिड़की में प्लास्टिक की कई परतें होती हैं, सिर्फ़ एक नहीं।"
+   },
+   {
+    "en": "The middle layer has a tiny hole, called a bleed hole.",
+    "hi": "बीच वाली परत में एक छोटा छेद होता है, जिसे ब्लीड होल कहते हैं।"
+   },
+   {
+    "en": "At cruising height, the air outside is far thinner than the air in the cabin.",
+    "hi": "उड़ान की ऊँचाई पर बाहर की हवा केबिन के अंदर की हवा से बहुत पतली होती है।"
+   },
+   {
+    "en": "So the cabin pushes outward on the window with huge force.",
+    "hi": "इसलिए केबिन खिड़की को बाहर की तरफ़ ज़ोर से धकेलता है।"
+   },
+   {
+    "en": "The hole lets cabin air pressure reach the gap between the layers.",
+    "hi": "छेद की वजह से केबिन का दबाव परतों के बीच की जगह तक पहुँच जाता है।"
+   },
+   {
+    "en": "That way, the outer layer carries most of the load.",
+    "hi": "इससे ज़्यादातर बोझ बाहर की परत उठाती है।"
+   },
+   {
+    "en": "The middle layer is a backup, in case the outer one fails.",
+    "hi": "बीच की परत बैकअप होती है, अगर बाहर वाली टूट जाए।"
+   },
+   {
+    "en": "The hole also lets moisture escape, so the window fogs up less.",
+    "hi": "छेद से नमी भी निकल जाती है, तो खिड़की पर धुंध कम जमती है।"
+   },
+   {
+    "en": "Early jets had square windows, and cracks started at the sharp corners. That's why windows are rounded now.",
+    "hi": "शुरुआती जेट में चौकोर खिड़कियाँ थीं, और नुकीले कोनों से दरारें शुरू हुईं। इसीलिए आज खिड़कियाँ गोल कोनों वाली हैं।"
+   }
+  ],
+  "closer": {
+   "en": "Look at the next window you see. Spot the hole!",
+   "hi": "अगली बार खिड़की देखो। छेद ढूँढना!"
+  },
+  "fallback": [
+   "plane",
+   "gear",
+   "thermo"
+  ],
+  "mood": "mystery"
+ },
+ {
+  "id": "round-manhole",
+  "title": "WHY MANHOLE COVERS\nARE ROUND",
+  "yt_title": "Why Are Manhole Covers Round",
+  "palette": 6,
+  "tags": [
+   "manhole",
+   "design",
+   "engineering",
+   "geometry",
+   "everyday engineering"
+  ],
+  "hook": {
+   "en": "Why are manhole covers round?",
+   "hi": "मैनहोल के ढक्कन गोल क्यों होते हैं?"
+  },
+  "phrases": [
+   {
+    "en": "A round cover can never fall through its own hole.",
+    "hi": "गोल ढक्कन अपने ही छेद में कभी नहीं गिर सकता।"
+   },
+   {
+    "en": "A square cover can slip in diagonally.",
+    "hi": "चौकोर ढक्कन तिरछा होकर अंदर गिर सकता है।"
+   },
+   {
+    "en": "The width of a circle is the same in every direction.",
+    "hi": "गोले की चौड़ाई हर दिशा में बराबर होती है।"
+   },
+   {
+    "en": "Heavy covers can weigh over 100 kilograms.",
+    "hi": "भारी ढक्कन सौ किलो से भी ज़्यादा के हो सकते हैं।"
+   },
+   {
+    "en": "A round cover can be rolled to move it.",
+    "hi": "गोल ढक्कन को लुढ़काकर ले जाया जा सकता है।"
+   },
+   {
+    "en": "It also fits in any direction, so workers don't have to line it up.",
+    "hi": "ये किसी भी दिशा में फिट हो जाता है, तो मज़दूरों को उसे घुमाकर सेट नहीं करना पड़ता।"
+   },
+   {
+    "en": "Round holes are also easier to dig and cut.",
+    "hi": "गोल छेद खोदना और काटना भी आसान होता है।"
+   },
+   {
+    "en": "Some square covers exist, but they have special frames that stop them falling in.",
+    "hi": "कुछ चौकोर ढक्कन भी होते हैं, पर उनके फ्रेम ऐसे होते हैं कि वो अंदर न गिरें।"
+   },
+   {
+    "en": "It's a tiny design choice that protects workers' lives.",
+    "hi": "ये एक छोटा सा डिज़ाइन फ़ैसला है जो मज़दूरों की जान बचाता है।"
+   }
+  ],
+  "closer": {
+   "en": "What everyday design amazes you? Comment!",
+   "hi": "रोज़ की कौन सी डिज़ाइन आपको हैरान करती है? कमेंट करो!"
+  },
+  "fallback": [
+   "gear",
+   "road",
+   "crane"
+  ],
+  "mood": "playful"
+ },
+ {
+  "id": "elevator-brake",
+  "title": "THE BRAKE THAT\nMADE SKYSCRAPERS",
+  "yt_title": "Why Elevators Can't Just Fall",
+  "palette": 1,
+  "tags": [
+   "elevator",
+   "safety",
+   "engineering",
+   "otis",
+   "skyscraper"
+  ],
+  "hook": {
+   "en": "Why can't an elevator just fall?",
+   "hi": "लिफ़्ट अचानक गिर क्यों नहीं सकती?"
+  },
+  "phrases": [
+   {
+    "en": "Many people fear that a single cable will snap.",
+    "hi": "बहुत से लोगों को डर होता है कि एक केबल टूटेगी और लिफ़्ट गिर जाएगी।"
+   },
+   {
+    "en": "But elevators hang on several steel ropes, and often each one alone can hold the cab.",
+    "hi": "पर लिफ़्ट कई स्टील की रस्सियों से लटकती है, और अक्सर हर रस्सी अकेले केबिन को थाम सकती है।"
+   },
+   {
+    "en": "And there's a second safety system.",
+    "hi": "और एक दूसरा सुरक्षा सिस्टम भी होता है।"
+   },
+   {
+    "en": "In 1854, Elisha Otis showed his safety brake at the New York World's Fair.",
+    "hi": "अठारह सौ चौवन में, एलिशा ओटिस ने न्यूयॉर्क के वर्ल्ड फ़ेयर में अपना सेफ्टी ब्रेक दिखाया।"
+   },
+   {
+    "en": "He stood on a platform high up and had the rope cut.",
+    "hi": "वो ऊँचे प्लेटफ़ॉर्म पर खड़ा हुआ और रस्सी कटवा दी।"
+   },
+   {
+    "en": "The platform dropped only a few centimetres, then stopped.",
+    "hi": "प्लेटफ़ॉर्म सिर्फ़ कुछ सेंटीमीटर गिरकर रुक गया।"
+   },
+   {
+    "en": "Springs pushed hooks into the guide rails the moment the rope went slack.",
+    "hi": "रस्सी ढीली होते ही स्प्रिंग हुक को गाइड रेल में धकेल देते थे।"
+   },
+   {
+    "en": "Modern elevators also have a speed governor, which triggers the brake if the car goes too fast.",
+    "hi": "आज की लिफ़्ट में स्पीड गवर्नर भी होता है, जो बहुत तेज़ गिरने पर ब्रेक लगा देता है।"
+   },
+   {
+    "en": "That invention made tall buildings feel safe, and skyscrapers possible.",
+    "hi": "इसी आविष्कार से ऊँची इमारतें सुरक्षित लगने लगीं, और गगनचुंबी इमारतें मुमकिन हुईं।"
+   }
+  ],
+  "closer": {
+   "en": "Are you scared of elevators? Be honest!",
+   "hi": "क्या आपको लिफ़्ट से डर लगता है? सच बताओ!"
+  },
+  "fallback": [
+   "lift",
+   "building",
+   "gear"
+  ],
+  "mood": "tense"
+ },
+ {
+  "id": "train-wheels-cone",
+  "title": "TRAIN WHEELS ARE\nSHAPED LIKE CONES",
+  "yt_title": "Why Train Wheels Are Shaped Like Cones",
+  "palette": 7,
+  "tags": [
+   "train",
+   "railway",
+   "wheels",
+   "engineering",
+   "how it works"
+  ],
+  "hook": {
+   "en": "Train wheels aren't flat. They're shaped like cones.",
+   "hi": "ट्रेन के पहिये सपाट नहीं होते। वो शंकु जैसे होते हैं।"
+  },
+  "phrases": [
+   {
+    "en": "Train wheels are slightly tapered, like very flat cones.",
+    "hi": "ट्रेन के पहिये थोड़े ढलवाँ होते हैं, बहुत चपटे शंकु जैसे।"
+   },
+   {
+    "en": "Why? Because a train has no steering wheel.",
+    "hi": "क्यों? क्योंकि ट्रेन में स्टीयरिंग नहीं होता।"
+   },
+   {
+    "en": "On a curve, the outer wheel must travel farther than the inner wheel.",
+    "hi": "मोड़ पर बाहर वाले पहिये को अंदर वाले से ज़्यादा दूरी तय करनी पड़ती है।"
+   },
+   {
+    "en": "But both wheels sit on one rigid axle, so they turn at the same speed.",
+    "hi": "पर दोनों पहिये एक ही सख़्त धुरी पर होते हैं, तो एक ही रफ़्तार से घूमते हैं।"
+   },
+   {
+    "en": "As the train leans into the curve, the outer wheel rides on its wider part.",
+    "hi": "मोड़ पर बाहर का पहिया अपने चौड़े हिस्से पर चलने लगता है।"
+   },
+   {
+    "en": "A wider part covers more ground in each turn.",
+    "hi": "चौड़ा हिस्सा हर चक्कर में ज़्यादा दूरी तय करता है।"
+   },
+   {
+    "en": "So the train steers itself around the bend, with no driver input.",
+    "hi": "इसलिए ट्रेन बिना किसी स्टीयरिंग के खुद मुड़ जाती है।"
+   },
+   {
+    "en": "The lip on the inner edge, called the flange, is only an emergency guard.",
+    "hi": "अंदर की तरफ़ के किनारे को फ्लैंज कहते हैं, और वो सिर्फ़ आपात सुरक्षा के लिए है।"
+   },
+   {
+    "en": "The cone shape also keeps the train centred on straight track.",
+    "hi": "शंकु का आकार सीधे ट्रैक पर भी ट्रेन को बीच में रखता है।"
+   }
+  ],
+  "closer": {
+   "en": "Did you know trains steer themselves? Comment!",
+   "hi": "क्या आपको पता था कि ट्रेन खुद मुड़ती है? कमेंट करो!"
+  },
+  "fallback": [
+   "rails",
+   "gear",
+   "road"
+  ],
+  "mood": "hype"
+ },
+ {
+  "id": "eiffel-grows",
+  "title": "THE EIFFEL TOWER\nGROWS IN SUMMER",
+  "yt_title": "The Eiffel Tower Is Taller In Summer",
+  "palette": 2,
+  "tags": [
+   "eiffel tower",
+   "paris",
+   "engineering",
+   "thermal expansion",
+   "facts"
+  ],
+  "hook": {
+   "en": "The Eiffel Tower is taller in summer than in winter.",
+   "hi": "एफ़िल टावर गर्मी में सर्दी से ज़्यादा ऊँचा होता है।"
+  },
+  "phrases": [
+   {
+    "en": "The tower is built from about 18,000 iron parts.",
+    "hi": "टावर करीब अठारह हज़ार लोहे के हिस्सों से बना है।"
+   },
+   {
+    "en": "Metal expands when it gets hot.",
+    "hi": "गरम होने पर धातु फैलती है।"
+   },
+   {
+    "en": "On a hot day, the iron can make the tower grow by up to about 15 centimetres.",
+    "hi": "गरम दिन में लोहे की वजह से टावर लगभग पंद्रह सेंटीमीटर तक बढ़ सकता है।"
+   },
+   {
+    "en": "The sunny side expands more, so the top can lean a few centimetres away from the Sun.",
+    "hi": "धूप वाली तरफ़ ज़्यादा फैलती है, तो ऊपर का सिरा सूरज से कुछ सेंटीमीटर दूर झुक सकता है।"
+   },
+   {
+    "en": "In winter, it shrinks back.",
+    "hi": "सर्दी में ये फिर सिकुड़ जाता है।"
+   },
+   {
+    "en": "The tower was finished in 1889 for the World's Fair in Paris.",
+    "hi": "टावर अठारह सौ नवासी में पेरिस के वर्ल्ड फ़ेयर के लिए बनकर तैयार हुआ।"
+   },
+   {
+    "en": "It was only supposed to stand for 20 years.",
+    "hi": "इसे सिर्फ़ बीस साल के लिए खड़ा रखना था।"
+   },
+   {
+    "en": "Radio antennas saved it from being torn down.",
+    "hi": "रेडियो एंटीना की वजह से ये गिराए जाने से बच गया।"
+   },
+   {
+    "en": "It's repainted roughly every seven years to keep the iron from rusting.",
+    "hi": "लोहे को जंग से बचाने के लिए इसे लगभग हर सात साल में दोबारा पेंट किया जाता है।"
+   }
+  ],
+  "closer": {
+   "en": "Have you been to Paris? Comment below!",
+   "hi": "क्या आप पेरिस गए हो? नीचे कमेंट करो!"
+  },
+  "fallback": [
+   "thermo",
+   "building",
+   "crane"
+  ],
+  "mood": "chill"
+ },
+ {
+  "id": "roman-concrete",
+  "title": "ROMAN CONCRETE\nSURVIVED 2000 YEARS",
+  "yt_title": "Why Roman Concrete Lasts Two Thousand Years",
+  "palette": 4,
+  "tags": [
+   "roman concrete",
+   "pantheon",
+   "history",
+   "engineering",
+   "materials"
+  ],
+  "hook": {
+   "en": "Roman concrete is still standing after nearly two thousand years.",
+   "hi": "रोमन कंक्रीट लगभग दो हज़ार साल बाद भी खड़ा है।"
+  },
+  "phrases": [
+   {
+    "en": "The Pantheon in Rome was finished around the year 126.",
+    "hi": "रोम का पैंथियन लगभग एक सौ छब्बीस ईस्वी में पूरा हुआ।"
+   },
+   {
+    "en": "Its dome is still the largest unreinforced concrete dome in the world.",
+    "hi": "इसका गुंबद आज भी दुनिया का सबसे बड़ा बिना सरिये वाला कंक्रीट का गुंबद है।"
+   },
+   {
+    "en": "Romans mixed lime with volcanic ash, called pozzolana.",
+    "hi": "रोमन लोग चूने को ज्वालामुखी की राख के साथ मिलाते थे, जिसे पॉज़ोलाना कहते हैं।"
+   },
+   {
+    "en": "Some Roman harbour concrete has survived in seawater for two thousand years.",
+    "hi": "रोमन बंदरगाहों का कुछ कंक्रीट दो हज़ार साल से समंदर के पानी में टिका है।"
+   },
+   {
+    "en": "In seawater, the mix can grow new crystals, which may make it stronger over time.",
+    "hi": "समंदर के पानी में मिश्रण में नए क्रिस्टल बन सकते हैं, जो समय के साथ उसे और मज़बूत कर सकते हैं।"
+   },
+   {
+    "en": "In 2023, MIT researchers found small white lumps of lime inside it.",
+    "hi": "दो हज़ार तेईस में MIT के शोधकर्ताओं ने इसमें चूने के छोटे सफ़ेद टुकड़े पाए।"
+   },
+   {
+    "en": "They think those lumps can fill cracks, helping the concrete heal itself.",
+    "hi": "उनके हिसाब से ये टुकड़े दरारें भर सकते हैं, यानी कंक्रीट अपने आप ठीक हो सकता है।"
+   },
+   {
+    "en": "Modern concrete usually lasts around 50 to 100 years.",
+    "hi": "आज का कंक्रीट आम तौर पर पचास से सौ साल चलता है।"
+   },
+   {
+    "en": "Researchers are now trying to copy the Roman recipe.",
+    "hi": "वैज्ञानिक अब रोमन नुस्खे की नकल करने की कोशिश कर रहे हैं।"
+   }
+  ],
+  "closer": {
+   "en": "Would you trust a 2000 year old building?",
+   "hi": "क्या आप दो हज़ार साल पुरानी इमारत पर भरोसा करोगे?"
+  },
+  "fallback": [
+   "gear",
+   "crane",
+   "building"
+  ],
+  "mood": "mystery"
+ },
+ {
+  "id": "netherlands-below-sea",
+  "title": "A COUNTRY BELOW\nSEA LEVEL",
+  "yt_title": "How The Netherlands Lives Below Sea Level",
+  "palette": 3,
+  "tags": [
+   "netherlands",
+   "dikes",
+   "delta works",
+   "engineering",
+   "flood"
+  ],
+  "hook": {
+   "en": "About a quarter of the Netherlands is below sea level.",
+   "hi": "नीदरलैंड्स का लगभग चौथाई हिस्सा समुद्र तल से नीचे है।"
+  },
+  "phrases": [
+   {
+    "en": "Millions of people live there, safely.",
+    "hi": "वहाँ लाखों लोग सुरक्षित रहते हैं।"
+   },
+   {
+    "en": "Dikes, giant walls of earth, hold the sea back.",
+    "hi": "डाइक, यानी मिट्टी की विशाल दीवारें, समंदर को रोके रखती हैं।"
+   },
+   {
+    "en": "Pumps and canals move rainwater out.",
+    "hi": "पंप और नहरें बारिश का पानी बाहर निकालती हैं।"
+   },
+   {
+    "en": "Long ago, windmills did that job.",
+    "hi": "बहुत पहले ये काम पवनचक्कियाँ करती थीं।"
+   },
+   {
+    "en": "In 1953, a huge flood killed over 1,800 people.",
+    "hi": "उन्नीस सौ तिरपन में एक भयानक बाढ़ में अठारह सौ से ज़्यादा लोग मारे गए।"
+   },
+   {
+    "en": "After that, the country built the Delta Works, a huge system of dams and storm barriers.",
+    "hi": "इसके बाद देश ने डेल्टा वर्क्स बनाया, बाँधों और तूफ़ान रोकने वाले गेटों का विशाल सिस्टम।"
+   },
+   {
+    "en": "The Maeslant Barrier has two arms, each about 210 metres long.",
+    "hi": "मेस्लांट बैरियर की दो भुजाएँ हैं, हर एक लगभग दो सौ दस मीटर लंबी।"
+   },
+   {
+    "en": "When a storm surge comes, the arms swing into the waterway, and sink to seal it.",
+    "hi": "जब तूफ़ानी लहर आती है, भुजाएँ नहर में घूमकर आती हैं, और डूबकर उसे बंद कर देती हैं।"
+   },
+   {
+    "en": "Dutch engineers now teach flood defence to countries all over the world.",
+    "hi": "डच इंजीनियर अब पूरी दुनिया के देशों को बाढ़ से बचाव सिखाते हैं।"
+   }
+  ],
+  "closer": {
+   "en": "Would you live below sea level? Comment!",
+   "hi": "क्या आप समुद्र तल से नीचे रहोगे? कमेंट करो!"
+  },
+  "fallback": [
+   "water",
+   "dam",
+   "gear"
+  ],
+  "mood": "epic"
+ },
+ {
+  "id": "golden-gate-orange",
+  "title": "THE GOLDEN GATE\nIS NOT RED",
+  "yt_title": "Why The Golden Gate Bridge Is Orange",
+  "palette": 2,
+  "tags": [
+   "golden gate bridge",
+   "san francisco",
+   "engineering",
+   "bridge",
+   "color"
+  ],
+  "hook": {
+   "en": "The Golden Gate Bridge isn't red. It's a special orange.",
+   "hi": "गोल्डन गेट ब्रिज लाल नहीं है। ये एक खास नारंगी रंग का है।"
+  },
+  "phrases": [
+   {
+    "en": "The colour is called International Orange.",
+    "hi": "इस रंग का नाम इंटरनेशनल ऑरेंज है।"
+   },
+   {
+    "en": "The architect Irving Morrow chose it because it matches the surroundings and stands out in fog.",
+    "hi": "आर्किटेक्ट इरविंग मोरो ने इसे चुना, क्योंकि ये आसपास से मेल खाता है और कोहरे में भी दिखता है।"
+   },
+   {
+    "en": "The bridge opened in 1937.",
+    "hi": "पुल उन्नीस सौ सैंतीस में खुला।"
+   },
+   {
+    "en": "Its main span is about 1,280 metres.",
+    "hi": "इसका मुख्य हिस्सा लगभग बारह सौ अस्सी मीटर लंबा है।"
+   },
+   {
+    "en": "For years, it was the longest suspension bridge span in the world.",
+    "hi": "कई सालों तक ये दुनिया का सबसे लंबा सस्पेंशन ब्रिज था।"
+   },
+   {
+    "en": "Its towers are about 227 metres tall.",
+    "hi": "इसके मीनार लगभग दो सौ सत्ताईस मीटर ऊँचे हैं।"
+   },
+   {
+    "en": "Salty air and fog make steel rust, so a crew touches up the paint all year round.",
+    "hi": "नमकीन हवा और कोहरा स्टील को जंग लगाते हैं, इसलिए एक टीम साल भर पेंट की मरम्मत करती है।"
+   },
+   {
+    "en": "During construction, a safety net saved 19 workers who fell.",
+    "hi": "निर्माण के दौरान, एक सुरक्षा जाल ने गिरे हुए उन्नीस मज़दूरों की जान बचाई।"
+   },
+   {
+    "en": "They became known as the Halfway to Hell Club.",
+    "hi": "वो लोग हाफ़वे टू हेल क्लब के नाम से मशहूर हो गए।"
+   }
+  ],
+  "closer": {
+   "en": "What colour would you paint a famous bridge?",
+   "hi": "आप किसी मशहूर पुल को कौन सा रंग करोगे?"
+  },
+  "fallback": [
+   "bridge",
+   "water",
+   "crane"
+  ],
+  "mood": "playful"
+ },
+ {
+  "id": "expansion-joint",
+  "title": "THE METAL TEETH\nON BRIDGES",
+  "yt_title": "Why Bridges Have Metal Teeth On The Road",
+  "palette": 6,
+  "tags": [
+   "expansion joint",
+   "bridge",
+   "engineering",
+   "thermal expansion",
+   "how it works"
+  ],
+  "hook": {
+   "en": "Why do bridges have those metal teeth on the road?",
+   "hi": "पुलों की सड़क पर वो धातु के दाँते क्यों होते हैं?"
+  },
+  "phrases": [
+   {
+    "en": "Those are called expansion joints.",
+    "hi": "इन्हें एक्सपेंशन जॉइंट कहते हैं।"
+   },
+   {
+    "en": "A long bridge changes size with the temperature.",
+    "hi": "लंबा पुल तापमान के साथ अपना आकार बदलता है।"
+   },
+   {
+    "en": "A one kilometre steel span can grow about 12 centimetres for every 10 degrees of warming.",
+    "hi": "एक किलोमीटर लंबा स्टील का हिस्सा हर दस डिग्री गर्मी पर लगभग बारह सेंटीमीटर बढ़ सकता है।"
+   },
+   {
+    "en": "Without room to expand, the bridge would push against itself, and buckle or crack.",
+    "hi": "फैलने की जगह न हो, तो पुल खुद पर दबाव डालेगा, और मुड़ेगा या टूटेगा।"
+   },
+   {
+    "en": "The teeth interlock like fingers, so cars can drive over a gap that opens and closes.",
+    "hi": "दाँते उँगलियों की तरह आपस में फँसते हैं, इसलिए गाड़ियाँ खुलते-बंद होते गैप के ऊपर से निकल जाती हैं।"
+   },
+   {
+    "en": "Railways have the same problem.",
+    "hi": "रेलवे में भी यही दिक्कत होती है।"
+   },
+   {
+    "en": "Old tracks had small gaps, which made the clickety-clack sound.",
+    "hi": "पुरानी पटरियों में छोटे गैप होते थे, जिनसे खट-खट की आवाज़ आती थी।"
+   },
+   {
+    "en": "Modern tracks are welded, and are tensioned to handle the heat.",
+    "hi": "आज की पटरियाँ वेल्ड की जाती हैं, और गर्मी सहने के लिए पहले से खिंची होती हैं।"
+   },
+   {
+    "en": "Expansion joints are weak spots, so some bridges are built without them.",
+    "hi": "एक्सपेंशन जॉइंट कमज़ोर कड़ी होते हैं, इसलिए कुछ पुल उनके बिना भी बनाए जाते हैं।"
+   }
+  ],
+  "closer": {
+   "en": "Have you heard that bridge click? Comment!",
+   "hi": "क्या आपने पुल की वो खट-खट सुनी है? कमेंट करो!"
+  },
+  "fallback": [
+   "bridge",
+   "thermo",
+   "gear"
+  ],
+  "mood": "playful"
+ },
+ {
+  "id": "rail-ballast",
+  "title": "WHY TRAIN TRACKS\nSIT ON STONES",
+  "yt_title": "Why Train Tracks Are Laid On Sharp Stones",
+  "palette": 1,
+  "tags": [
+   "railway",
+   "ballast",
+   "train",
+   "engineering",
+   "how it works"
+  ],
+  "hook": {
+   "en": "Why are train tracks sitting on sharp stones?",
+   "hi": "ट्रेन की पटरियाँ नुकीले पत्थरों पर क्यों बिछी होती हैं?"
+  },
+  "phrases": [
+   {
+    "en": "Those stones are called ballast.",
+    "hi": "इन पत्थरों को बैलास्ट कहते हैं।"
+   },
+   {
+    "en": "A train can weigh thousands of tonnes.",
+    "hi": "एक ट्रेन का वज़न हज़ारों टन हो सकता है।"
+   },
+   {
+    "en": "Ballast spreads that load over the soil underneath.",
+    "hi": "बैलास्ट उस बोझ को नीचे की मिट्टी पर फैला देता है।"
+   },
+   {
+    "en": "Its sharp edges lock together, so the track can't slide sideways.",
+    "hi": "इसके नुकीले किनारे आपस में फँस जाते हैं, तो पटरी खिसक नहीं पाती।"
+   },
+   {
+    "en": "Water drains away through the gaps, so the track doesn't turn into mud.",
+    "hi": "पानी पत्थरों के बीच से निकल जाता है, तो पटरी कीचड़ नहीं बनती।"
+   },
+   {
+    "en": "It also absorbs vibration and noise.",
+    "hi": "ये कंपन और शोर भी सोखता है।"
+   },
+   {
+    "en": "Smooth round pebbles would roll like marbles, so they won't work.",
+    "hi": "गोल चिकने कंकड़ कंचों की तरह लुढ़क जाते, इसलिए वो काम नहीं करते।"
+   },
+   {
+    "en": "The stones also let workers easily adjust the track level.",
+    "hi": "पत्थरों की वजह से मज़दूर पटरी की ऊँचाई आसानी से ठीक कर सकते हैं।"
+   },
+   {
+    "en": "Some high-speed lines use concrete slabs instead, with no stones at all.",
+    "hi": "कुछ तेज़ रफ़्तार लाइनों में पत्थरों की जगह कंक्रीट के स्लैब होते हैं।"
+   }
+  ],
+  "closer": {
+   "en": "Did you notice the stones before? Comment!",
+   "hi": "क्या आपने पहले कभी इन पत्थरों पर ध्यान दिया था? कमेंट करो!"
+  },
+  "fallback": [
+   "rails",
+   "gear",
+   "road"
+  ],
+  "mood": "chill"
+ },
+ {
+  "id": "skyscraper-water",
+  "title": "HOW WATER REACHES\nTHE 100TH FLOOR",
+  "yt_title": "How Does Water Reach The Top Of A Skyscraper",
+  "palette": 3,
+  "tags": [
+   "skyscraper",
+   "plumbing",
+   "water pressure",
+   "engineering",
+   "how it works"
+  ],
+  "hook": {
+   "en": "How does water get to the 100th floor of a skyscraper?",
+   "hi": "सौवीं मंज़िल तक पानी कैसे पहुँचता है?"
+  },
+  "phrases": [
+   {
+    "en": "Pumps push the water up, but not all in one go.",
+    "hi": "पंप पानी को ऊपर धकेलते हैं, पर एक बार में नहीं।"
+   },
+   {
+    "en": "Pipes can only handle so much pressure.",
+    "hi": "पाइप सिर्फ़ एक सीमा तक दबाव सह सकते हैं।"
+   },
+   {
+    "en": "Every 10 metres of height adds about one bar of water pressure.",
+    "hi": "हर दस मीटर की ऊँचाई पर पानी का दबाव लगभग एक बार बढ़ जाता है।"
+   },
+   {
+    "en": "So tall buildings are split into zones.",
+    "hi": "इसलिए ऊँची इमारतों को ज़ोन में बाँट दिया जाता है।"
+   },
+   {
+    "en": "Each zone has its own pump room and tank.",
+    "hi": "हर ज़ोन का अपना पंप रूम और टैंक होता है।"
+   },
+   {
+    "en": "The water is lifted in steps, a few dozen floors at a time.",
+    "hi": "पानी कदम-कदम करके, कुछ दर्जन मंज़िल एक बार में, ऊपर चढ़ता है।"
+   },
+   {
+    "en": "Tanks high up let gravity feed the floors below.",
+    "hi": "ऊपर के टैंक गुरुत्वाकर्षण से नीचे की मंज़िलों को पानी देते हैं।"
+   },
+   {
+    "en": "Pressure-reducing valves stop the bottom floors from getting blasted by the full force.",
+    "hi": "प्रेशर कम करने वाले वाल्व नीचे की मंज़िलों को पूरे ज़ोर से बचाते हैं।"
+   },
+   {
+    "en": "Some tanks also keep a reserve of water for firefighting.",
+    "hi": "कुछ टैंकों में आग बुझाने के लिए पानी का भंडार भी रखा जाता है।"
+   }
+  ],
+  "closer": {
+   "en": "Would you live on the 100th floor? Comment!",
+   "hi": "क्या आप सौवीं मंज़िल पर रहोगे? कमेंट करो!"
+  },
+  "fallback": [
+   "building",
+   "water",
+   "gear"
+  ],
+  "mood": "hype"
+ },
+ {
+  "id": "brooklyn-bends",
+  "title": "THE BRIDGE THAT\nMADE WORKERS SICK",
+  "yt_title": "The Brooklyn Bridge And The Mysterious Illness",
+  "palette": 1,
+  "tags": [
+   "brooklyn bridge",
+   "history",
+   "engineering",
+   "caisson disease",
+   "bends"
+  ],
+  "hook": {
+   "en": "Building the Brooklyn Bridge gave workers a mysterious illness.",
+   "hi": "ब्रुकलिन ब्रिज बनाते समय मज़दूरों को एक रहस्यमयी बीमारी हो गई।"
+  },
+  "phrases": [
+   {
+    "en": "The Brooklyn Bridge opened in 1883.",
+    "hi": "ब्रुकलिन ब्रिज अठारह सौ तिरासी में खुला।"
+   },
+   {
+    "en": "Its towers stand on caissons, giant wooden boxes sunk into the East River.",
+    "hi": "इसके मीनार कैसन पर खड़े हैं, यानी पूर्वी नदी में उतारे गए विशाल लकड़ी के डिब्बे।"
+   },
+   {
+    "en": "Workers dug inside the caissons, under high air pressure.",
+    "hi": "मज़दूर ऊँचे हवा के दबाव में उनके अंदर खुदाई करते थे।"
+   },
+   {
+    "en": "When they came up too quickly, bubbles of nitrogen formed in their blood.",
+    "hi": "बहुत जल्दी ऊपर आने पर उनके खून में नाइट्रोजन के बुलबुले बन जाते थे।"
+   },
+   {
+    "en": "It was called the bends, or caisson disease.",
+    "hi": "इसे बेंड्स या कैसन डिज़ीज़ कहा गया।"
+   },
+   {
+    "en": "It caused terrible pain, paralysis, and for some, death.",
+    "hi": "इससे भयंकर दर्द, लकवा, और कुछ की मौत हुई।"
+   },
+   {
+    "en": "Chief engineer Washington Roebling himself became seriously ill.",
+    "hi": "मुख्य इंजीनियर वाशिंगटन रोबलिंग खुद गंभीर रूप से बीमार हो गए।"
+   },
+   {
+    "en": "His wife, Emily Roebling, then helped manage the project day to day.",
+    "hi": "उनकी पत्नी एमिली रोबलिंग ने फिर रोज़ का काम संभालने में मदद की।"
+   },
+   {
+    "en": "Today, slow decompression is used to avoid the bends.",
+    "hi": "आज बेंड्स से बचने के लिए धीमा डिकंप्रेशन इस्तेमाल होता है।"
+   }
+  ],
+  "closer": {
+   "en": "Would you have worked on that bridge? Comment!",
+   "hi": "क्या आप उस पुल पर काम करते? कमेंट करो!"
+  },
+  "fallback": [
+   "bridge",
+   "water",
+   "crane"
+  ],
+  "mood": "mystery"
+ },
+ {
+  "id": "rumble-strips",
+  "title": "THE BUMPS THAT\nSAVE YOUR LIFE",
+  "yt_title": "Why Highways Have Rumble Strips",
+  "palette": 5,
+  "tags": [
+   "rumble strips",
+   "road safety",
+   "highway",
+   "engineering",
+   "driving"
+  ],
+  "hook": {
+   "en": "Those loud bumps at the edge of the highway are a life-saving trick.",
+   "hi": "हाईवे के किनारे की वो आवाज़ वाली खुरदरी पट्टियाँ जान बचाने की तरकीब हैं।"
+  },
+  "phrases": [
+   {
+    "en": "They're called rumble strips.",
+    "hi": "इन्हें रंबल स्ट्रिप्स कहते हैं।"
+   },
+   {
+    "en": "They're grooves cut into the edge, or the centre, of a road.",
+    "hi": "ये सड़क के किनारे या बीच में कटी हुई खाँचे होती हैं।"
+   },
+   {
+    "en": "When a tyre rolls over them, you get a loud noise and a strong vibration.",
+    "hi": "जब टायर इन पर चलता है, तो तेज़ आवाज़ और ज़ोर का कंपन आता है।"
+   },
+   {
+    "en": "A drowsy driver gets a sudden wake-up call.",
+    "hi": "सुस्त ड्राइवर को अचानक जगाने वाली चेतावनी मिल जाती है।"
+   },
+   {
+    "en": "Many crashes happen when a car drifts off the road.",
+    "hi": "बहुत सी दुर्घटनाएँ तब होती हैं जब गाड़ी सड़क से भटक जाती है।"
+   },
+   {
+    "en": "Studies suggest rumble strips can noticeably reduce those crashes.",
+    "hi": "अध्ययन बताते हैं कि रंबल स्ट्रिप्स ऐसी दुर्घटनाओं को काफ़ी कम कर सकती हैं।"
+   },
+   {
+    "en": "The grooves have carefully chosen widths and depths, to be loud inside the car without being too loud outside.",
+    "hi": "खाँचों की चौड़ाई और गहराई सोच-समझकर चुनी जाती है, ताकि आवाज़ गाड़ी के अंदर तेज़ हो और बाहर बहुत ज़्यादा नहीं।"
+   },
+   {
+    "en": "Some places have even built singing roads, where the grooves play a tune at the right speed.",
+    "hi": "कुछ जगहों पर गाने वाली सड़कें भी बनी हैं, जहाँ सही रफ़्तार पर खाँचे धुन बजाते हैं।"
+   },
+   {
+    "en": "A simple groove can save thousands of lives.",
+    "hi": "एक साधारण सी खाँच हज़ारों जानें बचा सकती है।"
+   }
+  ],
+  "closer": {
+   "en": "Would you want a singing road near you?",
+   "hi": "क्या आप अपने पास गाती हुई सड़क चाहोगे?"
+  },
+  "fallback": [
+   "road",
+   "gear",
+   "quake"
+  ],
+  "mood": "tense"
+ },
+ {
+  "id": "pylon-insulators",
+  "title": "WHY BIRDS ARE SAFE\nON POWER LINES",
+  "yt_title": "Why Birds Don't Get Shocked On Power Lines",
+  "palette": 6,
+  "tags": [
+   "power lines",
+   "insulators",
+   "electricity",
+   "engineering",
+   "birds"
+  ],
+  "hook": {
+   "en": "Birds sit on power lines all day and never get shocked. Why?",
+   "hi": "चिड़ियाँ पूरे दिन बिजली के तारों पर बैठती हैं और उन्हें करंट नहीं लगता। क्यों?"
+  },
+  "phrases": [
+   {
+    "en": "Electricity flows when there's a difference in voltage.",
+    "hi": "बिजली तब बहती है जब वोल्टेज में फ़र्क होता है।"
+   },
+   {
+    "en": "A bird on a single wire touches only one voltage.",
+    "hi": "एक तार पर बैठी चिड़िया सिर्फ़ एक वोल्टेज को छूती है।"
+   },
+   {
+    "en": "Both its feet are at the same voltage, so no current flows through its body.",
+    "hi": "उसके दोनों पैर एक ही वोल्टेज पर होते हैं, तो उसके शरीर से करंट नहीं बहता।"
+   },
+   {
+    "en": "But if it touches two wires, or a wire and the tower, it's in trouble.",
+    "hi": "पर अगर वो दो तारों को, या तार और टावर को छू ले, तो मुसीबत हो जाती है।"
+   },
+   {
+    "en": "That's why the wires hang from glass or ceramic discs on the tower.",
+    "hi": "इसीलिए तार टावर से काँच या सिरेमिक की डिस्क के सहारे लटकते हैं।"
+   },
+   {
+    "en": "These discs are insulators, and they stop electricity from jumping to the metal tower.",
+    "hi": "ये डिस्क इन्सुलेटर हैं, और बिजली को धातु के टावर तक पहुँचने से रोकती हैं।"
+   },
+   {
+    "en": "The higher the voltage, the more discs in the string.",
+    "hi": "वोल्टेज जितना ज़्यादा, डिस्क की लड़ी उतनी लंबी।"
+   },
+   {
+    "en": "Their wavy shape lets rainwater drip off, so a long dry path stays between wire and tower.",
+    "hi": "इनके लहरदार आकार से बारिश का पानी टपक जाता है, तो तार और टावर के बीच सूखा लंबा रास्ता बना रहता है।"
+   },
+   {
+    "en": "The thin wire at the very top has no power, and it's there to catch lightning.",
+    "hi": "सबसे ऊपर का पतला तार बिजली नहीं ले जाता, वो आसमानी बिजली को पकड़ने के लिए है।"
+   }
+  ],
+  "closer": {
+   "en": "Did you know why birds are safe? Comment!",
+   "hi": "क्या आपको पता था कि चिड़ियाँ क्यों सुरक्षित हैं? कमेंट करो!"
+  },
+  "fallback": [
+   "bolt",
+   "gear",
+   "building"
+  ],
+  "mood": "hype"
+ },
+ {
+  "id": "water-tower",
+  "title": "A BATTERY MADE\nOF GRAVITY",
+  "yt_title": "How A Water Tower Works",
+  "palette": 7,
+  "tags": [
+   "water tower",
+   "gravity",
+   "engineering",
+   "water supply",
+   "how it works"
+  ],
+  "hook": {
+   "en": "A water tower is a giant battery made of gravity.",
+   "hi": "वाटर टावर गुरुत्वाकर्षण से बनी एक विशाल बैटरी है।"
+  },
+  "phrases": [
+   {
+    "en": "It stores water high above the city.",
+    "hi": "ये पानी को शहर से ऊँचाई पर जमा रखता है।"
+   },
+   {
+    "en": "Height creates pressure: every 10 metres of height gives roughly one bar.",
+    "hi": "ऊँचाई से दबाव बनता है: हर दस मीटर ऊँचाई पर लगभग एक बार।"
+   },
+   {
+    "en": "So a tower 40 metres up pushes water strongly to every tap below.",
+    "hi": "इसलिए चालीस मीटर ऊँचा टावर नीचे के हर नल तक ज़ोर से पानी धकेलता है।"
+   },
+   {
+    "en": "Pumps fill the tank slowly, often at night when electricity is cheaper.",
+    "hi": "पंप टंकी को धीरे-धीरे भरते हैं, अक्सर रात में जब बिजली सस्ती होती है।"
+   },
+   {
+    "en": "During the day, when everyone uses water, the tank covers the peak demand.",
+    "hi": "दिन में, जब सब पानी इस्तेमाल करते हैं, तो टंकी ज़्यादा माँग को संभाल लेती है।"
+   },
+   {
+    "en": "It's also a safety buffer if the pumps fail or the power goes out.",
+    "hi": "पंप बंद हों या बिजली चली जाए, तब ये एक सुरक्षा भंडार भी है।"
+   },
+   {
+    "en": "No power is needed to push the water out, because gravity does it.",
+    "hi": "पानी बाहर धकेलने के लिए बिजली नहीं चाहिए, क्योंकि गुरुत्वाकर्षण ये करता है।"
+   },
+   {
+    "en": "That's why tanks sit on tall, thin towers: height matters more than size.",
+    "hi": "इसीलिए टंकियाँ ऊँचे, पतले टावर पर होती हैं: आकार से ज़्यादा ऊँचाई मायने रखती है।"
+   },
+   {
+    "en": "Some towers are painted with the town's name or a funny shape.",
+    "hi": "कुछ टावर पर शहर का नाम या मज़ेदार आकृतियाँ बनी होती हैं।"
+   }
+  ],
+  "closer": {
+   "en": "Is there a water tower near you? Comment!",
+   "hi": "क्या आपके पास कोई वाटर टावर है? कमेंट करो!"
+  },
+  "fallback": [
+   "water",
+   "building",
+   "gear"
+  ],
+  "mood": "chill"
+ },
+ {
+  "id": "suez-no-locks",
+  "title": "THE CANAL WITH\nNO LOCKS AT ALL",
+  "yt_title": "How The Suez Canal Connects Two Seas Without Locks",
+  "palette": 2,
+  "tags": [
+   "suez canal",
+   "ships",
+   "engineering",
+   "ever given",
+   "canal"
+  ],
+  "hook": {
+   "en": "The Suez Canal joins two seas, and needs no locks at all.",
+   "hi": "स्वेज़ नहर दो समंदरों को जोड़ती है, और उसमें एक भी लॉक नहीं है।"
+  },
+  "phrases": [
+   {
+    "en": "It opened in 1869.",
+    "hi": "ये अठारह सौ उनहत्तर में खुली।"
+   },
+   {
+    "en": "It links the Mediterranean Sea to the Red Sea.",
+    "hi": "ये भूमध्य सागर को लाल सागर से जोड़ती है।"
+   },
+   {
+    "en": "It's about 193 kilometres long.",
+    "hi": "ये लगभग एक सौ तिरानवे किलोमीटर लंबी है।"
+   },
+   {
+    "en": "Both seas are at almost the same level, so ships never have to be lifted.",
+    "hi": "दोनों समंदर लगभग एक ही स्तर पर हैं, तो जहाज़ों को उठाना नहीं पड़ता।"
+   },
+   {
+    "en": "It lets ships skip a trip of thousands of kilometres around Africa.",
+    "hi": "इससे जहाज़ अफ़्रीका के चारों तरफ़ हज़ारों किलोमीटर का चक्कर बचा लेते हैं।"
+   },
+   {
+    "en": "Roughly 12 percent of world trade passes through it.",
+    "hi": "दुनिया के व्यापार का लगभग बारह प्रतिशत इसी से गुज़रता है।"
+   },
+   {
+    "en": "In March 2021, the giant ship Ever Given ran aground and blocked it.",
+    "hi": "मार्च दो हज़ार इक्कीस में विशाल जहाज़ एवर गिवन फँस गया और रास्ता बंद हो गया।"
+   },
+   {
+    "en": "The blockage lasted about six days.",
+    "hi": "ये रुकावट लगभग छह दिन चली।"
+   },
+   {
+    "en": "Diggers, tugboats, and a high tide finally freed the ship.",
+    "hi": "खुदाई मशीनों, टग नावों और ऊँचे ज्वार ने आखिर जहाज़ को निकाला।"
+   }
+  ],
+  "closer": {
+   "en": "Would you want to sail through this canal?",
+   "hi": "क्या आप इस नहर से जहाज़ में जाना चाहोगे?"
+  },
+  "fallback": [
+   "water",
+   "crane",
+   "gear"
+  ],
+  "mood": "epic"
+ },
+ {
+  "id": "ships-float",
+  "title": "HOW A HEAVY\nSTEEL SHIP FLOATS",
+  "yt_title": "How Does A Steel Ship Float",
+  "palette": 4,
+  "tags": [
+   "ship",
+   "buoyancy",
+   "archimedes",
+   "physics",
+   "engineering"
+  ],
+  "hook": {
+   "en": "A steel ship floats, but a steel nail sinks. Why?",
+   "hi": "स्टील का जहाज़ तैरता है, पर स्टील की कील डूब जाती है। क्यों?"
+  },
+  "phrases": [
+   {
+    "en": "It isn't about weight. It's about density.",
+    "hi": "बात वज़न की नहीं, घनत्व की है।"
+   },
+   {
+    "en": "A ship pushes aside a huge amount of water.",
+    "hi": "जहाज़ बहुत सारा पानी हटाता है।"
+   },
+   {
+    "en": "That displaced water weighs as much as the ship. That's buoyancy, found by Archimedes.",
+    "hi": "वो हटाया हुआ पानी जहाज़ के बराबर वज़न का होता है। यही उत्प्लावन है, जिसे आर्किमिडीज़ ने खोजा।"
+   },
+   {
+    "en": "A ship is mostly hollow, full of air.",
+    "hi": "जहाज़ ज़्यादातर खोखला होता है, हवा से भरा।"
+   },
+   {
+    "en": "So its average density is lower than water.",
+    "hi": "इसलिए उसका औसत घनत्व पानी से कम होता है।"
+   },
+   {
+    "en": "A solid nail is denser than water, so it sinks.",
+    "hi": "ठोस कील पानी से घनी होती है, इसलिए डूब जाती है।"
+   },
+   {
+    "en": "If the hull fills with water, the average density goes up, and the ship sinks.",
+    "hi": "अगर जहाज़ का ढाँचा पानी से भर जाए, तो औसत घनत्व बढ़ जाता है, और जहाज़ डूब जाता है।"
+   },
+   {
+    "en": "Saltwater is denser than fresh water, so ships float a bit higher in the sea than in a river.",
+    "hi": "खारा पानी मीठे पानी से घना होता है, इसलिए जहाज़ समंदर में नदी से थोड़ा ऊपर तैरता है।"
+   },
+   {
+    "en": "The line painted on a hull, called the Plimsoll line, shows how heavily it may be loaded.",
+    "hi": "जहाज़ पर बनी रेखा को प्लिमसोल लाइन कहते हैं, जो बताती है कि कितना बोझ लादना सुरक्षित है।"
+   }
+  ],
+  "closer": {
+   "en": "Would you sail on a giant ship? Comment!",
+   "hi": "क्या आप किसी विशाल जहाज़ में सफ़र करोगे? कमेंट करो!"
+  },
+  "fallback": [
+   "water",
+   "gear",
+   "crane"
+  ],
+  "mood": "chill"
+ },
+ {
+  "id": "wind-tunnel-buildings",
+  "title": "SKYSCRAPERS ARE\nTESTED IN WIND",
+  "yt_title": "Why Skyscrapers Are Tested In Wind Tunnels",
+  "palette": 5,
+  "tags": [
+   "wind tunnel",
+   "skyscraper",
+   "burj khalifa",
+   "engineering",
+   "architecture"
+  ],
+  "hook": {
+   "en": "Before a skyscraper is built, a tiny model gets blasted with wind.",
+   "hi": "इमारत बनने से पहले उसके छोटे मॉडल पर तेज़ हवा चलाई जाती है।"
+  },
+  "phrases": [
+   {
+    "en": "Engineers test scale models in a wind tunnel.",
+    "hi": "इंजीनियर स्केल मॉडल को विंड टनल में टेस्ट करते हैं।"
+   },
+   {
+    "en": "The model includes the nearby buildings too.",
+    "hi": "मॉडल में आसपास की इमारतें भी शामिल होती हैं।"
+   },
+   {
+    "en": "Sensors measure the wind pressure and the sway.",
+    "hi": "सेंसर हवा का दबाव और हिलना मापते हैं।"
+   },
+   {
+    "en": "Wind can swirl around a tower and shake it side to side.",
+    "hi": "हवा टावर के चारों तरफ़ भँवर बनाकर उसे अगल-बगल हिला सकती है।"
+   },
+   {
+    "en": "That's why many skyscrapers have rounded, twisted, or notched shapes.",
+    "hi": "इसीलिए बहुत सी गगनचुंबी इमारतें गोल, मुड़ी हुई, या खाँचेदार होती हैं।"
+   },
+   {
+    "en": "The Burj Khalifa is about 828 metres tall, and its stepped shape was tuned to confuse the wind.",
+    "hi": "बुर्ज खलीफ़ा लगभग आठ सौ अट्ठाईस मीटर ऊँचा है, और उसका सीढ़ीनुमा आकार हवा को उलझाने के लिए ट्यून किया गया।"
+   },
+   {
+    "en": "A confused wind can't build up a steady push.",
+    "hi": "उलझी हुई हवा एक लगातार धक्का नहीं बना पाती।"
+   },
+   {
+    "en": "The lesson goes back to the Tacoma Narrows Bridge in 1940.",
+    "hi": "ये सबक उन्नीस सौ चालीस के टकोमा नैरोज़ ब्रिज से जुड़ा है।"
+   },
+   {
+    "en": "Since then, wind tunnels have become a standard step for big structures.",
+    "hi": "तब से बड़े ढाँचों के लिए विंड टनल एक ज़रूरी कदम बन गई है।"
+   }
+  ],
+  "closer": {
+   "en": "Which skyscraper is your favourite? Comment!",
+   "hi": "आपकी पसंदीदा गगनचुंबी इमारत कौन सी है? कमेंट करो!"
+  },
+  "fallback": [
+   "building",
+   "gear",
+   "bridge"
+  ],
+  "mood": "hype"
+ },
+ {
+  "id": "tbm-builds-tunnel",
+  "title": "THE MACHINE THAT\nBUILDS WHILE DIGGING",
+  "yt_title": "How A Tunnel Boring Machine Works",
+  "palette": 3,
+  "tags": [
+   "tunnel boring machine",
+   "tbm",
+   "tunnel",
+   "engineering",
+   "construction"
+  ],
+  "hook": {
+   "en": "A tunnel boring machine builds the tunnel while it digs it.",
+   "hi": "टनल बोरिंग मशीन सुरंग खोदने के साथ-साथ उसे बनाती भी चलती है।"
+  },
+  "phrases": [
+   {
+    "en": "It has a giant spinning cutter head at the front.",
+    "hi": "इसके आगे एक विशाल घूमता हुआ कटर हेड होता है।"
+   },
+   {
+    "en": "The cutter grinds through rock or soil.",
+    "hi": "कटर चट्टान या मिट्टी को पीसता है।"
+   },
+   {
+    "en": "Conveyor belts carry the debris out through the back.",
+    "hi": "कन्वेयर बेल्ट मलबे को पीछे की तरफ़ से बाहर ले जाती हैं।"
+   },
+   {
+    "en": "Behind the cutter, robotic arms place curved concrete segments to form a ring.",
+    "hi": "कटर के पीछे, रोबोटिक आर्म घुमावदार कंक्रीट के टुकड़े रखकर एक छल्ला बनाते हैं।"
+   },
+   {
+    "en": "Hydraulic jacks push off the finished ring to move the machine forward.",
+    "hi": "हाइड्रोलिक जैक बने हुए छल्ले पर टिककर मशीन को आगे धकेलते हैं।"
+   },
+   {
+    "en": "Some machines, with their support equipment, are over a hundred metres long.",
+    "hi": "कुछ मशीनें, अपने सहायक सामान के साथ, सौ मीटर से भी ज़्यादा लंबी होती हैं।"
+   },
+   {
+    "en": "Progress is often just a few metres to a few dozen metres per day.",
+    "hi": "रोज़ की प्रगति अक्सर कुछ मीटर से कुछ दर्जन मीटर तक ही होती है।"
+   },
+   {
+    "en": "Cutters wear out, so crews sometimes go in to change them.",
+    "hi": "कटर घिस जाते हैं, इसलिए कभी-कभी मज़दूर अंदर जाकर उन्हें बदलते हैं।"
+   },
+   {
+    "en": "Many crews give their machines names, and some hold a ceremony before the dig begins.",
+    "hi": "बहुत सी टीमें अपनी मशीनों के नाम रखती हैं, और खुदाई शुरू होने से पहले कुछ पूजा-अर्चना भी करती हैं।"
+   }
+  ],
+  "closer": {
+   "en": "What would you name a giant machine? Comment!",
+   "hi": "आप विशाल मशीन का क्या नाम रखोगे? कमेंट करो!"
+  },
+  "fallback": [
+   "tunnel",
+   "gear",
+   "crane"
+  ],
+  "mood": "tense"
+ },
+ {
+  "id": "control-joints",
+  "title": "CONCRETE WILL CRACK\nENGINEERS CHOOSE WHERE",
+  "yt_title": "Why Sidewalks Have Lines Cut In Them",
+  "palette": 1,
+  "tags": [
+   "concrete",
+   "control joints",
+   "sidewalk",
+   "engineering",
+   "everyday engineering"
+  ],
+  "hook": {
+   "en": "Concrete will always crack. Engineers just choose where.",
+   "hi": "कंक्रीट हमेशा फटेगा। इंजीनियर बस ये चुनते हैं कि कहाँ।"
+  },
+  "phrases": [
+   {
+    "en": "Concrete shrinks as it dries.",
+    "hi": "सूखते समय कंक्रीट सिकुड़ता है।"
+   },
+   {
+    "en": "It also changes size with the temperature.",
+    "hi": "ये तापमान के साथ अपना आकार भी बदलता है।"
+   },
+   {
+    "en": "Shrinking creates tension, and concrete is weak under tension.",
+    "hi": "सिकुड़ने से खिंचाव बनता है, और कंक्रीट खिंचाव में कमज़ोर है।"
+   },
+   {
+    "en": "So it cracks. Almost nothing can stop that.",
+    "hi": "तो वो फटता है। इसे लगभग कोई नहीं रोक सकता।"
+   },
+   {
+    "en": "Engineers cut shallow lines into the slab, called control joints.",
+    "hi": "इंजीनियर स्लैब में उथली लकीरें काटते हैं, जिन्हें कंट्रोल जॉइंट कहते हैं।"
+   },
+   {
+    "en": "These lines are weak spots on purpose.",
+    "hi": "ये लकीरें जानबूझकर कमज़ोर जगहें होती हैं।"
+   },
+   {
+    "en": "The crack forms underneath the line, straight and hidden.",
+    "hi": "दरार लकीर के नीचे बनती है, सीधी और छुपी हुई।"
+   },
+   {
+    "en": "That's why sidewalks have lines every few metres.",
+    "hi": "इसीलिए फुटपाथ पर हर कुछ मीटर पर लकीरें होती हैं।"
+   },
+   {
+    "en": "Some big highways use continuous steel reinforcement, which holds hairline cracks tightly shut.",
+    "hi": "कुछ बड़े हाईवे में लगातार स्टील की मज़बूती होती है, जो बाल जैसी दरारों को कसकर बंद रखती है।"
+   }
+  ],
+  "closer": {
+   "en": "Spot a control joint near you! Comment!",
+   "hi": "अपने पास की कंट्रोल जॉइंट ढूँढो! कमेंट करो!"
+  },
+  "fallback": [
+   "road",
+   "gear",
+   "thermo"
+  ],
+  "mood": "playful"
+ }
+]
